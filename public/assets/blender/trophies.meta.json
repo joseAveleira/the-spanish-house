@@ -1,0 +1,115 @@
+{
+ "file": "trophies.glb",
+ "axes": "glTF: Y arriba, metros; las piezas miran a +Z",
+ "origin": {
+  "wall": "centro de la cara trasera de la peana (plano de la pared)",
+  "standing": "centro de la base de la peana"
+ },
+ "material": "trophy_atlas (atlas 1024: color, ORM, normales)",
+ "nodes": {
+  "boar_head": {
+   "tris": 4790,
+   "bbox": [
+    [
+     -0.19,
+     -0.25,
+     0.0
+    ],
+    [
+     0.19,
+     0.25,
+     0.4479
+    ]
+   ],
+   "eyes": [
+    [
+     -0.0672,
+     0.0596,
+     0.2097
+    ],
+    [
+     0.0672,
+     0.0596,
+     0.2097
+    ]
+   ]
+  },
+  "deer_head": {
+   "tris": 6639,
+   "bbox": [
+    [
+     -0.3679,
+     -0.275,
+     0.0
+    ],
+    [
+     0.3688,
+     0.8951,
+     0.5494
+    ]
+   ],
+   "points": 11,
+   "eyes": [
+    [
+     -0.0819,
+     0.1503,
+     0.3383
+    ],
+    [
+     0.0819,
+     0.1503,
+     0.3383
+    ]
+   ]
+  },
+  "partridge": {
+   "tris": 1744,
+   "bbox": [
+    [
+     -0.0686,
+     0.0,
+     -0.1694
+    ],
+    [
+     0.0685,
+     0.2875,
+     0.131
+    ]
+   ],
+   "eyes": [
+    [
+     -0.0185,
+     0.2645,
+     0.0905
+    ],
+    [
+     0.0185,
+     0.2645,
+     0.0905
+    ]
+   ],
+   "stand_top_y": 0.066
+  },
+  "roe_antlers": {
+   "tris": 1894,
+   "bbox": [
+    [
+     -0.085,
+     -0.115,
+     0.0
+    ],
+    [
+     0.085,
+     0.2673,
+     0.1006
+    ]
+   ],
+   "points": 6,
+   "brass_plate_center": [
+    0.0,
+    -0.084,
+    0.0218
+   ]
+  }
+ }
+}

@@ -1,0 +1,7452 @@
+[
+ {
+  "id": "creak_floor_1",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_floor_1.ogg",
+  "start": 0.0,
+  "end": 0.76,
+  "gain": 0.68,
+  "slices": null,
+  "license": "CC0",
+  "author": "SoundDesignForYou",
+  "url": "https://freesound.org/s/646696/",
+  "title": "Creaking Wooden Floor [8]",
+  "tags": [
+   "board",
+   "creak",
+   "creaking",
+   "floor",
+   "floor-board"
+  ],
+  "notes": "single dry floorboard creak, mid (stick-slip pulses), very clean",
+  "duration": 0.995,
+  "hp": null,
+  "analysis": {
+   "onset": 0.08,
+   "peak_db": -4.1,
+   "rms_db": -20.8,
+   "active_db": -16.6,
+   "floor_db": -83.8,
+   "centroid_hz": 1800,
+   "flatness": 0.001,
+   "gain_rms": 0.68
+  },
+  "source": {
+   "freesound_id": 646696,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_floor_2",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_floor_2.ogg",
+  "start": 0.01,
+  "end": 1.26,
+  "gain": 1.11,
+  "slices": null,
+  "license": "CC0",
+  "author": "SoundDesignForYou",
+  "url": "https://freesound.org/s/646695/",
+  "title": "Creaking Wooden Floor [9]",
+  "tags": [
+   "board",
+   "creak",
+   "creaking",
+   "floor",
+   "floor-board"
+  ],
+  "notes": "rhythmic creak (several pulses), mid, very clean",
+  "duration": 1.279,
+  "hp": null,
+  "analysis": {
+   "onset": 0.05,
+   "peak_db": -3.9,
+   "rms_db": -24.9,
+   "active_db": -20.9,
+   "floor_db": -64.5,
+   "centroid_hz": 1855,
+   "flatness": 0.003,
+   "gain_rms": 1.11
+  },
+  "source": {
+   "freesound_id": 646695,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_floor_3",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_floor_3.ogg",
+  "start": 0.0,
+  "end": 1.15,
+  "gain": 1.83,
+  "slices": null,
+  "license": "CC0",
+  "author": "Rudmer_Rotteveel",
+  "url": "https://freesound.org/s/506662/",
+  "title": "Wood Creak Single V7",
+  "tags": [
+   "bend",
+   "bending",
+   "board",
+   "boards",
+   "creak"
+  ],
+  "notes": "single creaking floor step, mid-high, clean",
+  "duration": 1.595,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -11,
+   "rms_db": -30.8,
+   "active_db": -25.2,
+   "floor_db": -74.8,
+   "centroid_hz": 2873,
+   "flatness": 0.021,
+   "gain_rms": 1.83
+  },
+  "source": {
+   "freesound_id": 506662,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_floor_4",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_floor_4.ogg",
+  "start": 0.0,
+  "end": 0.95,
+  "gain": 1.61,
+  "slices": null,
+  "license": "CC0",
+  "author": "Rudmer_Rotteveel",
+  "url": "https://freesound.org/s/506664/",
+  "title": "Wood Creak Single V9",
+  "tags": [
+   "bend",
+   "bending",
+   "board",
+   "boards",
+   "creak"
+  ],
+  "notes": "single creaking floor step, mid-high, clean",
+  "duration": 1.144,
+  "hp": null,
+  "analysis": {
+   "onset": 0.03,
+   "peak_db": -10.8,
+   "rms_db": -30.6,
+   "active_db": -24.1,
+   "floor_db": -73,
+   "centroid_hz": 3169,
+   "flatness": 0.013,
+   "gain_rms": 1.61
+  },
+  "source": {
+   "freesound_id": 506664,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_floor_5",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_floor_5.ogg",
+  "start": 0.0,
+  "end": 0.86,
+  "gain": 1.13,
+  "slices": null,
+  "license": "CC0",
+  "author": "Rudmer_Rotteveel",
+  "url": "https://freesound.org/s/506665/",
+  "title": "Wood Creak Single V10",
+  "tags": [
+   "bend",
+   "bending",
+   "board",
+   "boards",
+   "creak"
+  ],
+  "notes": "single creak, brighter, short squeak at start",
+  "duration": 1.191,
+  "hp": null,
+  "analysis": {
+   "onset": 0.03,
+   "peak_db": -9.6,
+   "rms_db": -29.7,
+   "active_db": -21,
+   "floor_db": -72.3,
+   "centroid_hz": 4559,
+   "flatness": 0.028,
+   "gain_rms": 1.13
+  },
+  "source": {
+   "freesound_id": 506665,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_floor_6",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_floor_6.ogg",
+  "start": 0.0,
+  "end": 1.22,
+  "gain": 1.9,
+  "slices": null,
+  "license": "CC0",
+  "author": "Rudmer_Rotteveel",
+  "url": "https://freesound.org/s/506659/",
+  "title": "Wood Creak Single V4",
+  "tags": [
+   "bend",
+   "bending",
+   "board",
+   "boards",
+   "creak"
+  ],
+  "notes": "single creak with tonal squeak, clean",
+  "duration": 1.474,
+  "hp": null,
+  "analysis": {
+   "onset": 0.03,
+   "peak_db": -12.2,
+   "rms_db": -31.7,
+   "active_db": -25.6,
+   "floor_db": -75.1,
+   "centroid_hz": 3719,
+   "flatness": 0.033,
+   "gain_rms": 1.9
+  },
+  "source": {
+   "freesound_id": 506659,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_beam_1",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_beam_1.ogg",
+  "start": 0.01,
+  "end": 1.02,
+  "gain": 0.71,
+  "slices": null,
+  "license": "CC0",
+  "author": "SoundDesignForYou",
+  "url": "https://freesound.org/s/646692/",
+  "title": "Creaking Wooden Floor [6]",
+  "tags": [
+   "board",
+   "creak",
+   "creaking",
+   "floor",
+   "floor-board"
+  ],
+  "notes": "low wooden groan (beam-like), very clean",
+  "duration": 1.201,
+  "hp": null,
+  "analysis": {
+   "onset": 0.07,
+   "peak_db": -4.2,
+   "rms_db": -20.3,
+   "active_db": -17,
+   "floor_db": -71,
+   "centroid_hz": 433,
+   "flatness": 0,
+   "gain_rms": 0.71
+  },
+  "source": {
+   "freesound_id": 646692,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "creak_beam_2",
+  "category": "house",
+  "kind": "creak",
+  "file": "house/creak_beam_2.ogg",
+  "start": 0.04,
+  "end": 0.96,
+  "gain": 0.9,
+  "slices": null,
+  "license": "CC0",
+  "author": "SoundDesignForYou",
+  "url": "https://freesound.org/s/646693/",
+  "title": "Creaking Wooden Floor [5]",
+  "tags": [
+   "board",
+   "creak",
+   "creaking",
+   "floor",
+   "floor-board"
+  ],
+  "notes": "low wooden groan with pulses (beam-like), very clean",
+  "duration": 0.979,
+  "hp": null,
+  "analysis": {
+   "onset": 0.05,
+   "peak_db": -4.1,
+   "rms_db": -21,
+   "active_db": -19.1,
+   "floor_db": -57.7,
+   "centroid_hz": 431,
+   "flatness": 0,
+   "gain_rms": 0.9
+  },
+  "source": {
+   "freesound_id": 646693,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "door_creak_1",
+  "category": "house",
+  "kind": "door_creak",
+  "file": "house/door_creak_1.ogg",
+  "start": 0.05,
+  "end": 6.1,
+  "gain": 1.56,
+  "slices": null,
+  "license": "CC0",
+  "author": "askeseverin",
+  "url": "https://freesound.org/s/376477/",
+  "title": "Opening old door in Spain",
+  "tags": [
+   "creak",
+   "creaky",
+   "door",
+   "field-recording",
+   "handle"
+  ],
+  "notes": "old door in Spain: latch click then long slow creak (~5 s), clean; gain limited by peak (-1 dBFS)",
+  "duration": 7.04,
+  "hp": null,
+  "analysis": {
+   "onset": 0.09,
+   "peak_db": -2.1,
+   "rms_db": -43.3,
+   "active_db": -28.9,
+   "floor_db": -64.5,
+   "centroid_hz": 3938,
+   "flatness": 0.113,
+   "gain_rms": 2.79
+  },
+  "source": {
+   "freesound_id": 376477,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "door_creak_2",
+  "category": "house",
+  "kind": "door_creak",
+  "file": "house/door_creak_2.ogg",
+  "start": 0.0,
+  "end": 5.73,
+  "gain": 3.98,
+  "slices": null,
+  "license": "CC0",
+  "author": "jemburyturner",
+  "url": "https://freesound.org/s/273466/",
+  "title": "Big door creak.wav",
+  "tags": [
+   "Creak",
+   "Door",
+   "Groan",
+   "Household",
+   "Inside"
+  ],
+  "notes": "big wooden door: high creak then low groan as it slows; some low thump energy; suggest highpass ~80 Hz; gain limited by peak (-1 dBFS)",
+  "duration": 6.483,
+  "hp": 80,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -7,
+   "rms_db": -38.5,
+   "active_db": -35.9,
+   "floor_db": -71.1,
+   "centroid_hz": 3537,
+   "flatness": 0.057,
+   "gain_rms": 6.24
+  },
+  "source": {
+   "freesound_id": 273466,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "door_creak_3",
+  "category": "house",
+  "kind": "door_creak",
+  "file": "house/door_creak_3.ogg",
+  "start": 0.24,
+  "end": 1.61,
+  "gain": 0.9,
+  "slices": null,
+  "license": "CC0",
+  "author": "Fantozzi",
+  "url": "https://freesound.org/s/214870/",
+  "title": "The Big Squeak (4) Old Wooden Door",
+  "tags": [
+   "comic",
+   "creak",
+   "creaking",
+   "creaky",
+   "game"
+  ],
+  "notes": "short old wooden door squeak (~1.4 s), very clean; gain limited by peak (-1 dBFS)",
+  "duration": 1.929,
+  "hp": null,
+  "analysis": {
+   "onset": 0.28,
+   "peak_db": -0.1,
+   "rms_db": -25.5,
+   "active_db": -20.3,
+   "floor_db": -94.1,
+   "centroid_hz": 2140,
+   "flatness": 0.001,
+   "gain_rms": 1.03
+  },
+  "source": {
+   "freesound_id": 214870,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "door_creak_4",
+  "category": "house",
+  "kind": "door_creak",
+  "file": "house/door_creak_4.ogg",
+  "start": 0.02,
+  "end": 2.29,
+  "gain": 2.48,
+  "slices": null,
+  "license": "CC0",
+  "author": "XPLOman",
+  "url": "https://freesound.org/s/390123/",
+  "title": "Door Creak 02",
+  "tags": [
+   "close",
+   "creak",
+   "creaky",
+   "door",
+   "hinge"
+  ],
+  "notes": "tonal hinge squeal (~2.3 s), clean",
+  "duration": 2.647,
+  "hp": null,
+  "analysis": {
+   "onset": 0.05,
+   "peak_db": -16.7,
+   "rms_db": -32.4,
+   "active_db": -27.9,
+   "floor_db": -54,
+   "centroid_hz": 3213,
+   "flatness": 0.002,
+   "gain_rms": 2.48
+  },
+  "source": {
+   "freesound_id": 390123,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "knock_1",
+  "category": "house",
+  "kind": "knock",
+  "file": "house/knock_1.ogg",
+  "start": 0.03,
+  "end": 0.76,
+  "gain": 1.03,
+  "slices": [
+   [
+    0.025,
+    0.245
+   ],
+   [
+    0.245,
+    0.46
+   ],
+   [
+    0.465,
+    0.69
+   ]
+  ],
+  "license": "CC0",
+  "author": "jankooiker",
+  "url": "https://freesound.org/s/237937/",
+  "title": "Knock on door",
+  "tags": [
+   "door",
+   "knock",
+   "knocking",
+   "knocks",
+   "three"
+  ],
+  "notes": "3 knuckle knocks on wooden door, dry and clean",
+  "duration": 0.768,
+  "hp": null,
+  "analysis": {
+   "onset": 0.04,
+   "peak_db": -4.5,
+   "rms_db": -26,
+   "active_db": -20.2,
+   "floor_db": -68.7,
+   "centroid_hz": 1415,
+   "flatness": 0.002,
+   "gain_rms": 1.03
+  },
+  "source": {
+   "freesound_id": 237937,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "knock_2",
+  "category": "house",
+  "kind": "knock",
+  "file": "house/knock_2.ogg",
+  "start": 0.09,
+  "end": 0.704,
+  "gain": 2.5,
+  "slices": [
+   [
+    0.085,
+    0.305
+   ],
+   [
+    0.305,
+    0.54
+   ],
+   [
+    0.54,
+    0.704
+   ]
+  ],
+  "license": "CC0",
+  "author": "Flem0527",
+  "url": "https://freesound.org/s/629987/",
+  "title": "Knocking on Wood Door (1)",
+  "tags": [
+   "door",
+   "doors",
+   "knock",
+   "knocking",
+   "knocks"
+  ],
+  "notes": "3 quick knocks on wooden door, clean",
+  "duration": 0.704,
+  "hp": null,
+  "analysis": {
+   "onset": 0.1,
+   "peak_db": -10.3,
+   "rms_db": -33.4,
+   "active_db": -28,
+   "floor_db": -70.5,
+   "centroid_hz": 1211,
+   "flatness": 0,
+   "gain_rms": 2.5
+  },
+  "source": {
+   "freesound_id": 629987,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "knock_3",
+  "category": "house",
+  "kind": "knock",
+  "file": "house/knock_3.ogg",
+  "start": 0.19,
+  "end": 0.94,
+  "gain": 8.31,
+  "slices": [
+   [
+    0.215,
+    0.49
+   ],
+   [
+    0.595,
+    0.88
+   ]
+  ],
+  "license": "CC0",
+  "author": "aoimotion",
+  "url": "https://freesound.org/s/728289/",
+  "title": "Toc toc (knocking on wooden door)",
+  "tags": [
+   "door",
+   "knock",
+   "wooden"
+  ],
+  "notes": "2 soft 'toc toc' knocks, quiet and clean",
+  "duration": 1.079,
+  "hp": null,
+  "analysis": {
+   "onset": 0.23,
+   "peak_db": -22.7,
+   "rms_db": -44.5,
+   "active_db": -38.4,
+   "floor_db": -87.9,
+   "centroid_hz": 498,
+   "flatness": 0,
+   "gain_rms": 8.31
+  },
+  "source": {
+   "freesound_id": 728289,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "handle_rattle_1",
+  "category": "house",
+  "kind": "handle_rattle",
+  "file": "house/handle_rattle_1.ogg",
+  "start": 0.01,
+  "end": 1.89,
+  "gain": 7.59,
+  "slices": [
+   [
+    0.02,
+    0.7
+   ],
+   [
+    0.83,
+    1.1
+   ],
+   [
+    1.27,
+    1.85
+   ]
+  ],
+  "license": "CC0",
+  "author": "CastIronCarousel",
+  "url": "https://freesound.org/s/216875/",
+  "title": "Locked doorknob rattle 3.wav",
+  "tags": [
+   "doorknob",
+   "handle",
+   "jiggle",
+   "locked",
+   "rattle"
+  ],
+  "notes": "locked doorknob jiggled 5 times, clean; gain limited by peak (-1 dBFS)",
+  "duration": 2.012,
+  "hp": null,
+  "analysis": {
+   "onset": 0.03,
+   "peak_db": -15.5,
+   "rms_db": -42.6,
+   "active_db": -37.8,
+   "floor_db": -64,
+   "centroid_hz": 2251,
+   "flatness": 0.014,
+   "gain_rms": 7.73
+  },
+  "source": {
+   "freesound_id": 216875,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "handle_rattle_2",
+  "category": "house",
+  "kind": "handle_rattle",
+  "file": "house/handle_rattle_2.ogg",
+  "start": 0.38,
+  "end": 5.53,
+  "gain": 0.85,
+  "slices": [
+   [
+    0.4,
+    1.21
+   ],
+   [
+    1.73,
+    2.28
+   ],
+   [
+    2.86,
+    4.25
+   ],
+   [
+    4.74,
+    5.48
+   ]
+  ],
+  "license": "CC0",
+  "author": "-+Fugu+-",
+  "url": "https://freesound.org/s/829092/",
+  "title": "locked door",
+  "tags": [
+   "door",
+   "handle",
+   "lock",
+   "locked",
+   "rattle"
+  ],
+  "notes": "locked door handle tried in 4 bursts (gated silence between)",
+  "duration": 5.692,
+  "hp": null,
+  "analysis": {
+   "onset": 0.42,
+   "peak_db": -0.8,
+   "rms_db": -23.6,
+   "active_db": -18.6,
+   "floor_db": -92.5,
+   "centroid_hz": 1793,
+   "flatness": 0.005,
+   "gain_rms": 0.85
+  },
+  "source": {
+   "freesound_id": 829092,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "door_slam_far_1",
+  "category": "house",
+  "kind": "door_slam",
+  "file": "house/door_slam_far_1.ogg",
+  "start": 0.88,
+  "end": 3.79,
+  "gain": 1.24,
+  "slices": null,
+  "license": "CC0",
+  "author": "IanStarGem",
+  "url": "https://freesound.org/s/478076/",
+  "title": "door close distant 1.wav",
+  "tags": [
+   "ambient",
+   "close",
+   "closing",
+   "distant",
+   "door"
+  ],
+  "notes": "door closing heard at a distance, natural room tail; latch noise before the slam",
+  "duration": 3.978,
+  "hp": null,
+  "analysis": {
+   "onset": 0.92,
+   "peak_db": -2.4,
+   "rms_db": -28.1,
+   "active_db": -21.8,
+   "floor_db": -60,
+   "centroid_hz": 1152,
+   "flatness": 0.001,
+   "gain_rms": 1.24
+  },
+  "source": {
+   "freesound_id": 478076,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "door_slam_far_2",
+  "category": "house",
+  "kind": "door_slam",
+  "file": "house/door_slam_far_2.ogg",
+  "start": 0.66,
+  "end": 1.34,
+  "gain": 0.41,
+  "slices": null,
+  "license": "CC0",
+  "author": "kd_jack",
+  "url": "https://freesound.org/s/217796/",
+  "title": "Door slam far.aiff",
+  "tags": [
+   "cerrar",
+   "cierre",
+   "close",
+   "closing",
+   "distance"
+  ],
+  "notes": "distant door slam with short room tail, clean",
+  "duration": 1.688,
+  "hp": null,
+  "analysis": {
+   "onset": 0.74,
+   "peak_db": -2.5,
+   "rms_db": -22.2,
+   "active_db": -12.3,
+   "floor_db": -67.5,
+   "centroid_hz": 1537,
+   "flatness": 0.002,
+   "gain_rms": 0.41
+  },
+  "source": {
+   "freesound_id": 217796,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "chair_drag_1",
+  "category": "house",
+  "kind": "chair_drag",
+  "file": "house/chair_drag_1.ogg",
+  "start": 0.08,
+  "end": 2.59,
+  "gain": 1.3,
+  "slices": null,
+  "license": "CC0",
+  "author": "dannydandanshababaloo",
+  "url": "https://freesound.org/s/593180/",
+  "title": "Chair Moving on Wood.wav",
+  "tags": [
+   "Chair",
+   "Creak",
+   "Creaking",
+   "Squeak",
+   "Squeaking"
+  ],
+  "notes": "chair moved on wooden floor, one ~2.5 s drag, very clean",
+  "duration": 3.456,
+  "hp": null,
+  "analysis": {
+   "onset": 0.14,
+   "peak_db": -9,
+   "rms_db": -25,
+   "active_db": -22.3,
+   "floor_db": -92.8,
+   "centroid_hz": 1045,
+   "flatness": 0,
+   "gain_rms": 1.3
+  },
+  "source": {
+   "freesound_id": 593180,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "chair_drag_2",
+  "category": "house",
+  "kind": "chair_drag",
+  "file": "house/chair_drag_2.ogg",
+  "start": 0.07,
+  "end": 2.52,
+  "gain": 1.21,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/485145/",
+  "title": "Wooden Chair Dragged Across Floor 3_3",
+  "tags": [
+   "Annoying",
+   "Ceramic",
+   "Chair",
+   "Design",
+   "Drag"
+  ],
+  "notes": "wooden chair dragged across floor (~2.4 s), clean",
+  "duration": 2.761,
+  "hp": null,
+  "analysis": {
+   "onset": 0.13,
+   "peak_db": -9.7,
+   "rms_db": -23.9,
+   "active_db": -21.7,
+   "floor_db": -69.5,
+   "centroid_hz": 1121,
+   "flatness": 0,
+   "gain_rms": 1.21
+  },
+  "source": {
+   "freesound_id": 485145,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "chair_drag_3",
+  "category": "house",
+  "kind": "chair_drag",
+  "file": "house/chair_drag_3.ogg",
+  "start": 0.33,
+  "end": 6.16,
+  "gain": 1,
+  "slices": [
+   [
+    0.33,
+    1.39
+   ],
+   [
+    2.32,
+    3.22
+   ],
+   [
+    4.49,
+    6.04
+   ]
+  ],
+  "license": "CC0",
+  "author": "harrietniamh",
+  "url": "https://freesound.org/s/219677/",
+  "title": "Wooden Chair Move.mp3",
+  "tags": [
+   "Chair",
+   "Creak",
+   "Drag",
+   "Scrape",
+   "Wood"
+  ],
+  "notes": "wooden chair moved in 4 short drags (use slices), low scrape",
+  "duration": 6.362,
+  "hp": null,
+  "analysis": {
+   "onset": 0.35,
+   "peak_db": -6.3,
+   "rms_db": -24.6,
+   "active_db": -20,
+   "floor_db": -66.4,
+   "centroid_hz": 535,
+   "flatness": 0,
+   "gain_rms": 1
+  },
+  "source": {
+   "freesound_id": 219677,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "thud_1",
+  "category": "house",
+  "kind": "thud",
+  "file": "house/thud_1.ogg",
+  "start": 1.21,
+  "end": 1.83,
+  "gain": 1.55,
+  "slices": null,
+  "license": "CC0",
+  "author": "Valerie-Vivegnis",
+  "url": "https://freesound.org/s/836521/",
+  "title": "Book dropped on table",
+  "tags": [
+   "bam",
+   "bang",
+   "drop",
+   "hit",
+   "impact"
+  ],
+  "notes": "book dropped on a table: slap + thud, very clean",
+  "duration": 2.52,
+  "hp": null,
+  "analysis": {
+   "onset": 1.23,
+   "peak_db": -3.2,
+   "rms_db": -31.6,
+   "active_db": -23.8,
+   "floor_db": -98.6,
+   "centroid_hz": 1831,
+   "flatness": 0.012,
+   "gain_rms": 1.55
+  },
+  "source": {
+   "freesound_id": 836521,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "thud_2",
+  "category": "house",
+  "kind": "thud",
+  "file": "house/thud_2.ogg",
+  "start": 0.0,
+  "end": 0.38,
+  "gain": 0.36,
+  "slices": null,
+  "license": "CC0",
+  "author": "DigestContent",
+  "url": "https://freesound.org/s/458877/",
+  "title": "Thump",
+  "tags": [
+   "Impact",
+   "Thump",
+   "bump",
+   "fall"
+  ],
+  "notes": "dull thump, mid-low (audible on small speakers)",
+  "duration": 1.461,
+  "hp": null,
+  "analysis": {
+   "onset": 0.06,
+   "peak_db": 0,
+   "rms_db": -24.2,
+   "active_db": -11.1,
+   "floor_db": -180,
+   "centroid_hz": 765,
+   "flatness": 0,
+   "gain_rms": 0.36
+  },
+  "source": {
+   "freesound_id": 458877,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "thud_3",
+  "category": "house",
+  "kind": "thud",
+  "file": "house/thud_3.ogg",
+  "start": 0.39,
+  "end": 2.59,
+  "gain": 0.9,
+  "slices": [
+   [
+    0.465,
+    0.66
+   ],
+   [
+    1.235,
+    1.46
+   ],
+   [
+    2.255,
+    2.53
+   ]
+  ],
+  "license": "CC0",
+  "author": "Mafon2",
+  "url": "https://freesound.org/s/264879/",
+  "title": "Three dull thumps with hammer",
+  "tags": [
+   "bass",
+   "dull",
+   "floor",
+   "heavy",
+   "hollow"
+  ],
+  "notes": "3 dull hollow thumps on a floor (use slices for single thuds)",
+  "duration": 2.76,
+  "hp": null,
+  "analysis": {
+   "onset": 0.48,
+   "peak_db": 0,
+   "rms_db": -29.3,
+   "active_db": -19.1,
+   "floor_db": -180,
+   "centroid_hz": 1942,
+   "flatness": 0.004,
+   "gain_rms": 0.9
+  },
+  "source": {
+   "freesound_id": 264879,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "shutter_bang_1",
+  "category": "house",
+  "kind": "shutter",
+  "file": "house/shutter_bang_1.mp3",
+  "start": 0.45,
+  "end": 5.36,
+  "gain": 0.75,
+  "slices": [
+   [
+    0.44,
+    1.21
+   ],
+   [
+    1.25,
+    1.56
+   ],
+   [
+    3.78,
+    4.57
+   ],
+   [
+    4.8,
+    4.97
+   ]
+  ],
+  "license": "CC0",
+  "author": "DJKaren",
+  "url": "https://freesound.org/s/829588/",
+  "title": "Open Window Banging In Wind",
+  "tags": [
+   "banging",
+   "gate",
+   "music",
+   "storm",
+   "weather"
+  ],
+  "notes": "window/gate banging in real wind (4 bangs), light wind noise underneath; fade in/out; cut from 1.20-6.60 s of the Freesound preview",
+  "duration": 5.448,
+  "hp": null,
+  "analysis": {
+   "onset": 0.46,
+   "peak_db": -1.2,
+   "rms_db": -25.7,
+   "active_db": -17.5,
+   "floor_db": -55.5,
+   "centroid_hz": 3177,
+   "flatness": 0.033,
+   "gain_rms": 0.75
+  },
+  "source": {
+   "freesound_id": 829588,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    1.2,
+    6.6
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "shutter_creak_1",
+  "category": "house",
+  "kind": "shutter",
+  "file": "house/shutter_creak_1.mp3",
+  "start": 0.07,
+  "end": 3.26,
+  "gain": 2.05,
+  "slices": [
+   [
+    0.14,
+    0.52
+   ],
+   [
+    1.82,
+    3.12
+   ]
+  ],
+  "license": "CC0",
+  "author": "kyles",
+  "url": "https://freesound.org/s/450381/",
+  "title": "wood window shutter very stiff heavy creak on offmic.flac",
+  "tags": [
+   "creak",
+   "shutter",
+   "stiff",
+   "window",
+   "wood"
+  ],
+  "notes": "stiff heavy wooden window shutter creaking (2 creaks), clean; gain limited by peak (-1 dBFS); cut from 0.00-4.33 s of the Freesound preview",
+  "duration": 4.344,
+  "hp": null,
+  "analysis": {
+   "onset": 0.16,
+   "peak_db": -3.1,
+   "rms_db": -35.8,
+   "active_db": -28.2,
+   "floor_db": -81.1,
+   "centroid_hz": 4356,
+   "flatness": 0.068,
+   "gain_rms": 2.57
+  },
+  "source": {
+   "freesound_id": 450381,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    4.33
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "shutter_rattle_1",
+  "category": "house",
+  "kind": "shutter",
+  "file": "house/shutter_rattle_1.ogg",
+  "start": 0.15,
+  "end": 7.17,
+  "gain": 0.65,
+  "slices": [
+   [
+    0.15,
+    0.6
+   ],
+   [
+    1.13,
+    2.2
+   ],
+   [
+    3.84,
+    4.59
+   ],
+   [
+    5.38,
+    6.56
+   ]
+  ],
+  "license": "CC0",
+  "author": "kyles",
+  "url": "https://freesound.org/s/455758/",
+  "title": "door wood old with inlaid glass close hard rattle or window pane shutter.flac",
+  "tags": [
+   "close",
+   "door",
+   "flac",
+   "glass",
+   "hard"
+  ],
+  "notes": "old wooden door with inlaid glass closed hard: wood knock + glass rattle (works as window rattle)",
+  "duration": 7.776,
+  "hp": null,
+  "analysis": {
+   "onset": 0.17,
+   "peak_db": 1.6,
+   "rms_db": -25.6,
+   "active_db": -16.3,
+   "floor_db": -56.9,
+   "centroid_hz": 3890,
+   "flatness": 0.116,
+   "gain_rms": 0.65
+  },
+  "source": {
+   "freesound_id": 455758,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_1",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_1.ogg",
+  "start": 0.0,
+  "end": 0.46,
+  "gain": 1.53,
+  "slices": null,
+  "license": "CC0",
+  "author": "carrigsound",
+  "url": "https://freesound.org/s/32643/",
+  "title": "Step 6.wav",
+  "tags": [
+   "environmental-sounds-research",
+   "footstep",
+   "rubber",
+   "shoe"
+  ],
+  "notes": "rubber shoe on tiled kitchen floor, unprocessed; low hum under it; suggest highpass ~150 Hz; gain limited by peak (-1 dBFS)",
+  "duration": 0.461,
+  "hp": 150,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -4.7,
+   "rms_db": -30.6,
+   "active_db": -27.6,
+   "floor_db": -46.3,
+   "centroid_hz": 1203,
+   "flatness": 0.008,
+   "gain_rms": 2.4
+  },
+  "source": {
+   "freesound_id": 32643,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_2",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_2.ogg",
+  "start": 0.0,
+  "end": 0.34,
+  "gain": 1.55,
+  "slices": null,
+  "license": "CC0",
+  "author": "carrigsound",
+  "url": "https://freesound.org/s/32637/",
+  "title": "Step 11.wav",
+  "tags": [
+   "footstep",
+   "rubber",
+   "shoe"
+  ],
+  "notes": "rubber shoe on tile, heel+toe; low hum under it; suggest highpass ~150 Hz; gain limited by peak (-1 dBFS)",
+  "duration": 0.43,
+  "hp": 150,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -4.8,
+   "rms_db": -25.9,
+   "active_db": -25.7,
+   "floor_db": -41.6,
+   "centroid_hz": 1304,
+   "flatness": 0.009,
+   "gain_rms": 1.93
+  },
+  "source": {
+   "freesound_id": 32637,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_3",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_3.ogg",
+  "start": 0.0,
+  "end": 0.478,
+  "gain": 1.77,
+  "slices": null,
+  "license": "CC0",
+  "author": "carrigsound",
+  "url": "https://freesound.org/s/32642/",
+  "title": "Step 5.wav",
+  "tags": [
+   "footstep",
+   "rubber",
+   "shoe"
+  ],
+  "notes": "rubber shoe on tile, heel+toe; low hum under it; suggest highpass ~150 Hz; gain limited by peak (-1 dBFS)",
+  "duration": 0.478,
+  "hp": 150,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -6,
+   "rms_db": -30.7,
+   "active_db": -27.5,
+   "floor_db": -42.8,
+   "centroid_hz": 1347,
+   "flatness": 0.015,
+   "gain_rms": 2.36
+  },
+  "source": {
+   "freesound_id": 32642,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_4",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_4.ogg",
+  "start": 0.0,
+  "end": 0.29,
+  "gain": 2.43,
+  "slices": null,
+  "license": "CC0",
+  "author": "carrigsound",
+  "url": "https://freesound.org/s/32638/",
+  "title": "Step 12.wav",
+  "tags": [
+   "footstep",
+   "rubber",
+   "shoe"
+  ],
+  "notes": "rubber shoe on tile, short; low hum under it; suggest highpass ~150 Hz; gain limited by peak (-1 dBFS)",
+  "duration": 0.303,
+  "hp": 150,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -8.7,
+   "rms_db": -26.9,
+   "active_db": -29.3,
+   "floor_db": -48.4,
+   "centroid_hz": 1493,
+   "flatness": 0.008,
+   "gain_rms": 2.91
+  },
+  "source": {
+   "freesound_id": 32638,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_5",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_5.ogg",
+  "start": 0.0,
+  "end": 0.441,
+  "gain": 2.42,
+  "slices": null,
+  "license": "CC0",
+  "author": "carrigsound",
+  "url": "https://freesound.org/s/32636/",
+  "title": "Step 10.wav",
+  "tags": [
+   "footstep",
+   "rubber",
+   "shoe"
+  ],
+  "notes": "rubber shoe on tile, heel+toe; low hum under it; suggest highpass ~150 Hz",
+  "duration": 0.441,
+  "hp": 150,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -9.2,
+   "rms_db": -26.2,
+   "active_db": -27.7,
+   "floor_db": -45.2,
+   "centroid_hz": 1380,
+   "flatness": 0.015,
+   "gain_rms": 2.42
+  },
+  "source": {
+   "freesound_id": 32636,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_6",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_6.ogg",
+  "start": 0.01,
+  "end": 0.34,
+  "gain": 2.98,
+  "slices": null,
+  "license": "CC0",
+  "author": "carrigsound",
+  "url": "https://freesound.org/s/32635/",
+  "title": "Step 1.wav",
+  "tags": [
+   "footstep",
+   "rubber",
+   "shoe"
+  ],
+  "notes": "rubber shoe on tile, softer; low hum under it; suggest highpass ~150 Hz; gain limited by peak (-1 dBFS)",
+  "duration": 0.39,
+  "hp": 150,
+  "analysis": {
+   "onset": 0.02,
+   "peak_db": -10.5,
+   "rms_db": -36,
+   "active_db": -32.5,
+   "floor_db": -50.4,
+   "centroid_hz": 1847,
+   "flatness": 0.01,
+   "gain_rms": 4.21
+  },
+  "source": {
+   "freesound_id": 32635,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_7",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_7.ogg",
+  "start": 0.0,
+  "end": 0.68,
+  "gain": 5.23,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/483935/",
+  "title": "Ceramic Floor Rubber Shoe Footstep 1_2",
+  "tags": [
+   "Bathroom",
+   "Ceramic",
+   "Design",
+   "Floor",
+   "Foley"
+  ],
+  "notes": "rubber shoe on ceramic floor, denoised, clean single step",
+  "duration": 1.004,
+  "hp": null,
+  "analysis": {
+   "onset": 0.02,
+   "peak_db": -16.4,
+   "rms_db": -46.2,
+   "active_db": -34.4,
+   "floor_db": -96,
+   "centroid_hz": 1110,
+   "flatness": 0.001,
+   "gain_rms": 5.23
+  },
+  "source": {
+   "freesound_id": 483935,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_tile_8",
+  "category": "steps",
+  "kind": "step_tile",
+  "file": "steps/step_tile_8.ogg",
+  "start": 0.0,
+  "end": 0.82,
+  "gain": 37.09,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/483936/",
+  "title": "Ceramic Floor Rubber Shoe Footstep 1_1",
+  "tags": [
+   "Bathroom",
+   "Ceramic",
+   "Design",
+   "Floor",
+   "Foley"
+  ],
+  "notes": "rubber shoe on ceramic floor, denoised, quiet (high gain); gain limited by peak (-1 dBFS)",
+  "duration": 0.922,
+  "hp": null,
+  "analysis": {
+   "onset": 0.04,
+   "peak_db": -32,
+   "rms_db": -58.3,
+   "active_db": -52.1,
+   "floor_db": -94.9,
+   "centroid_hz": 2820,
+   "flatness": 0.02,
+   "gain_rms": 40.18
+  },
+  "source": {
+   "freesound_id": 483936,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_1",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_1.ogg",
+  "start": 0.0,
+  "end": 0.32,
+  "gain": 0.38,
+  "slices": null,
+  "license": "CC0",
+  "author": "Notarget",
+  "url": "https://freesound.org/s/434756/",
+  "title": "Wood step Sample 1",
+  "tags": [
+   "floor",
+   "foot",
+   "footstep",
+   "shoe",
+   "step"
+  ],
+  "notes": "shoe on wooden floor, hollow thump, clean",
+  "duration": 0.572,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -0.5,
+   "rms_db": -19.1,
+   "active_db": -11.5,
+   "floor_db": -78.9,
+   "centroid_hz": 1020,
+   "flatness": 0,
+   "gain_rms": 0.38
+  },
+  "source": {
+   "freesound_id": 434756,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_2",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_2.ogg",
+  "start": 0.0,
+  "end": 0.293,
+  "gain": 0.44,
+  "slices": null,
+  "license": "CC0",
+  "author": "Notarget",
+  "url": "https://freesound.org/s/434757/",
+  "title": "Wood step Sample 2",
+  "tags": [
+   "floor",
+   "foot",
+   "footstep",
+   "shoe",
+   "step"
+  ],
+  "notes": "shoe on wooden floor, short",
+  "duration": 0.293,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": 0.1,
+   "rms_db": -14.4,
+   "active_db": -12.9,
+   "floor_db": -47.6,
+   "centroid_hz": 1145,
+   "flatness": 0.001,
+   "gain_rms": 0.44
+  },
+  "source": {
+   "freesound_id": 434757,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_3",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_3.ogg",
+  "start": 0.0,
+  "end": 0.33,
+  "gain": 0.64,
+  "slices": null,
+  "license": "CC0",
+  "author": "Notarget",
+  "url": "https://freesound.org/s/434758/",
+  "title": "Wood step sample 3",
+  "tags": [
+   "floor",
+   "foot",
+   "footstep",
+   "shoe",
+   "step"
+  ],
+  "notes": "shoe on wooden floor, short",
+  "duration": 0.383,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": 0.1,
+   "rms_db": -18.2,
+   "active_db": -16.1,
+   "floor_db": -46.8,
+   "centroid_hz": 1573,
+   "flatness": 0.002,
+   "gain_rms": 0.64
+  },
+  "source": {
+   "freesound_id": 434758,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_4",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_4.ogg",
+  "start": 0.0,
+  "end": 0.32,
+  "gain": 0.48,
+  "slices": null,
+  "license": "CC0",
+  "author": "Notarget",
+  "url": "https://freesound.org/s/434759/",
+  "title": "Wood step Sample 4",
+  "tags": [
+   "floor",
+   "foot",
+   "footstep",
+   "shoe",
+   "step"
+  ],
+  "notes": "shoe on wooden floor, short",
+  "duration": 0.362,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": 0,
+   "rms_db": -15.7,
+   "active_db": -13.6,
+   "floor_db": -47.9,
+   "centroid_hz": 1093,
+   "flatness": 0.001,
+   "gain_rms": 0.48
+  },
+  "source": {
+   "freesound_id": 434759,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_5",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_5.ogg",
+  "start": 0.0,
+  "end": 0.45,
+  "gain": 9.3,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/503909/",
+  "title": "Wood Floor Rubber Shoe Footstep 1_7",
+  "tags": [
+   "Barefoot",
+   "Boot",
+   "Design",
+   "Feet",
+   "Floor"
+  ],
+  "notes": "rubber shoe on wood, denoised; end trimmed before the sole squeak",
+  "duration": 1.018,
+  "hp": null,
+  "analysis": {
+   "onset": 0.03,
+   "peak_db": -20.1,
+   "rms_db": -50.8,
+   "active_db": -39.4,
+   "floor_db": -89.4,
+   "centroid_hz": 4445,
+   "flatness": 0.096,
+   "gain_rms": 9.3
+  },
+  "source": {
+   "freesound_id": 503909,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_6",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_6.ogg",
+  "start": 0.0,
+  "end": 0.45,
+  "gain": 12.29,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/503908/",
+  "title": "Wood Floor Rubber Shoe Footstep 1_6",
+  "tags": [
+   "Barefoot",
+   "Boot",
+   "Design",
+   "Feet",
+   "Floor"
+  ],
+  "notes": "rubber shoe on wood, denoised; end trimmed before the sole squeak; gain limited by peak (-1 dBFS)",
+  "duration": 0.93,
+  "hp": null,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -20.4,
+   "rms_db": -52.6,
+   "active_db": -42.5,
+   "floor_db": -93.1,
+   "centroid_hz": 5014,
+   "flatness": 0.14,
+   "gain_rms": 13.31
+  },
+  "source": {
+   "freesound_id": 503908,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_7",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_7.ogg",
+  "start": 0.0,
+  "end": 0.45,
+  "gain": 27.26,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/503913/",
+  "title": "Wood Floor Rubber Shoe Footstep 1_3",
+  "tags": [
+   "Barefoot",
+   "Boot",
+   "Design",
+   "Feet",
+   "Floor"
+  ],
+  "notes": "rubber shoe on wood, denoised, quiet; end trimmed before the sole squeak",
+  "duration": 1.017,
+  "hp": null,
+  "analysis": {
+   "onset": 0.02,
+   "peak_db": -29.6,
+   "rms_db": -57.7,
+   "active_db": -48.7,
+   "floor_db": -91.6,
+   "centroid_hz": 6805,
+   "flatness": 0.228,
+   "gain_rms": 27.26
+  },
+  "source": {
+   "freesound_id": 503913,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_wood_8",
+  "category": "steps",
+  "kind": "step_wood",
+  "file": "steps/step_wood_8.ogg",
+  "start": 0.0,
+  "end": 0.45,
+  "gain": 15.65,
+  "slices": null,
+  "license": "CC0",
+  "author": "Joao_Janz",
+  "url": "https://freesound.org/s/503910/",
+  "title": "Wood Floor Rubber Shoe Footstep 1_10",
+  "tags": [
+   "Barefoot",
+   "Boot",
+   "Design",
+   "Feet",
+   "Floor"
+  ],
+  "notes": "rubber shoe on wood, denoised, quiet; end trimmed before the sole squeak",
+  "duration": 0.911,
+  "hp": null,
+  "analysis": {
+   "onset": 0.02,
+   "peak_db": -24.6,
+   "rms_db": -50.3,
+   "active_db": -43.9,
+   "floor_db": -88.8,
+   "centroid_hz": 6464,
+   "flatness": 0.26,
+   "gain_rms": 15.65
+  },
+  "source": {
+   "freesound_id": 503910,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "steps_upstairs_1",
+  "category": "steps",
+  "kind": "steps_upstairs",
+  "file": "steps/steps_upstairs_1.ogg",
+  "start": 0.05,
+  "end": 4.14,
+  "gain": 0.89,
+  "slices": [
+   [
+    0.055,
+    0.35
+   ],
+   [
+    0.365,
+    0.605
+   ],
+   [
+    0.605,
+    0.905
+   ],
+   [
+    0.905,
+    1.195
+   ],
+   [
+    1.195,
+    1.57
+   ],
+   [
+    1.755,
+    2.12
+   ],
+   [
+    2.465,
+    2.82
+   ],
+   [
+    3.175,
+    3.51
+   ],
+   [
+    3.825,
+    4.11
+   ]
+  ],
+  "license": "CC0",
+  "author": "wlabarron",
+  "url": "https://freesound.org/s/451238/",
+  "title": "Thumping/walking from upstairs",
+  "tags": [
+   "apartments",
+   "creaking",
+   "feet",
+   "flats",
+   "floor"
+  ],
+  "notes": "real thumping/walking heard through the ceiling (9 steps, ~4 s); bass-heavy",
+  "duration": 4.216,
+  "hp": null,
+  "analysis": {
+   "onset": 0.07,
+   "peak_db": 0,
+   "rms_db": -22.7,
+   "active_db": -19,
+   "floor_db": -51.9,
+   "centroid_hz": 439,
+   "flatness": 0,
+   "gain_rms": 0.89
+  },
+  "source": {
+   "freesound_id": 451238,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "steps_upstairs_2",
+  "category": "steps",
+  "kind": "steps_upstairs",
+  "file": "steps/steps_upstairs_2.mp3",
+  "start": 0.3,
+  "end": 5.62,
+  "gain": 0.98,
+  "slices": [
+   [
+    0.295,
+    0.585
+   ],
+   [
+    0.585,
+    0.92
+   ],
+   [
+    2.025,
+    2.305
+   ],
+   [
+    2.305,
+    2.64
+   ],
+   [
+    2.675,
+    3.02
+   ],
+   [
+    3.955,
+    4.175
+   ],
+   [
+    4.175,
+    4.56
+   ],
+   [
+    4.56,
+    4.91
+   ]
+  ],
+  "license": "CC0",
+  "author": "APallot",
+  "url": "https://freesound.org/s/389516/",
+  "title": "Banging upstairs.wav",
+  "tags": [
+   "above",
+   "banging",
+   "clunk",
+   "drop",
+   "dropping"
+  ],
+  "notes": "heavy bangs/steps upstairs heard from below, slow; clean; cut from 0.90-6.60 s of the Freesound preview",
+  "duration": 5.736,
+  "hp": null,
+  "analysis": {
+   "onset": 0.31,
+   "peak_db": -2.4,
+   "rms_db": -28.7,
+   "active_db": -19.8,
+   "floor_db": -72,
+   "centroid_hz": 982,
+   "flatness": 0,
+   "gain_rms": 0.98
+  },
+  "source": {
+   "freesound_id": 389516,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.9,
+    6.6
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "run_upstairs_1",
+  "category": "steps",
+  "kind": "run_upstairs",
+  "file": "steps/run_upstairs_1.mp3",
+  "start": 0.22,
+  "end": 3.53,
+  "gain": 4.34,
+  "slices": null,
+  "license": "CC0",
+  "author": "TheCurlyOne",
+  "url": "https://freesound.org/s/434551/",
+  "title": "Running Downstairs In The Distance (With Extra!).flac",
+  "tags": [
+   "callum",
+   "callum-hayler-magenis",
+   "callumhaylermagenis",
+   "curly-one",
+   "curlyone"
+  ],
+  "notes": "someone running down wooden stairs in the distance (~3 s burst); gain limited by peak (-1 dBFS); cut from 3.40-7.10 s of the Freesound preview",
+  "duration": 3.736,
+  "hp": null,
+  "analysis": {
+   "onset": 0.28,
+   "peak_db": -13.8,
+   "rms_db": -35.1,
+   "active_db": -36.5,
+   "floor_db": -60.6,
+   "centroid_hz": 552,
+   "flatness": 0.001,
+   "gain_rms": 6.68
+  },
+  "source": {
+   "freesound_id": 434551,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    3.4,
+    7.1
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "run_upstairs_2",
+  "category": "steps",
+  "kind": "run_upstairs",
+  "file": "steps/run_upstairs_2.ogg",
+  "start": 0.17,
+  "end": 4.19,
+  "gain": 1.08,
+  "slices": null,
+  "license": "CC0",
+  "author": "mlsulli",
+  "url": "https://freesound.org/s/234860/",
+  "title": "Footsteps_Running_Wooden Floor.wav",
+  "tags": [
+   "footsteps",
+   "run",
+   "shoes",
+   "walk",
+   "walking"
+  ],
+  "notes": "close running footsteps on wooden floor (filter/occlude for 'upstairs'); gain limited by peak (-1 dBFS)",
+  "duration": 4.348,
+  "hp": null,
+  "analysis": {
+   "onset": 0.19,
+   "peak_db": -1.6,
+   "rms_db": -30.4,
+   "active_db": -21.9,
+   "floor_db": -67.6,
+   "centroid_hz": 1013,
+   "flatness": 0.001,
+   "gain_rms": 1.25
+  },
+  "source": {
+   "freesound_id": 234860,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "cough_1",
+  "category": "human",
+  "kind": "cough",
+  "file": "human/cough_1.ogg",
+  "start": 0.67,
+  "end": 2.64,
+  "gain": 0.58,
+  "slices": [
+   [
+    0.685,
+    1.075
+   ],
+   [
+    1.075,
+    1.35
+   ],
+   [
+    1.875,
+    2.2
+   ],
+   [
+    2.325,
+    2.61
+   ]
+  ],
+  "license": "CC0",
+  "author": "Valerie-Vivegnis",
+  "url": "https://freesound.org/s/758007/",
+  "title": "Dry cough - woman",
+  "tags": [
+   "Cough",
+   "Coughing",
+   "Field-recording",
+   "Voices",
+   "Woman"
+  ],
+  "notes": "dry cough of a woman, 4 short coughs (slices give single coughs), field recording, clean",
+  "duration": 4.83,
+  "hp": null,
+  "analysis": {
+   "onset": 0.7,
+   "peak_db": -0.6,
+   "rms_db": -25.4,
+   "active_db": -15.3,
+   "floor_db": -78.5,
+   "centroid_hz": 4773,
+   "flatness": 0.06,
+   "gain_rms": 0.58
+  },
+  "source": {
+   "freesound_id": 758007,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "cough_2",
+  "category": "human",
+  "kind": "cough",
+  "file": "human/cough_2.ogg",
+  "start": 0.06,
+  "end": 1.55,
+  "gain": 2.47,
+  "slices": [
+   [
+    0.085,
+    0.51
+   ],
+   [
+    0.745,
+    1.0
+   ]
+  ],
+  "license": "CC0",
+  "author": "digiella",
+  "url": "https://freesound.org/s/701403/",
+  "title": "small cough.wav",
+  "tags": [
+   "cough",
+   "coughing",
+   "ill",
+   "sick"
+  ],
+  "notes": "small dry cough x2, unvoiced",
+  "duration": 1.649,
+  "hp": null,
+  "analysis": {
+   "onset": 0.1,
+   "peak_db": -12.9,
+   "rms_db": -36.3,
+   "active_db": -27.8,
+   "floor_db": -68.6,
+   "centroid_hz": 4782,
+   "flatness": 0.077,
+   "gain_rms": 2.47
+  },
+  "source": {
+   "freesound_id": 701403,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "cough_3",
+  "category": "human",
+  "kind": "cough",
+  "file": "human/cough_3.ogg",
+  "start": 0.07,
+  "end": 1.09,
+  "gain": 0.95,
+  "slices": [
+   [
+    0.07,
+    0.44
+   ],
+   [
+    0.51,
+    1.0
+   ]
+  ],
+  "license": "CC0",
+  "author": "OwlStorm",
+  "url": "https://freesound.org/s/151213/",
+  "title": "Cough Female",
+  "tags": [
+   "clean",
+   "cough",
+   "female",
+   "hack",
+   "sick"
+  ],
+  "notes": "female cough x2, voiced (younger); pitch down ~0.85 for an old woman",
+  "duration": 1.115,
+  "hp": null,
+  "analysis": {
+   "onset": 0.09,
+   "peak_db": -2.9,
+   "rms_db": -24.2,
+   "active_db": -19.5,
+   "floor_db": -65.6,
+   "centroid_hz": 3776,
+   "flatness": 0.036,
+   "gain_rms": 0.95
+  },
+  "source": {
+   "freesound_id": 151213,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "blow_candle_1",
+  "category": "human",
+  "kind": "blow",
+  "file": "human/blow_candle_1.ogg",
+  "start": 1.14,
+  "end": 2.63,
+  "gain": 1.53,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "alexarje",
+  "url": "https://freesound.org/s/863300/",
+  "title": "Blowing Candle (SoundAction 322)",
+  "tags": [
+   "blowing",
+   "blowing-candle",
+   "candle",
+   "exhaling",
+   "face"
+  ],
+  "notes": "real candle being blown out, soft 'fff', clean",
+  "duration": 2.987,
+  "hp": null,
+  "analysis": {
+   "onset": 1.22,
+   "peak_db": -4.7,
+   "rms_db": -33.4,
+   "active_db": -23.7,
+   "floor_db": -63.4,
+   "centroid_hz": 2950,
+   "flatness": 0.016,
+   "gain_rms": 1.53
+  },
+  "source": {
+   "freesound_id": 863300,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "blow_candle_2",
+  "category": "human",
+  "kind": "blow",
+  "file": "human/blow_candle_2.ogg",
+  "start": 1.09,
+  "end": 2.75,
+  "gain": 5.69,
+  "slices": null,
+  "license": "CC0",
+  "author": "4Cairnz",
+  "url": "https://freesound.org/s/689632/",
+  "title": "Blow2.wav",
+  "tags": [
+   "air",
+   "blow",
+   "mouth",
+   "wind"
+  ],
+  "notes": "soft mouth blow / breath out (~1.6 s), very clean",
+  "duration": 3.704,
+  "hp": null,
+  "analysis": {
+   "onset": 1.11,
+   "peak_db": -20.2,
+   "rms_db": -42.6,
+   "active_db": -35.1,
+   "floor_db": -82.4,
+   "centroid_hz": 6875,
+   "flatness": 0.118,
+   "gain_rms": 5.69
+  },
+  "source": {
+   "freesound_id": 689632,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "blow_candle_3",
+  "category": "human",
+  "kind": "blow",
+  "file": "human/blow_candle_3.ogg",
+  "start": 0.17,
+  "end": 0.76,
+  "gain": 0.76,
+  "slices": null,
+  "license": "CC0",
+  "author": "Reitanna",
+  "url": "https://freesound.org/s/242867/",
+  "title": "blowing out candle.wav",
+  "tags": [
+   "blow",
+   "breath",
+   "candle"
+  ],
+  "notes": "short candle blow-out puff, clean",
+  "duration": 0.796,
+  "hp": null,
+  "analysis": {
+   "onset": 0.25,
+   "peak_db": -4.4,
+   "rms_db": -26.6,
+   "active_db": -17.6,
+   "floor_db": -68.7,
+   "centroid_hz": 2297,
+   "flatness": 0.002,
+   "gain_rms": 0.76
+  },
+  "source": {
+   "freesound_id": 242867,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "match_1",
+  "category": "fire",
+  "kind": "match",
+  "file": "fire/match_1.ogg",
+  "start": 0.03,
+  "end": 1.77,
+  "gain": 1.3,
+  "slices": null,
+  "license": "CC0",
+  "author": "Bertsz",
+  "url": "https://freesound.org/s/524306/",
+  "title": "Match strike",
+  "tags": [
+   "burning",
+   "fire",
+   "flame",
+   "ignite",
+   "light"
+  ],
+  "notes": "match strike + ignite + short burn, gated; gain limited by peak (-1 dBFS)",
+  "duration": 2.143,
+  "hp": null,
+  "analysis": {
+   "onset": 0.05,
+   "peak_db": -3.2,
+   "rms_db": -33.3,
+   "active_db": -25.6,
+   "floor_db": -180,
+   "centroid_hz": 6215,
+   "flatness": 0.24,
+   "gain_rms": 1.9
+  },
+  "source": {
+   "freesound_id": 524306,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "match_2",
+  "category": "fire",
+  "kind": "match",
+  "file": "fire/match_2.ogg",
+  "start": 0.0,
+  "end": 1.79,
+  "gain": 1.92,
+  "slices": null,
+  "license": "CC0",
+  "author": "magnuswaker",
+  "url": "https://freesound.org/s/522166/",
+  "title": "Lit Match 1",
+  "tags": [
+   "effect",
+   "flame",
+   "lit",
+   "match",
+   "matchbox"
+  ],
+  "notes": "safety match lit: strike + sizzle; gain limited by peak (-1 dBFS)",
+  "duration": 1.893,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -0.4,
+   "rms_db": -41.2,
+   "active_db": -30.3,
+   "floor_db": -67.4,
+   "centroid_hz": 7711,
+   "flatness": 0.431,
+   "gain_rms": 3.28
+  },
+  "source": {
+   "freesound_id": 522166,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "flame_1",
+  "category": "fire",
+  "kind": "flame",
+  "file": "fire/flame_1.ogg",
+  "start": 0.0,
+  "end": 0.7,
+  "gain": 3.82,
+  "slices": null,
+  "license": "CC0",
+  "author": "brachern",
+  "url": "https://freesound.org/s/398448/",
+  "title": "Match Ignite (No Strike)",
+  "tags": [
+   "candle",
+   "fire",
+   "flame",
+   "ignite",
+   "light"
+  ],
+  "notes": "match flaring up without the strike: soft 'fsss' of a small flame; gain limited by peak (-1 dBFS)",
+  "duration": 0.848,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -11.1,
+   "rms_db": -35.9,
+   "active_db": -32.3,
+   "floor_db": -49.3,
+   "centroid_hz": 6447,
+   "flatness": 0.301,
+   "gain_rms": 4.13
+  },
+  "source": {
+   "freesound_id": 398448,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "flame_2",
+  "category": "fire",
+  "kind": "flame",
+  "file": "fire/flame_2.ogg",
+  "start": 0.03,
+  "end": 1.56,
+  "gain": 0.65,
+  "slices": null,
+  "license": "CC0",
+  "author": "Jo000",
+  "url": "https://freesound.org/s/687010/",
+  "title": "Fire Ignite.wav",
+  "tags": [
+   "burn",
+   "burning",
+   "crackling",
+   "fire",
+   "flame"
+  ],
+  "notes": "small fire ignite whoosh; low rumble, faint HF whine; suggest highpass ~200 Hz",
+  "duration": 1.719,
+  "hp": 200,
+  "analysis": {
+   "onset": 0.08,
+   "peak_db": 0.1,
+   "rms_db": -19.7,
+   "active_db": -16.2,
+   "floor_db": -54.7,
+   "centroid_hz": 1814,
+   "flatness": 0.002,
+   "gain_rms": 0.65
+  },
+  "source": {
+   "freesound_id": 687010,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "alarm_tick_1",
+  "category": "clocks",
+  "kind": "alarm_tick",
+  "file": "clocks/alarm_tick_1.mp3",
+  "start": 0.0,
+  "end": 6.0,
+  "gain": 1.05,
+  "slices": [
+   [
+    1.826,
+    1.966
+   ],
+   [
+    2.129,
+    2.353
+   ],
+   [
+    2.422,
+    2.592
+   ],
+   [
+    2.726,
+    2.95
+   ],
+   [
+    3.019,
+    3.161
+   ],
+   [
+    3.322,
+    3.546
+   ],
+   [
+    3.616,
+    3.786
+   ],
+   [
+    3.919,
+    4.143
+   ]
+  ],
+  "license": "CC0",
+  "author": "cabled_mess",
+  "url": "https://freesound.org/s/489706/",
+  "title": "20180130_Mechanical alarm clock ticking",
+  "tags": [
+   "alarm",
+   "clock",
+   "mechanical",
+   "onesoundperday2018",
+   "tick"
+  ],
+  "notes": "mechanical wind-up alarm clock, ~3.3 ticks/s, alternating strong tic / weak tac, metallic, clean; slices: even index = loud tic, odd = soft tac; cut from 0.00-6.00 s of the Freesound preview",
+  "duration": 6.0,
+  "hp": null,
+  "analysis": {
+   "onset": 0.02,
+   "peak_db": -2.7,
+   "rms_db": -27.2,
+   "active_db": -20.4,
+   "floor_db": -64.4,
+   "centroid_hz": 5787,
+   "flatness": 0.048,
+   "gain_rms": 1.05
+  },
+  "source": {
+   "freesound_id": 489706,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    6.0
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "alarm_tick_2",
+  "category": "clocks",
+  "kind": "alarm_tick",
+  "file": "clocks/alarm_tick_2.mp3",
+  "start": 0.33,
+  "end": 6.571,
+  "gain": 10.58,
+  "slices": [
+   [
+    2.381,
+    2.467
+   ],
+   [
+    2.63,
+    2.694
+   ],
+   [
+    2.836,
+    2.913
+   ],
+   [
+    3.087,
+    3.151
+   ],
+   [
+    3.295,
+    3.373
+   ],
+   [
+    3.544,
+    3.608
+   ],
+   [
+    3.753,
+    3.835
+   ],
+   [
+    4.003,
+    4.071
+   ]
+  ],
+  "license": "CC0",
+  "author": "Pat_99",
+  "url": "https://freesound.org/s/451637/",
+  "title": "Old_Clockwork.m4a",
+  "tags": [
+   "Clock",
+   "Nostalgia",
+   "Ticking"
+  ],
+  "notes": "old clockwork, fast ~4.5 ticks/s, quiet but clean; slices alternate soft (even) / louder (odd)",
+  "duration": 6.571,
+  "hp": null,
+  "analysis": {
+   "onset": 0.34,
+   "peak_db": -24.3,
+   "rms_db": -51.1,
+   "active_db": -40.5,
+   "floor_db": -73.1,
+   "centroid_hz": 5488,
+   "flatness": 0.042,
+   "gain_rms": 10.58
+  },
+  "source": {
+   "freesound_id": 451637,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "clock_tick_1",
+  "category": "clocks",
+  "kind": "clock_tick",
+  "file": "clocks/clock_tick_1.mp3",
+  "start": 0.08,
+  "end": 6.6,
+  "gain": 1.41,
+  "slices": [
+   [
+    1.505,
+    1.7
+   ],
+   [
+    2.085,
+    2.29
+   ],
+   [
+    2.505,
+    2.72
+   ],
+   [
+    3.075,
+    3.28
+   ],
+   [
+    3.505,
+    3.7
+   ],
+   [
+    4.075,
+    4.26
+   ],
+   [
+    4.505,
+    4.69
+   ],
+   [
+    5.085,
+    5.26
+   ]
+  ],
+  "license": "CC0",
+  "author": "Duasun",
+  "url": "https://freesound.org/s/323626/",
+  "title": "Old clock tick-tock",
+  "tags": [
+   "antique",
+   "clock",
+   "clockwork",
+   "grandfather",
+   "grandfather-clock"
+  ],
+  "notes": "old (grandfather) clock tick-tock, loud and clean, alternating tick/tock timbres; slices alternate tock (even) / tick (odd); cut from 0.00-6.60 s of the Freesound preview",
+  "duration": 6.6,
+  "hp": null,
+  "analysis": {
+   "onset": 0.11,
+   "peak_db": -1.8,
+   "rms_db": -34.5,
+   "active_db": -23,
+   "floor_db": -57.4,
+   "centroid_hz": 6985,
+   "flatness": 0.228,
+   "gain_rms": 1.41
+  },
+  "source": {
+   "freesound_id": 323626,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    6.6
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "clock_tick_2",
+  "category": "clocks",
+  "kind": "clock_tick",
+  "file": "clocks/clock_tick_2.mp3",
+  "start": 0.19,
+  "end": 5.016,
+  "gain": 1.1,
+  "slices": [
+   [
+    0.956,
+    1.072
+   ],
+   [
+    1.325,
+    1.455
+   ],
+   [
+    1.694,
+    1.802
+   ],
+   [
+    2.061,
+    2.285
+   ],
+   [
+    2.433,
+    2.513
+   ],
+   [
+    2.798,
+    2.924
+   ],
+   [
+    3.169,
+    3.265
+   ],
+   [
+    3.536,
+    3.644
+   ]
+  ],
+  "license": "CC0",
+  "author": "Tom_Kaszuba",
+  "url": "https://freesound.org/s/657259/",
+  "title": "Old Clock Tic Tock Pendulum",
+  "tags": [
+   "Sony-PCMD100",
+   "ambience",
+   "clock",
+   "clockwork",
+   "field-recording"
+  ],
+  "notes": "old pendulum clock, ~2.7 beats/s, clean field recording; cut from 0.00-5.00 s of the Freesound preview",
+  "duration": 5.016,
+  "hp": null,
+  "analysis": {
+   "onset": 0.2,
+   "peak_db": -1.1,
+   "rms_db": -30.4,
+   "active_db": -20.8,
+   "floor_db": -51.1,
+   "centroid_hz": 5226,
+   "flatness": 0.076,
+   "gain_rms": 1.1
+  },
+  "source": {
+   "freesound_id": 657259,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    5.0
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "clock_chime_1",
+  "category": "clocks",
+  "kind": "clock_chime",
+  "file": "clocks/clock_chime_1.mp3",
+  "start": 0.31,
+  "end": 7.41,
+  "gain": 1.35,
+  "slices": null,
+  "license": "CC0",
+  "author": "Kinoton",
+  "url": "https://freesound.org/s/347139/",
+  "title": "Antique fireplace clock bell one strike",
+  "tags": [
+   "20th-century",
+   "antique",
+   "bell",
+   "chime",
+   "chimes"
+  ],
+  "notes": "antique Hermle fireplace clock bell (1950s), one two-tone strike with long decay; faint ticking under the tail; cut from 0.00-10.00 s of the Freesound preview",
+  "duration": 10.008,
+  "hp": null,
+  "analysis": {
+   "onset": 0.32,
+   "peak_db": -3.4,
+   "rms_db": -25.4,
+   "active_db": -22.6,
+   "floor_db": -37.5,
+   "centroid_hz": 1888,
+   "flatness": 0.002,
+   "gain_rms": 1.35
+  },
+  "source": {
+   "freesound_id": 347139,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    10.0
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "clock_chime_2",
+  "category": "clocks",
+  "kind": "clock_chime",
+  "file": "clocks/clock_chime_2.mp3",
+  "start": 0.65,
+  "end": 11.45,
+  "gain": 1.4,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "iainmccurdy",
+  "url": "https://freesound.org/s/646411/",
+  "title": "Antique Clock Ticking then Strikes Once",
+  "tags": [
+   "1-oclock",
+   "19th-century",
+   "German",
+   "Kaiser-Wilhelm-I",
+   "antique"
+  ],
+  "notes": "antique German wall clock strikes once (deep), long decay; ticking under it; gain limited by peak (-1 dBFS); cut from 13.80-25.80 s of the Freesound preview",
+  "duration": 12.024,
+  "hp": null,
+  "analysis": {
+   "onset": 0.67,
+   "peak_db": -2.1,
+   "rms_db": -36.9,
+   "active_db": -28.8,
+   "floor_db": -63.3,
+   "centroid_hz": 2236,
+   "flatness": 0.024,
+   "gain_rms": 2.75
+  },
+  "source": {
+   "freesound_id": 646411,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": [
+    13.8,
+    25.8
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bells_knell_1",
+  "category": "outside",
+  "kind": "bells",
+  "file": "outside/bells_knell_1.mp3",
+  "start": 0.15,
+  "end": 9.91,
+  "gain": 0.77,
+  "slices": [
+   [
+    0.155,
+    1.12
+   ],
+   [
+    1.885,
+    2.81
+   ],
+   [
+    3.485,
+    4.53
+   ],
+   [
+    5.265,
+    6.27
+   ],
+   [
+    6.935,
+    8.04
+   ],
+   [
+    8.695,
+    9.68
+   ]
+  ],
+  "license": "CC0",
+  "author": "TicAshfield",
+  "url": "https://freesound.org/s/824588/",
+  "title": "St Peters Church, Kinver - Distant Tolling Bell",
+  "tags": [
+   "bells",
+   "church",
+   "england",
+   "tolling",
+   "uk"
+  ],
+  "notes": "distant church bell tolling (St Peter's, Kinver), a toll every ~1.7 s; light outdoor background, no birds; cut from 0.00-10.25 s of the Freesound preview",
+  "duration": 10.272,
+  "hp": null,
+  "analysis": {
+   "onset": 0.17,
+   "peak_db": -3.1,
+   "rms_db": -22.9,
+   "active_db": -17.7,
+   "floor_db": -41.6,
+   "centroid_hz": 2545,
+   "flatness": 0.002,
+   "gain_rms": 0.77
+  },
+  "source": {
+   "freesound_id": 824588,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    10.25
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bells_toll_1",
+  "category": "outside",
+  "kind": "bells",
+  "file": "outside/bells_toll_1.ogg",
+  "start": 0.07,
+  "end": 2.02,
+  "gain": 1.07,
+  "slices": null,
+  "license": "CC0",
+  "author": "JarredGibb",
+  "url": "https://freesound.org/s/219047/",
+  "title": "Church Clock Strikes 1.wav",
+  "tags": [
+   "bell",
+   "bells",
+   "cathedral",
+   "church",
+   "church-bell"
+  ],
+  "notes": "church clock striking one: single bell toll with ~2 s decay; repeat it every 8-15 s for a slow death knell",
+  "duration": 3.779,
+  "hp": null,
+  "analysis": {
+   "onset": 0.09,
+   "peak_db": -3.8,
+   "rms_db": -26,
+   "active_db": -20.6,
+   "floor_db": -39.9,
+   "centroid_hz": 2272,
+   "flatness": 0.001,
+   "gain_rms": 1.07
+  },
+  "source": {
+   "freesound_id": 219047,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bells_knell_2",
+  "category": "outside",
+  "kind": "bells",
+  "file": "outside/bells_knell_2.mp3",
+  "start": 0.25,
+  "end": 10.057,
+  "gain": 1.41,
+  "slices": null,
+  "license": "CC0",
+  "author": "donStevo",
+  "url": "https://freesound.org/s/553299/",
+  "title": "Death Knell - Totenglocke",
+  "tags": [
+   "bell",
+   "cemetery",
+   "church",
+   "death-knell",
+   "ding-ding"
+  ],
+  "notes": "Totenglocke (death knell): regular tolling of a single bell, clean; cut from 4.80-14.80 s of the Freesound preview",
+  "duration": 10.057,
+  "hp": null,
+  "analysis": {
+   "onset": 0.28,
+   "peak_db": -2.2,
+   "rms_db": -27.6,
+   "active_db": -23,
+   "floor_db": -38.8,
+   "centroid_hz": 3424,
+   "flatness": 0.004,
+   "gain_rms": 1.41
+  },
+  "source": {
+   "freesound_id": 553299,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    4.8,
+    14.8
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "wind_gust_1",
+  "category": "outside",
+  "kind": "wind_gust",
+  "file": "outside/wind_gust_1.ogg",
+  "start": 0.08,
+  "end": 6.63,
+  "gain": 4.36,
+  "slices": null,
+  "license": "CC0",
+  "author": "ZIP.Creates",
+  "url": "https://freesound.org/s/726317/",
+  "title": "wind 6",
+  "tags": [
+   "gust",
+   "nature",
+   "weather",
+   "wind"
+  ],
+  "notes": "small real wind gust swelling and fading (~6.5 s)",
+  "duration": 7.828,
+  "hp": null,
+  "analysis": {
+   "onset": 0.11,
+   "peak_db": -9.9,
+   "rms_db": -35.5,
+   "active_db": -32.8,
+   "floor_db": -63.5,
+   "centroid_hz": 2325,
+   "flatness": 0.007,
+   "gain_rms": 4.36
+  },
+  "source": {
+   "freesound_id": 726317,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "wind_gust_2",
+  "category": "outside",
+  "kind": "wind_gust",
+  "file": "outside/wind_gust_2.ogg",
+  "start": 0.57,
+  "end": 7.26,
+  "gain": 2.99,
+  "slices": null,
+  "license": "CC0",
+  "author": "ZIP.Creates",
+  "url": "https://freesound.org/s/726316/",
+  "title": "wind 5",
+  "tags": [
+   "gust",
+   "nature",
+   "weather",
+   "wind"
+  ],
+  "notes": "small real wind gust (~7 s)",
+  "duration": 8.13,
+  "hp": null,
+  "analysis": {
+   "onset": 0.6,
+   "peak_db": -7.4,
+   "rms_db": -30.8,
+   "active_db": -29.5,
+   "floor_db": -49.9,
+   "centroid_hz": 1545,
+   "flatness": 0.002,
+   "gain_rms": 2.99
+  },
+  "source": {
+   "freesound_id": 726316,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "wind_gust_3",
+  "category": "outside",
+  "kind": "wind_gust",
+  "file": "outside/wind_gust_3.mp3",
+  "start": 0.15,
+  "end": 5.56,
+  "gain": 13.5,
+  "slices": null,
+  "license": "CC0",
+  "author": "ZIP.Creates",
+  "url": "https://freesound.org/s/726312/",
+  "title": "wind 1",
+  "tags": [
+   "gust",
+   "nature",
+   "weather",
+   "wind"
+  ],
+  "notes": "soft wind swell, quieter and steadier; cut from 0.00-7.80 s of the Freesound preview",
+  "duration": 7.811,
+  "hp": null,
+  "analysis": {
+   "onset": 0.2,
+   "peak_db": -20.4,
+   "rms_db": -42.4,
+   "active_db": -42.6,
+   "floor_db": -46.9,
+   "centroid_hz": 1119,
+   "flatness": 0.001,
+   "gain_rms": 13.5
+  },
+  "source": {
+   "freesound_id": 726312,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    7.8
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "dog_far_1",
+  "category": "outside",
+  "kind": "dog_far",
+  "file": "outside/dog_far_1.ogg",
+  "start": 0.09,
+  "end": 6.91,
+  "gain": 0.52,
+  "slices": [
+   [
+    0.11,
+    0.47
+   ],
+   [
+    0.56,
+    0.91
+   ],
+   [
+    1.46,
+    1.88
+   ],
+   [
+    2.27,
+    2.92
+   ],
+   [
+    3.1,
+    3.45
+   ],
+   [
+    3.96,
+    4.31
+   ],
+   [
+    4.45,
+    4.8
+   ],
+   [
+    5.86,
+    6.21
+   ]
+  ],
+  "license": "CC0",
+  "author": "fleurescence",
+  "url": "https://freesound.org/s/573146/",
+  "title": "dog barking in the distance",
+  "tags": [
+   "ambiance",
+   "animal",
+   "bark",
+   "barking",
+   "barks"
+  ],
+  "notes": "dog barking in the distance, ~9 barks over 7 s (slices for 1-3 barks)",
+  "duration": 7.103,
+  "hp": null,
+  "analysis": {
+   "onset": 0.13,
+   "peak_db": -3.8,
+   "rms_db": -22,
+   "active_db": -14.3,
+   "floor_db": -58.5,
+   "centroid_hz": 1653,
+   "flatness": 0,
+   "gain_rms": 0.52
+  },
+  "source": {
+   "freesound_id": 573146,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "dog_far_2",
+  "category": "outside",
+  "kind": "dog_far",
+  "file": "outside/dog_far_2.ogg",
+  "start": 1.0,
+  "end": 1.64,
+  "gain": 0.44,
+  "slices": null,
+  "license": "CC0",
+  "author": "SpaceJoe",
+  "url": "https://freesound.org/s/485962/",
+  "title": "Dog Barking Distance - 1.wav",
+  "tags": [
+   "attack",
+   "background",
+   "bark",
+   "barking",
+   "distance"
+  ],
+  "notes": "single distant bark, clean",
+  "duration": 2.438,
+  "hp": null,
+  "analysis": {
+   "onset": 1.06,
+   "peak_db": 0,
+   "rms_db": -23.2,
+   "active_db": -12.9,
+   "floor_db": -74.4,
+   "centroid_hz": 1134,
+   "flatness": 0,
+   "gain_rms": 0.44
+  },
+  "source": {
+   "freesound_id": 485962,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "owl_scops_1",
+  "category": "outside",
+  "kind": "owl",
+  "file": "outside/owl_scops_1.mp3",
+  "start": 0.34,
+  "end": 2.638,
+  "gain": 1.04,
+  "slices": null,
+  "license": "CC0",
+  "author": "darthbaul",
+  "url": "https://freesound.org/s/266898/",
+  "title": "Scops owl's call in night silence",
+  "tags": [
+   "bird",
+   "call",
+   "field-recording",
+   "nature",
+   "night"
+  ],
+  "notes": "Eurasian scops owl (autillo) single 'tyu' call at night, very clean; cut from 2.30-4.90 s of the Freesound preview",
+  "duration": 2.638,
+  "hp": null,
+  "analysis": {
+   "onset": 0.35,
+   "peak_db": -11.6,
+   "rms_db": -30,
+   "active_db": -20.3,
+   "floor_db": -63.3,
+   "centroid_hz": 1612,
+   "flatness": 0,
+   "gain_rms": 1.04
+  },
+  "source": {
+   "freesound_id": 266898,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    2.3,
+    4.9
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "owl_scops_2",
+  "category": "outside",
+  "kind": "owl",
+  "file": "outside/owl_scops_2.mp3",
+  "start": 0.19,
+  "end": 1.2,
+  "gain": 0.73,
+  "slices": null,
+  "license": "CC0",
+  "author": "darthbaul",
+  "url": "https://freesound.org/s/266898/",
+  "title": "Scops owl's call in night silence",
+  "tags": [
+   "bird",
+   "call",
+   "field-recording",
+   "nature",
+   "night"
+  ],
+  "notes": "Eurasian scops owl (autillo) single 'tyu' call at night, very clean; cut from 11.80-14.40 s of the Freesound preview",
+  "duration": 2.664,
+  "hp": null,
+  "analysis": {
+   "onset": 0.23,
+   "peak_db": -9.8,
+   "rms_db": -27.6,
+   "active_db": -17.2,
+   "floor_db": -63.4,
+   "centroid_hz": 1563,
+   "flatness": 0,
+   "gain_rms": 0.73
+  },
+  "source": {
+   "freesound_id": 266898,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    11.8,
+    14.4
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "owl_tawny_1",
+  "category": "outside",
+  "kind": "owl",
+  "file": "outside/owl_tawny_1.ogg",
+  "start": 0.15,
+  "end": 6.68,
+  "gain": 0.42,
+  "slices": [
+   [
+    0.19,
+    1.45
+   ],
+   [
+    4.6,
+    6.62
+   ]
+  ],
+  "license": "CC0",
+  "author": "faxfaxfax",
+  "url": "https://freesound.org/s/655380/",
+  "title": "Tawny Owl",
+  "tags": [
+   "bird",
+   "birds",
+   "field-recording",
+   "nature",
+   "owl"
+  ],
+  "notes": "tawny owl, 2 hooting calls (slices), very clean",
+  "duration": 7.184,
+  "hp": null,
+  "analysis": {
+   "onset": 0.21,
+   "peak_db": 0.1,
+   "rms_db": -18.1,
+   "active_db": -12.4,
+   "floor_db": -92.7,
+   "centroid_hz": 941,
+   "flatness": 0,
+   "gain_rms": 0.42
+  },
+  "source": {
+   "freesound_id": 655380,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "drip_1",
+  "category": "water",
+  "kind": "drip",
+  "file": "water/drip_1.ogg",
+  "start": 0.0,
+  "end": 0.34,
+  "gain": 0.84,
+  "slices": null,
+  "license": "CC0",
+  "author": "paespedro",
+  "url": "https://freesound.org/s/174718/",
+  "title": "Single Water Drop",
+  "tags": [
+   "drop",
+   "water",
+   "water-drop"
+  ],
+  "notes": "single water drop 'plip', clean",
+  "duration": 0.472,
+  "hp": null,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -1.8,
+   "rms_db": -23.5,
+   "active_db": -18.5,
+   "floor_db": -74.7,
+   "centroid_hz": 912,
+   "flatness": 0,
+   "gain_rms": 0.84
+  },
+  "source": {
+   "freesound_id": 174718,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "drip_2",
+  "category": "water",
+  "kind": "drip",
+  "file": "water/drip_2.ogg",
+  "start": 0.15,
+  "end": 0.44,
+  "gain": 8.25,
+  "slices": null,
+  "license": "CC0",
+  "author": "deleted_user_2104797",
+  "url": "https://freesound.org/s/166325/",
+  "title": "Water_drop_9.wav",
+  "tags": [
+   "drip",
+   "drop",
+   "droplet",
+   "water"
+  ],
+  "notes": "single water drop with rising chirp, very clean",
+  "duration": 0.683,
+  "hp": null,
+  "analysis": {
+   "onset": 0.2,
+   "peak_db": -26.8,
+   "rms_db": -45.3,
+   "active_db": -38.3,
+   "floor_db": -112.9,
+   "centroid_hz": 1025,
+   "flatness": 0,
+   "gain_rms": 8.25
+  },
+  "source": {
+   "freesound_id": 166325,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "drip_3",
+  "category": "water",
+  "kind": "drip",
+  "file": "water/drip_3.ogg",
+  "start": 0.0,
+  "end": 0.3,
+  "gain": 0.4,
+  "slices": null,
+  "license": "CC0",
+  "author": "spanrucker",
+  "url": "https://freesound.org/s/466559/",
+  "title": "Water Drip",
+  "tags": [
+   "drip",
+   "dripping",
+   "drop",
+   "water"
+  ],
+  "notes": "single short drip, clean",
+  "duration": 1.25,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -3,
+   "rms_db": -23.9,
+   "active_db": -12,
+   "floor_db": -85.7,
+   "centroid_hz": 957,
+   "flatness": 0,
+   "gain_rms": 0.4
+  },
+  "source": {
+   "freesound_id": 466559,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "drip_4",
+  "category": "water",
+  "kind": "drip",
+  "file": "water/drip_4.ogg",
+  "start": 0.47,
+  "end": 0.91,
+  "gain": 0.51,
+  "slices": null,
+  "license": "CC0",
+  "author": "SnowFightStudios",
+  "url": "https://freesound.org/s/643661/",
+  "title": "Drip of Water or Water Drop.mp3",
+  "tags": [
+   "dnd",
+   "drip",
+   "dungeonsanddragons",
+   "fantasy",
+   "podcast"
+  ],
+  "notes": "single drip, clean",
+  "duration": 1.463,
+  "hp": null,
+  "analysis": {
+   "onset": 0.55,
+   "peak_db": 0.1,
+   "rms_db": -25.2,
+   "active_db": -14.2,
+   "floor_db": -69,
+   "centroid_hz": 1601,
+   "flatness": 0.001,
+   "gain_rms": 0.51
+  },
+  "source": {
+   "freesound_id": 643661,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "drip_basin_1",
+  "category": "water",
+  "kind": "drip",
+  "file": "water/drip_basin_1.mp3",
+  "start": 0.18,
+  "end": 3.41,
+  "gain": 0.99,
+  "slices": [
+   [
+    0.18,
+    0.48
+   ],
+   [
+    0.83,
+    1.17
+   ],
+   [
+    1.92,
+    2.39
+   ],
+   [
+    3.04,
+    3.34
+   ]
+  ],
+  "license": "CC0",
+  "author": "Patricio_San",
+  "url": "https://freesound.org/s/807590/",
+  "title": "WATR_DRIPPING FAUCET",
+  "tags": [
+   "Bucket",
+   "Drip",
+   "Dripping",
+   "Faucet",
+   "Liquid"
+  ],
+  "notes": "faucet dripping into a bucket with water: 4 drips (use slices); gain limited by peak (-1 dBFS); cut from 0.85-4.75 s of the Freesound preview",
+  "duration": 3.936,
+  "hp": null,
+  "analysis": {
+   "onset": 0.2,
+   "peak_db": -0.9,
+   "rms_db": -32.4,
+   "active_db": -22.4,
+   "floor_db": -120.4,
+   "centroid_hz": 2789,
+   "flatness": 0.012,
+   "gain_rms": 1.32
+  },
+  "source": {
+   "freesound_id": 807590,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.85,
+    4.75
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "mouse_squeak_1",
+  "category": "mouse",
+  "kind": "mouse_squeak",
+  "file": "mouse/mouse_squeak_1.ogg",
+  "start": 0.23,
+  "end": 5.74,
+  "gain": 2.17,
+  "slices": [
+   [
+    0.235,
+    0.48
+   ],
+   [
+    0.585,
+    0.795
+   ],
+   [
+    0.795,
+    1.05
+   ],
+   [
+    1.085,
+    1.33
+   ],
+   [
+    1.375,
+    1.57
+   ],
+   [
+    1.625,
+    1.81
+   ],
+   [
+    2.155,
+    2.34
+   ],
+   [
+    2.485,
+    2.66
+   ],
+   [
+    2.705,
+    2.91
+   ],
+   [
+    3.075,
+    3.23
+   ],
+   [
+    3.315,
+    3.56
+   ],
+   [
+    3.625,
+    3.83
+   ],
+   [
+    4.415,
+    4.61
+   ],
+   [
+    4.765,
+    5.105
+   ],
+   [
+    5.105,
+    5.34
+   ],
+   [
+    5.445,
+    5.68
+   ]
+  ],
+  "license": "CC0",
+  "author": "Smokey9977",
+  "url": "https://freesound.org/s/569564/",
+  "title": "Mouse.mp3",
+  "tags": [
+   "Mouse",
+   "squeak",
+   "squeaky"
+  ],
+  "notes": "mouse squeaks, many short high squeaks (use slices), clean",
+  "duration": 6.06,
+  "hp": null,
+  "analysis": {
+   "onset": 0.25,
+   "peak_db": -12.9,
+   "rms_db": -35.8,
+   "active_db": -26.7,
+   "floor_db": -75.1,
+   "centroid_hz": 7170,
+   "flatness": 0.01,
+   "gain_rms": 2.17
+  },
+  "source": {
+   "freesound_id": 569564,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "mouse_squeak_2",
+  "category": "mouse",
+  "kind": "mouse_squeak",
+  "file": "mouse/mouse_squeak_2.ogg",
+  "start": 0.0,
+  "end": 5.06,
+  "gain": 7.73,
+  "slices": [
+   [
+    0.135,
+    0.27
+   ],
+   [
+    0.305,
+    0.46
+   ],
+   [
+    0.625,
+    0.95
+   ],
+   [
+    1.125,
+    1.3
+   ],
+   [
+    1.435,
+    1.64
+   ],
+   [
+    1.815,
+    2.06
+   ],
+   [
+    2.175,
+    2.32
+   ],
+   [
+    2.515,
+    2.65
+   ],
+   [
+    3.325,
+    3.5
+   ],
+   [
+    3.625,
+    3.86
+   ],
+   [
+    3.935,
+    4.21
+   ]
+  ],
+  "license": "CC0",
+  "author": "TheKingOfGeeks360",
+  "url": "https://freesound.org/s/841571/",
+  "title": "Rodents - Brown Rats; Several Babies Squeaking, Close Perspective",
+  "tags": [
+   "baby",
+   "pet",
+   "pet-shop",
+   "pet-store",
+   "rat"
+  ],
+  "notes": "baby brown rats squeaking, close; high (5-10 kHz)",
+  "duration": 5.402,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -18.4,
+   "rms_db": -46.4,
+   "active_db": -37.8,
+   "floor_db": -64.2,
+   "centroid_hz": 7379,
+   "flatness": 0.012,
+   "gain_rms": 7.73
+  },
+  "source": {
+   "freesound_id": 841571,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "claw_scratch_1",
+  "category": "mouse",
+  "kind": "claw_scratch",
+  "file": "mouse/claw_scratch_1.ogg",
+  "start": 0.44,
+  "end": 3.8,
+  "gain": 0.82,
+  "slices": [
+   [
+    0.46,
+    0.81
+   ],
+   [
+    1.54,
+    1.95
+   ],
+   [
+    2.35,
+    2.76
+   ],
+   [
+    3.33,
+    3.68
+   ]
+  ],
+  "license": "CC0",
+  "author": "perspektywa_tn",
+  "url": "https://freesound.org/s/844109/",
+  "title": "scratch_short_dry",
+  "tags": [
+   "claw",
+   "dry",
+   "horror",
+   "nail",
+   "scrape"
+  ],
+  "notes": "dry nail/claw scratches x4 on a hard surface, bright",
+  "duration": 4.0,
+  "hp": null,
+  "analysis": {
+   "onset": 0.48,
+   "peak_db": -0.2,
+   "rms_db": -28.4,
+   "active_db": -18.3,
+   "floor_db": -62.7,
+   "centroid_hz": 8292,
+   "flatness": 0.314,
+   "gain_rms": 0.82
+  },
+  "source": {
+   "freesound_id": 844109,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "claw_scratch_2",
+  "category": "mouse",
+  "kind": "claw_scratch",
+  "file": "mouse/claw_scratch_2.ogg",
+  "start": 0.03,
+  "end": 2.41,
+  "gain": 1.33,
+  "slices": null,
+  "license": "CC0",
+  "author": "Soundscape_Leuphana",
+  "url": "https://freesound.org/s/210302/",
+  "title": "20131209_fingernail on elevator ceiling_OlympusLS10_xy.wav",
+  "tags": [
+   "LS10",
+   "ceiling",
+   "elevator",
+   "field-recording",
+   "fingerlail"
+  ],
+  "notes": "fingernail scratching a metal (elevator) ceiling: fast strokes; gain limited by peak (-1 dBFS)",
+  "duration": 2.722,
+  "hp": null,
+  "analysis": {
+   "onset": 0.04,
+   "peak_db": -1,
+   "rms_db": -30.7,
+   "active_db": -24.2,
+   "floor_db": -62.1,
+   "centroid_hz": 6274,
+   "flatness": 0.177,
+   "gain_rms": 1.63
+  },
+  "source": {
+   "freesound_id": 210302,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "claw_scratch_3",
+  "category": "mouse",
+  "kind": "claw_scratch",
+  "file": "mouse/claw_scratch_3.ogg",
+  "start": 0.04,
+  "end": 0.87,
+  "gain": 1.15,
+  "slices": [
+   [
+    0.06,
+    0.33
+   ],
+   [
+    0.39,
+    0.76
+   ]
+  ],
+  "license": "CC0",
+  "author": "Foxfire-",
+  "url": "https://freesound.org/s/730382/",
+  "title": "Cross Out Scratches (X)",
+  "tags": [
+   "Crossout",
+   "Drag",
+   "Plastic",
+   "Scratch",
+   "Scribble"
+  ],
+  "notes": "two quick scratches of hard plastic on plastic; gain limited by peak (-1 dBFS)",
+  "duration": 1.041,
+  "hp": null,
+  "analysis": {
+   "onset": 0.08,
+   "peak_db": -2.2,
+   "rms_db": -29.9,
+   "active_db": -22.7,
+   "floor_db": -79.8,
+   "centroid_hz": 1799,
+   "flatness": 0.004,
+   "gain_rms": 1.36
+  },
+  "source": {
+   "freesound_id": 730382,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "claw_scratch_4",
+  "category": "mouse",
+  "kind": "claw_scratch",
+  "file": "mouse/claw_scratch_4.ogg",
+  "start": 0.07,
+  "end": 0.444,
+  "gain": 1.25,
+  "slices": null,
+  "license": "CC0",
+  "author": "Foxfire-",
+  "url": "https://freesound.org/s/730381/",
+  "title": "Checkmark Scratch",
+  "tags": [
+   "Check",
+   "Checkmark",
+   "Drag",
+   "Plastic",
+   "Scratch"
+  ],
+  "notes": "one quick plastic scratch; gain limited by peak (-1 dBFS)",
+  "duration": 0.444,
+  "hp": null,
+  "analysis": {
+   "onset": 0.11,
+   "peak_db": -3,
+   "rms_db": -27.7,
+   "active_db": -22,
+   "floor_db": -81.9,
+   "centroid_hz": 2108,
+   "flatness": 0.007,
+   "gain_rms": 1.27
+  },
+  "source": {
+   "freesound_id": 730381,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "claw_scratch_5",
+  "category": "mouse",
+  "kind": "claw_scratch",
+  "file": "mouse/claw_scratch_5.ogg",
+  "start": 0.37,
+  "end": 1.6,
+  "gain": 1.25,
+  "slices": null,
+  "license": "CC0",
+  "author": "13GPanska_Cihala_Vilem",
+  "url": "https://freesound.org/s/377816/",
+  "title": "škrábnutí do skla 2.wav",
+  "tags": [
+   "glass",
+   "scrape",
+   "scratch",
+   "scratching"
+  ],
+  "notes": "scratch on glass with slight squeal",
+  "duration": 1.6,
+  "hp": null,
+  "analysis": {
+   "onset": 0.42,
+   "peak_db": -6.1,
+   "rms_db": -33.2,
+   "active_db": -21.9,
+   "floor_db": -180,
+   "centroid_hz": 5845,
+   "flatness": 0.079,
+   "gain_rms": 1.25
+  },
+  "source": {
+   "freesound_id": 377816,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "scurry_1",
+  "category": "mouse",
+  "kind": "scurry",
+  "file": "mouse/scurry_1.mp3",
+  "start": 0.11,
+  "end": 4.153,
+  "gain": 1.13,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "alexyquest42",
+  "url": "https://freesound.org/s/630473/",
+  "title": "Rat Scurry",
+  "tags": [
+   "animal",
+   "beast",
+   "creature",
+   "foley",
+   "gross"
+  ],
+  "notes": "rat scurry foley: fast pattering; gain limited by peak (-1 dBFS); cut from 0.30-4.40 s of the Freesound preview",
+  "duration": 4.153,
+  "hp": null,
+  "analysis": {
+   "onset": 0.14,
+   "peak_db": -2.1,
+   "rms_db": -28.5,
+   "active_db": -23.5,
+   "floor_db": -47.6,
+   "centroid_hz": 2070,
+   "flatness": 0.006,
+   "gain_rms": 1.49
+  },
+  "source": {
+   "freesound_id": 630473,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": [
+    0.3,
+    4.4
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "scurry_2",
+  "category": "mouse",
+  "kind": "scurry",
+  "file": "mouse/scurry_2.mp3",
+  "start": 0.0,
+  "end": 4.248,
+  "gain": 4.67,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "iainmccurdy",
+  "url": "https://freesound.org/s/640245/",
+  "title": "Rats Gnawing, Scratching, Squeaking and Scuttling",
+  "tags": [
+   "gnawing",
+   "rats",
+   "rodents",
+   "scratches",
+   "scratching"
+  ],
+  "notes": "real rats scratching/gnawing/scuttling on wooden joists in a ceiling; gain limited by peak (-1 dBFS); cut from 0.30-4.50 s of the Freesound preview",
+  "duration": 4.248,
+  "hp": null,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -13.8,
+   "rms_db": -40.8,
+   "active_db": -35.6,
+   "floor_db": -66.1,
+   "centroid_hz": 1803,
+   "flatness": 0.002,
+   "gain_rms": 6.02
+  },
+  "source": {
+   "freesound_id": 640245,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": [
+    0.3,
+    4.5
+   ],
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bulb_pop_1",
+  "category": "objects",
+  "kind": "bulb_pop",
+  "file": "objects/bulb_pop_1.ogg",
+  "start": 0.02,
+  "end": 1.09,
+  "gain": 0.73,
+  "slices": null,
+  "license": "CC0",
+  "author": "kyles",
+  "url": "https://freesound.org/s/637658/",
+  "title": "light bulb glass burst drop on floor1.wav",
+  "tags": [
+   "bulb",
+   "burst",
+   "drop",
+   "floor",
+   "glass"
+  ],
+  "notes": "light bulb glass bursting on the floor, very clean",
+  "duration": 2.609,
+  "hp": null,
+  "analysis": {
+   "onset": 0.06,
+   "peak_db": 0.8,
+   "rms_db": -30.8,
+   "active_db": -17.2,
+   "floor_db": -83.9,
+   "centroid_hz": 6893,
+   "flatness": 0.211,
+   "gain_rms": 0.73
+  },
+  "source": {
+   "freesound_id": 637658,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bulb_pop_2",
+  "category": "objects",
+  "kind": "bulb_pop",
+  "file": "objects/bulb_pop_2.ogg",
+  "start": 0.0,
+  "end": 0.86,
+  "gain": 0.99,
+  "slices": null,
+  "license": "CC0",
+  "author": "LukaCafuka",
+  "url": "https://freesound.org/s/753899/",
+  "title": "Lightbulb shattering",
+  "tags": [
+   "break-glass",
+   "breaking",
+   "broken-glass",
+   "bulb",
+   "glass"
+  ],
+  "notes": "light bulb shattering, short, bright; gain limited by peak (-1 dBFS)",
+  "duration": 1.023,
+  "hp": null,
+  "analysis": {
+   "onset": 0,
+   "peak_db": -0.7,
+   "rms_db": -32.9,
+   "active_db": -27.7,
+   "floor_db": -75.8,
+   "centroid_hz": 9010,
+   "flatness": 0.253,
+   "gain_rms": 2.44
+  },
+  "source": {
+   "freesound_id": 753899,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "glass_small_1",
+  "category": "objects",
+  "kind": "glass_small",
+  "file": "objects/glass_small_1.ogg",
+  "start": 0.37,
+  "end": 1.64,
+  "gain": 0.34,
+  "slices": null,
+  "license": "CC0",
+  "author": "AlterKartoffelsack",
+  "url": "https://freesound.org/s/465946/",
+  "title": "Glass Breaking",
+  "tags": [
+   "break",
+   "breaking",
+   "cup",
+   "glass",
+   "shatter"
+  ],
+  "notes": "small glass/cup breaking, very clean",
+  "duration": 2.02,
+  "hp": null,
+  "analysis": {
+   "onset": 0.46,
+   "peak_db": 0.9,
+   "rms_db": -25.4,
+   "active_db": -10.6,
+   "floor_db": -91.7,
+   "centroid_hz": 8414,
+   "flatness": 0.232,
+   "gain_rms": 0.34
+  },
+  "source": {
+   "freesound_id": 465946,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "glass_small_2",
+  "category": "objects",
+  "kind": "glass_small",
+  "file": "objects/glass_small_2.ogg",
+  "start": 0.32,
+  "end": 2.44,
+  "gain": 0.38,
+  "slices": null,
+  "license": "CC0",
+  "author": "joshs",
+  "url": "https://freesound.org/s/320167/",
+  "title": "small-shot-glass-breaking.wav",
+  "tags": [
+   "break",
+   "breaking",
+   "glass",
+   "shatter",
+   "shotglass"
+  ],
+  "notes": "small shot glass breaking",
+  "duration": 2.711,
+  "hp": null,
+  "analysis": {
+   "onset": 0.33,
+   "peak_db": 1.2,
+   "rms_db": -20.8,
+   "active_db": -11.5,
+   "floor_db": -46.2,
+   "centroid_hz": 7050,
+   "flatness": 0.155,
+   "gain_rms": 0.38
+  },
+  "source": {
+   "freesound_id": 320167,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "wrench_tile_1",
+  "category": "objects",
+  "kind": "wrench_tile",
+  "file": "objects/wrench_tile_1.ogg",
+  "start": 0.0,
+  "end": 1.387,
+  "gain": 0.53,
+  "slices": null,
+  "license": "CC0",
+  "author": "Mihacappy",
+  "url": "https://freesound.org/s/835169/",
+  "title": "pipewrenchdrop.wav",
+  "tags": [
+   "clank",
+   "drop",
+   "impact",
+   "metal",
+   "tool"
+  ],
+  "notes": "pipe wrench dropped on a hard floor, 3 bounces, metallic ring",
+  "duration": 1.387,
+  "hp": null,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -0.8,
+   "rms_db": -20.2,
+   "active_db": -14.4,
+   "floor_db": -55.1,
+   "centroid_hz": 6867,
+   "flatness": 0.121,
+   "gain_rms": 0.53
+  },
+  "source": {
+   "freesound_id": 835169,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "wrench_tile_2",
+  "category": "objects",
+  "kind": "wrench_tile",
+  "file": "objects/wrench_tile_2.ogg",
+  "start": 0.21,
+  "end": 1.47,
+  "gain": 1.08,
+  "slices": null,
+  "license": "CC0",
+  "author": "buzbe20",
+  "url": "https://freesound.org/s/389765/",
+  "title": "metal dropped on floor .wav",
+  "tags": [
+   "Hit",
+   "Impact",
+   "Meat-hit",
+   "Metal",
+   "Tool"
+  ],
+  "notes": "metal tool dropped on floor + bounce; small handling noise before",
+  "duration": 2.133,
+  "hp": null,
+  "analysis": {
+   "onset": 0.24,
+   "peak_db": -2.6,
+   "rms_db": -32.6,
+   "active_db": -20.7,
+   "floor_db": -81.2,
+   "centroid_hz": 4709,
+   "flatness": 0.104,
+   "gain_rms": 1.08
+  },
+  "source": {
+   "freesound_id": 389765,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "wrench_tile_3",
+  "category": "objects",
+  "kind": "wrench_tile",
+  "file": "objects/wrench_tile_3.ogg",
+  "start": 0.0,
+  "end": 1.21,
+  "gain": 0.63,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "digifishmusic",
+  "url": "https://freesound.org/s/54362/",
+  "title": "196kHzSpanner.wav",
+  "tags": [
+   "192-khz",
+   "24-bit",
+   "clank",
+   "clink",
+   "experimental"
+  ],
+  "notes": "spanner dropped on concrete, bright metallic ring",
+  "duration": 1.375,
+  "hp": null,
+  "analysis": {
+   "onset": 0.01,
+   "peak_db": -2.7,
+   "rms_db": -21.5,
+   "active_db": -16,
+   "floor_db": -53.1,
+   "centroid_hz": 8520,
+   "flatness": 0.006,
+   "gain_rms": 0.63
+  },
+  "source": {
+   "freesound_id": 54362,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "metal_ceramic_1",
+  "category": "objects",
+  "kind": "metal_ceramic",
+  "file": "objects/metal_ceramic_1.ogg",
+  "start": 0.0,
+  "end": 0.3,
+  "gain": 1.17,
+  "slices": null,
+  "license": "CC0",
+  "author": "egomassive",
+  "url": "https://freesound.org/s/536780/",
+  "title": "Clink.ogg",
+  "tags": [
+   "ceramic",
+   "china",
+   "clink",
+   "cup",
+   "metal"
+  ],
+  "notes": "metal spoon clink on a china cup, very short and clean",
+  "duration": 0.311,
+  "hp": null,
+  "analysis": {
+   "onset": 0.07,
+   "peak_db": -5.8,
+   "rms_db": -30.2,
+   "active_db": -21.4,
+   "floor_db": -118.5,
+   "centroid_hz": 6622,
+   "flatness": 0,
+   "gain_rms": 1.17
+  },
+  "source": {
+   "freesound_id": 536780,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "metal_ceramic_2",
+  "category": "objects",
+  "kind": "metal_ceramic",
+  "file": "objects/metal_ceramic_2.ogg",
+  "start": 0.07,
+  "end": 0.44,
+  "gain": 0.65,
+  "slices": null,
+  "license": "CC0",
+  "author": "OwlStorm",
+  "url": "https://freesound.org/s/209014/",
+  "title": "Ceramic Tink",
+  "tags": [
+   "bowl",
+   "ceramic",
+   "crockery",
+   "dish",
+   "foley"
+  ],
+  "notes": "ceramic 'tink' (bowl/crockery hit), clean",
+  "duration": 0.952,
+  "hp": null,
+  "analysis": {
+   "onset": 0.16,
+   "peak_db": -4,
+   "rms_db": -29.1,
+   "active_db": -16.2,
+   "floor_db": -91.5,
+   "centroid_hz": 6491,
+   "flatness": 0.108,
+   "gain_rms": 0.65
+  },
+  "source": {
+   "freesound_id": 209014,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "metal_ceramic_3",
+  "category": "objects",
+  "kind": "metal_ceramic",
+  "file": "objects/metal_ceramic_3.ogg",
+  "start": 0.29,
+  "end": 3.7,
+  "gain": 0.9,
+  "slices": [
+   [
+    0.315,
+    0.56
+   ],
+   [
+    0.875,
+    1.18
+   ],
+   [
+    1.895,
+    2.14
+   ],
+   [
+    2.455,
+    2.71
+   ],
+   [
+    3.425,
+    3.67
+   ]
+  ],
+  "license": "CC0",
+  "author": "f-r-a-g-i-l-e",
+  "url": "https://freesound.org/s/506270/",
+  "title": "Spoon on a Bowl",
+  "tags": [
+   "bounce",
+   "bowl",
+   "chatter",
+   "drum",
+   "hit"
+  ],
+  "notes": "metal spoon bouncing on a porcelain bowl, 5 hits (use slices); gain limited by peak (-1 dBFS)",
+  "duration": 3.932,
+  "hp": null,
+  "analysis": {
+   "onset": 0.3,
+   "peak_db": -0.1,
+   "rms_db": -30.5,
+   "active_db": -21.3,
+   "floor_db": -56.3,
+   "centroid_hz": 2516,
+   "flatness": 0,
+   "gain_rms": 1.16
+  },
+  "source": {
+   "freesound_id": 506270,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "giggle_hide_1",
+  "category": "human",
+  "kind": "giggle_hide",
+  "file": "human/giggle_hide_1.ogg",
+  "start": 1.66,
+  "end": 3.02,
+  "gain": 4.0,
+  "slices": null,
+  "license": "CC0",
+  "author": "Lewicha",
+  "url": "https://freesound.org/s/346903/",
+  "title": "Little girl giggle.flac",
+  "tags": [
+   "child",
+   "giggle",
+   "girl",
+   "laugh",
+   "little-girl",
+   "sinister",
+   "voice"
+  ],
+  "notes": "stifled, breathy little-girl giggle (hiding); quiet laptop recording, gated (silent floor)",
+  "duration": 6.9,
+  "hp": null,
+  "source": {
+   "freesound_id": 346903,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "giggle_hide_2",
+  "category": "human",
+  "kind": "giggle_hide",
+  "file": "human/giggle_hide_1.ogg",
+  "start": 3.55,
+  "end": 4.95,
+  "gain": 4.0,
+  "slices": null,
+  "license": "CC0",
+  "author": "Lewicha",
+  "url": "https://freesound.org/s/346903/",
+  "title": "Little girl giggle.flac",
+  "tags": [
+   "child",
+   "giggle",
+   "girl",
+   "laugh",
+   "little-girl",
+   "sinister",
+   "voice"
+  ],
+  "notes": "second stifled giggle burst from the same take, a bit more voiced",
+  "duration": 6.9,
+  "hp": null,
+  "source": {
+   "freesound_id": 346903,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "giggle_1",
+  "category": "human",
+  "kind": "giggle",
+  "file": "human/giggle_1.ogg",
+  "start": 0.42,
+  "end": 1.59,
+  "gain": 0.67,
+  "slices": null,
+  "license": "CC0",
+  "author": "kim.headlee",
+  "url": "https://freesound.org/s/184616/",
+  "title": "Young Female Child Laughing",
+  "tags": [
+   "child",
+   "girl",
+   "laugh",
+   "laughter"
+  ],
+  "notes": "young girl laughing, 5 light \"ji-ji\" syllables (the opening squeal is skipped)",
+  "duration": 1.59,
+  "hp": null,
+  "source": {
+   "freesound_id": 184616,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "giggle_2",
+  "category": "human",
+  "kind": "giggle",
+  "file": "human/giggle_2.ogg",
+  "start": 2.8,
+  "end": 3.8,
+  "gain": 0.31,
+  "slices": null,
+  "license": "CC0",
+  "author": "IENBA",
+  "url": "https://freesound.org/s/652991/",
+  "title": "Girl Giggle",
+  "tags": [
+   "child",
+   "chuckle",
+   "giggle",
+   "girl",
+   "laugh",
+   "shy",
+   "voice"
+  ],
+  "notes": "shy giggle performed by a student, dry studio take (MKH50)",
+  "duration": 8.37,
+  "hp": null,
+  "source": {
+   "freesound_id": 652991,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "giggle_3",
+  "category": "human",
+  "kind": "giggle",
+  "file": "human/giggle_2.ogg",
+  "start": 7.55,
+  "end": 8.37,
+  "gain": 0.385,
+  "slices": null,
+  "license": "CC0",
+  "author": "IENBA",
+  "url": "https://freesound.org/s/652991/",
+  "title": "Girl Giggle",
+  "tags": [
+   "child",
+   "chuckle",
+   "giggle",
+   "girl",
+   "laugh",
+   "shy",
+   "voice"
+  ],
+  "notes": "short shy giggle, same performer, dry",
+  "duration": 8.37,
+  "hp": null,
+  "source": {
+   "freesound_id": 652991,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "hurt_1",
+  "category": "human",
+  "kind": "hurt",
+  "file": "human/hurt_1.ogg",
+  "start": 0.1,
+  "end": 0.75,
+  "gain": 0.81,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615023/",
+  "title": "WIT8 - pain",
+  "tags": [
+   "female",
+   "hurt",
+   "pain",
+   "voice",
+   "woman"
+  ],
+  "notes": "sharp dry 'ah!' of sudden pain, voiced, with a short breathy tail; close and dry. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 8.632,
+  "hp": null,
+  "analysis": {
+   "onset": 0.14,
+   "peak_db": -4.2,
+   "rms_db": -16.4,
+   "active_db": -15.4,
+   "floor_db": -69.9,
+   "centroid_hz": 1396,
+   "flatness": 0.0,
+   "gain_rms": 0.59,
+   "game_peak46_db": -11.6,
+   "f0_hz": 596.0,
+   "f0_p90_hz": 687.0,
+   "syll": 2,
+   "snr_db": 39.5
+  },
+  "source": {
+   "freesound_id": 615023,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "hurt_2",
+  "category": "human",
+  "kind": "hurt",
+  "file": "human/hurt_1.ogg",
+  "start": 4.29,
+  "end": 4.9,
+  "gain": 1.48,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615023/",
+  "title": "WIT8 - pain",
+  "tags": [
+   "female",
+   "hurt",
+   "pain",
+   "voice",
+   "woman"
+  ],
+  "notes": "hissed 'hhh-ah': air through the teeth turning into a short pained moan. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 8.632,
+  "hp": null,
+  "analysis": {
+   "onset": 4.44,
+   "peak_db": -9.4,
+   "rms_db": -26.7,
+   "active_db": -24.0,
+   "floor_db": -69.9,
+   "centroid_hz": 1856,
+   "flatness": 0.005,
+   "gain_rms": 1.59,
+   "game_peak46_db": -19.4,
+   "f0_hz": 882.0,
+   "f0_p90_hz": 882.0,
+   "syll": 1,
+   "snr_db": 22.100000381469727
+  },
+  "source": {
+   "freesound_id": 615023,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "hurt_3",
+  "category": "human",
+  "kind": "hurt",
+  "file": "human/hurt_1.ogg",
+  "start": 2.91,
+  "end": 3.84,
+  "gain": 1.02,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615023/",
+  "title": "WIT8 - pain",
+  "tags": [
+   "female",
+   "hurt",
+   "pain",
+   "voice",
+   "woman"
+  ],
+  "notes": "short trembling moan, the voice shakes (pain held back, close to a whimper). Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 8.632,
+  "hp": null,
+  "analysis": {
+   "onset": 2.99,
+   "peak_db": -6.2,
+   "rms_db": -21.1,
+   "active_db": -16.4,
+   "floor_db": -69.9,
+   "centroid_hz": 1074,
+   "flatness": 0.003,
+   "gain_rms": 0.66,
+   "game_peak46_db": -14.2,
+   "f0_hz": 580.0,
+   "f0_p90_hz": 711.0,
+   "syll": 1,
+   "snr_db": 17.700000762939453
+  },
+  "source": {
+   "freesound_id": 615023,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "hurt_4",
+  "category": "human",
+  "kind": "hurt",
+  "file": "human/hurt_1.ogg",
+  "start": 5.04,
+  "end": 5.55,
+  "gain": 1.01,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615023/",
+  "title": "WIT8 - pain",
+  "tags": [
+   "female",
+   "hurt",
+   "pain",
+   "voice",
+   "woman"
+  ],
+  "notes": "short exclaimed 'ha!' of a sudden sting, then a quick breath. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 8.632,
+  "hp": null,
+  "analysis": {
+   "onset": 5.04,
+   "peak_db": -6.1,
+   "rms_db": -19.8,
+   "active_db": -18.7,
+   "floor_db": -69.9,
+   "centroid_hz": 1376,
+   "flatness": 0.002,
+   "gain_rms": 0.87,
+   "game_peak46_db": -14.3,
+   "f0_hz": 551.0,
+   "f0_p90_hz": 596.0,
+   "syll": 1,
+   "snr_db": 43.70000076293945
+  },
+  "source": {
+   "freesound_id": 615023,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "hurt_5",
+  "category": "human",
+  "kind": "hurt",
+  "file": "human/hurt_5.ogg",
+  "start": 0.02,
+  "end": 0.6,
+  "gain": 2.04,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615021/",
+  "title": "WIT4 - distress",
+  "tags": [
+   "distress",
+   "female",
+   "hurt",
+   "pain",
+   "woman"
+  ],
+  "notes": "quiet, muffled closed-mouth 'mmh' moan (stifled pain). Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 3.837,
+  "hp": null,
+  "analysis": {
+   "onset": 0.06,
+   "peak_db": -12.2,
+   "rms_db": -26.0,
+   "active_db": -23.5,
+   "floor_db": -64.1,
+   "centroid_hz": 892,
+   "flatness": 0.005,
+   "gain_rms": 1.5,
+   "game_peak46_db": -20.5,
+   "f0_hz": 441.0,
+   "f0_p90_hz": 465.0,
+   "syll": 1,
+   "snr_db": 25.299999237060547
+  },
+  "source": {
+   "freesound_id": 615021,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "hurt_6",
+  "category": "human",
+  "kind": "hurt",
+  "file": "human/hurt_6.ogg",
+  "start": 0.06,
+  "end": 0.62,
+  "gain": 0.89,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615014/",
+  "title": "WIT3 - struggle",
+  "tags": [
+   "female",
+   "hurt",
+   "pain",
+   "struggle",
+   "woman"
+  ],
+  "notes": "strained grunt of pain/effort ('uhh!'), held back, from the struggle take. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 7.022,
+  "hp": null,
+  "analysis": {
+   "onset": 0.13,
+   "peak_db": -5.0,
+   "rms_db": -17.6,
+   "active_db": -15.1,
+   "floor_db": -65.1,
+   "centroid_hz": 1431,
+   "flatness": 0.001,
+   "gain_rms": 0.57,
+   "game_peak46_db": -12.5,
+   "f0_hz": 408.0,
+   "f0_p90_hz": 531.0,
+   "syll": 1,
+   "snr_db": 25.100000381469727
+  },
+  "source": {
+   "freesound_id": 615014,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gasp_1",
+  "category": "human",
+  "kind": "gasp",
+  "file": "human/gasp_1.ogg",
+  "start": 0.3,
+  "end": 0.6,
+  "gain": 1.51,
+  "slices": null,
+  "license": "CC0",
+  "author": "Reitanna",
+  "url": "https://freesound.org/s/232472/",
+  "title": "surprised gasps.wav",
+  "tags": [
+   "female",
+   "gasp",
+   "girl",
+   "shock",
+   "surprise"
+  ],
+  "notes": "short sharp intake of breath (startle), lightly voiced; young woman, close, clean (no reverb).",
+  "duration": 12.016,
+  "hp": null,
+  "analysis": {
+   "onset": 0.3,
+   "peak_db": -9.6,
+   "rms_db": -25.2,
+   "active_db": -23.2,
+   "floor_db": -74.8,
+   "centroid_hz": 922,
+   "flatness": 0.0,
+   "gain_rms": 1.45,
+   "game_peak46_db": -20.3,
+   "f0_hz": 350.0,
+   "f0_p90_hz": 580.0,
+   "syll": 1,
+   "snr_db": 36.20000076293945
+  },
+  "source": {
+   "freesound_id": 232472,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gasp_2",
+  "category": "human",
+  "kind": "gasp",
+  "file": "human/gasp_1.ogg",
+  "start": 3.5,
+  "end": 3.92,
+  "gain": 1.57,
+  "slices": null,
+  "license": "CC0",
+  "author": "Reitanna",
+  "url": "https://freesound.org/s/232472/",
+  "title": "surprised gasps.wav",
+  "tags": [
+   "female",
+   "gasp",
+   "girl",
+   "shock",
+   "surprise"
+  ],
+  "notes": "gasp that swells and stops dead - the classic startled inhale.",
+  "duration": 12.016,
+  "hp": null,
+  "analysis": {
+   "onset": 3.6,
+   "peak_db": -9.9,
+   "rms_db": -22.9,
+   "active_db": -20.8,
+   "floor_db": -74.8,
+   "centroid_hz": 704,
+   "flatness": 0.0,
+   "gain_rms": 1.1,
+   "game_peak46_db": -16.0,
+   "f0_hz": 394.0,
+   "f0_p90_hz": 668.0,
+   "syll": 1,
+   "snr_db": 28.799999237060547
+  },
+  "source": {
+   "freesound_id": 232472,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gasp_3",
+  "category": "human",
+  "kind": "gasp",
+  "file": "human/gasp_1.ogg",
+  "start": 4.57,
+  "end": 4.94,
+  "gain": 1.06,
+  "slices": null,
+  "license": "CC0",
+  "author": "Reitanna",
+  "url": "https://freesound.org/s/232472/",
+  "title": "surprised gasps.wav",
+  "tags": [
+   "female",
+   "gasp",
+   "girl",
+   "shock",
+   "surprise"
+  ],
+  "notes": "strong voiced gasp 'hah!' (shock).",
+  "duration": 12.016,
+  "hp": null,
+  "analysis": {
+   "onset": 4.59,
+   "peak_db": -6.5,
+   "rms_db": -19.0,
+   "active_db": -17.5,
+   "floor_db": -74.8,
+   "centroid_hz": 723,
+   "flatness": 0.0,
+   "gain_rms": 0.75,
+   "game_peak46_db": -14.6,
+   "f0_hz": 341.0,
+   "f0_p90_hz": 472.0,
+   "syll": 1,
+   "snr_db": 37.400001525878906
+  },
+  "source": {
+   "freesound_id": 232472,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gasp_4",
+  "category": "human",
+  "kind": "gasp",
+  "file": "human/gasp_1.ogg",
+  "start": 6.69,
+  "end": 7.13,
+  "gain": 1.19,
+  "slices": null,
+  "license": "CC0",
+  "author": "Reitanna",
+  "url": "https://freesound.org/s/232472/",
+  "title": "surprised gasps.wav",
+  "tags": [
+   "female",
+   "gasp",
+   "girl",
+   "shock",
+   "surprise"
+  ],
+  "notes": "longer, breathy shocked inhale.",
+  "duration": 12.016,
+  "hp": null,
+  "analysis": {
+   "onset": 6.73,
+   "peak_db": -7.5,
+   "rms_db": -19.9,
+   "active_db": -18.1,
+   "floor_db": -74.8,
+   "centroid_hz": 665,
+   "flatness": 0.0,
+   "gain_rms": 0.81,
+   "game_peak46_db": -16.3,
+   "f0_hz": 408.0,
+   "f0_p90_hz": 919.0,
+   "syll": 1,
+   "snr_db": 29.100000381469727
+  },
+  "source": {
+   "freesound_id": 232472,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "breath_fear_1",
+  "category": "human",
+  "kind": "breath_fear",
+  "file": "human/breath_fear_1.ogg",
+  "start": 3.8,
+  "end": 6.95,
+  "gain": 2.51,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615015/",
+  "title": "WIT2 - breath",
+  "tags": [
+   "breathing",
+   "fear",
+   "female",
+   "frightened",
+   "woman"
+  ],
+  "notes": "irregular, shaky frightened breathing (in/out through the mouth, uneven gaps), studio-dry; same voice as hurt_*. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 9.773,
+  "hp": null,
+  "analysis": {
+   "onset": 4.0,
+   "peak_db": -14.0,
+   "rms_db": -31.4,
+   "active_db": -29.3,
+   "floor_db": -57.9,
+   "centroid_hz": 1835,
+   "flatness": 0.004,
+   "gain_rms": 2.9,
+   "game_peak46_db": -24.5,
+   "snr_db": 23.700000762939453
+  },
+  "source": {
+   "freesound_id": 615015,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "breath_fear_2",
+  "category": "human",
+  "kind": "breath_fear",
+  "file": "human/breath_fear_2.ogg",
+  "start": 0.15,
+  "end": 3.06,
+  "gain": 2.63,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615017/",
+  "title": "WIT1 - rapid breathing",
+  "tags": [
+   "breathing",
+   "fear",
+   "female",
+   "frightened",
+   "woman"
+  ],
+  "notes": "fast frightened panting through the mouth, steadier rhythm (about 10 in/out bursts in 3 s); same voice as hurt_*. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\").",
+  "duration": 5.14,
+  "hp": null,
+  "analysis": {
+   "onset": 0.21,
+   "peak_db": -14.4,
+   "rms_db": -32.2,
+   "active_db": -29.3,
+   "floor_db": -49.5,
+   "centroid_hz": 2197,
+   "flatness": 0.021,
+   "gain_rms": 2.93,
+   "game_peak46_db": -25.9,
+   "snr_db": 19.5
+  },
+  "source": {
+   "freesound_id": 615017,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "doll_shriek_1",
+  "category": "human",
+  "kind": "doll_shriek",
+  "file": "human/doll_shriek_1.mp3",
+  "start": 0.408,
+  "end": 0.918,
+  "gain": 0.99,
+  "slices": null,
+  "license": "CC0",
+  "author": "Brokenphono",
+  "url": "https://freesound.org/s/343823/",
+  "title": "High_Pitch_Chilling_Screams.wav",
+  "tags": [
+   "child",
+   "high-pitched",
+   "horror",
+   "human",
+   "scream"
+  ],
+  "notes": "piercing child shriek, pitch sliding up ~1 -> 2.6 kHz with bright harmonics; a tickled child, but cut short it reads as inhuman. Cut by MP3 frames from 5.38-6.69 s of the original.",
+  "duration": 1.306,
+  "hp": null,
+  "analysis": {
+   "onset": 0.458,
+   "peak_db": -2.9,
+   "rms_db": -13.4,
+   "active_db": -11.9,
+   "floor_db": -73.0,
+   "centroid_hz": 2533,
+   "flatness": 0.0,
+   "gain_rms": 0.39,
+   "game_peak46_db": -10.4,
+   "snr_db": 20.700000762939453
+  },
+  "source": {
+   "freesound_id": 343823,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    5.38,
+    6.69
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "doll_shriek_2",
+  "category": "human",
+  "kind": "doll_shriek",
+  "file": "human/doll_shriek_2.ogg",
+  "start": 0.33,
+  "end": 0.98,
+  "gain": 2.26,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "J.Zazvurek",
+  "url": "https://freesound.org/s/166625/",
+  "title": "Child's scream 8",
+  "tags": [
+   "child",
+   "children",
+   "horror",
+   "scream"
+  ],
+  "notes": "very high child scream (F0 ~2 kHz, steady) with a nervous wobble, studio-dry; the opening 'a-' is skipped.",
+  "duration": 1.035,
+  "hp": null,
+  "analysis": {
+   "onset": 0.33,
+   "peak_db": -10.1,
+   "rms_db": -20.8,
+   "active_db": -20.8,
+   "floor_db": -55.8,
+   "centroid_hz": 1977,
+   "flatness": 0.0,
+   "gain_rms": 1.1,
+   "game_peak46_db": -15.7,
+   "snr_db": 10.199999809265137
+  },
+  "source": {
+   "freesound_id": 166625,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "paper_slide_1",
+  "category": "objects",
+  "kind": "paper_slide",
+  "file": "objects/paper_slide_1.ogg",
+  "start": 0.04,
+  "end": 1.5,
+  "gain": 0.79,
+  "slices": null,
+  "license": "CC0",
+  "author": "eyesonlegs",
+  "url": "https://freesound.org/s/464302/",
+  "title": "PaperSlide.wav",
+  "tags": [
+   "Slide",
+   "paper",
+   "swish",
+   "swoosh",
+   "whoosh"
+  ],
+  "notes": "a sheet slid across a hard surface: smooth broadband swish that grows and stops (use for the envelope pushed under the door).",
+  "duration": 1.643,
+  "hp": null,
+  "analysis": {
+   "onset": 0.47,
+   "peak_db": -8.0,
+   "rms_db": -24.6,
+   "active_db": -22.7,
+   "floor_db": -51.3,
+   "centroid_hz": 8135,
+   "flatness": 0.117,
+   "gain_rms": 1.36,
+   "game_peak46_db": -19.3,
+   "snr_db": 20.5
+  },
+  "source": {
+   "freesound_id": 464302,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "paper_slide_2",
+  "category": "objects",
+  "kind": "paper_slide",
+  "file": "objects/paper_slide_2.ogg",
+  "start": 0.27,
+  "end": 0.83,
+  "gain": 6.0,
+  "slices": null,
+  "license": "CC0",
+  "author": "MTJohnson",
+  "url": "https://freesound.org/s/444431/",
+  "title": "Sliding Envelope.wav",
+  "tags": [
+   "envelope",
+   "paper",
+   "slide"
+  ],
+  "notes": "envelope slid across a desk, soft and short; very quiet recording (gain capped at 6.0, samples.js levels it with paper_slide_1).",
+  "duration": 1.152,
+  "hp": null,
+  "analysis": {
+   "onset": 0.36,
+   "peak_db": -28.3,
+   "rms_db": -46.1,
+   "active_db": -43.8,
+   "floor_db": -86.1,
+   "centroid_hz": 8245,
+   "flatness": 0.029,
+   "gain_rms": 15.46,
+   "game_peak46_db": -39.2,
+   "snr_db": 28.700000762939453
+  },
+  "source": {
+   "freesound_id": 444431,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "paper_1",
+  "category": "objects",
+  "kind": "paper",
+  "file": "objects/paper_1.ogg",
+  "start": 0.11,
+  "end": 1.13,
+  "gain": 1.55,
+  "slices": null,
+  "license": "CC0",
+  "author": "slamaxu",
+  "url": "https://freesound.org/s/509878/",
+  "title": "pickup_paper.wav",
+  "tags": [
+   "effect",
+   "paper",
+   "pickup"
+  ],
+  "notes": "picking up a sheet of paper: crisp touch, then a short rustle.",
+  "duration": 1.19,
+  "hp": null,
+  "analysis": {
+   "onset": 0.12,
+   "peak_db": -13.8,
+   "rms_db": -42.0,
+   "active_db": -39.1,
+   "floor_db": -88.8,
+   "centroid_hz": 4053,
+   "flatness": 0.057,
+   "gain_rms": 9.03,
+   "game_peak46_db": -34.2,
+   "snr_db": 36.099998474121094
+  },
+  "source": {
+   "freesound_id": 509878,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "paper_2",
+  "category": "objects",
+  "kind": "paper",
+  "file": "objects/paper_2.mp3",
+  "start": 0.375,
+  "end": 0.835,
+  "gain": 0.99,
+  "slices": null,
+  "license": "CC0",
+  "author": "matieke",
+  "url": "https://freesound.org/s/462556/",
+  "title": "Opening letter and handling paper",
+  "tags": [
+   "letter",
+   "paper",
+   "paper-handling"
+  ],
+  "notes": "a letter being handled: short crinkle of the sheet (Sennheiser 416). Cut by MP3 frames from 7.18-8.39 s of the original.",
+  "duration": 1.202,
+  "hp": null,
+  "analysis": {
+   "onset": 0.405,
+   "peak_db": -9.9,
+   "rms_db": -33.3,
+   "active_db": -31.5,
+   "floor_db": -60.0,
+   "centroid_hz": 1908,
+   "flatness": 0.001,
+   "gain_rms": 3.74,
+   "game_peak46_db": -27.1,
+   "snr_db": 30.200000762939453
+  },
+  "source": {
+   "freesound_id": 462556,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    7.18,
+    8.39
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "paper_3",
+  "category": "objects",
+  "kind": "paper",
+  "file": "objects/paper_3.ogg",
+  "start": 0.1,
+  "end": 0.56,
+  "gain": 0.37,
+  "slices": null,
+  "license": "CC0",
+  "author": "coolernow123",
+  "url": "https://freesound.org/s/547980/",
+  "title": "Paper Unfolding Quickly",
+  "tags": [
+   "crack",
+   "crinkle",
+   "document",
+   "page",
+   "paper"
+  ],
+  "notes": "a folded sheet snapped open: one crisp paper crack with a short rustle.",
+  "duration": 6.176,
+  "hp": null,
+  "analysis": {
+   "onset": 0.1,
+   "peak_db": -1.4,
+   "rms_db": -24.0,
+   "active_db": -21.4,
+   "floor_db": -76.1,
+   "centroid_hz": 1360,
+   "flatness": 0.005,
+   "gain_rms": 1.17,
+   "game_peak46_db": -14.4,
+   "snr_db": 55.0
+  },
+  "source": {
+   "freesound_id": 547980,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "porcelain_1",
+  "category": "objects",
+  "kind": "porcelain",
+  "file": "objects/porcelain_1.ogg",
+  "start": 0.16,
+  "end": 0.8,
+  "gain": 1.48,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "Mafon2",
+  "url": "https://freesound.org/s/349913/",
+  "title": "Ceramic scratch",
+  "tags": [
+   "ceramic",
+   "creak",
+   "move",
+   "scrape",
+   "scraping"
+  ],
+  "notes": "gritty, dry ceramic scrape (a ceramic skull being moved): grainy rub, energy below 1 kHz plus noise up to 6 kHz; close.",
+  "duration": 2.417,
+  "hp": null,
+  "analysis": {
+   "onset": 0.24,
+   "peak_db": -13.4,
+   "rms_db": -29.2,
+   "active_db": -27.8,
+   "floor_db": -58.9,
+   "centroid_hz": 1486,
+   "flatness": 0.004,
+   "gain_rms": 2.45,
+   "game_peak46_db": -25.2,
+   "snr_db": 23.0
+  },
+  "source": {
+   "freesound_id": 349913,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "porcelain_2",
+  "category": "objects",
+  "kind": "porcelain",
+  "file": "objects/porcelain_1.ogg",
+  "start": 1.47,
+  "end": 2.17,
+  "gain": 0.73,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "Mafon2",
+  "url": "https://freesound.org/s/349913/",
+  "title": "Ceramic scratch",
+  "tags": [
+   "ceramic",
+   "creak",
+   "move",
+   "scrape",
+   "scraping"
+  ],
+  "notes": "second ceramic grind of the same object, a bit louder, ending in a small crackle.",
+  "duration": 2.417,
+  "hp": null,
+  "analysis": {
+   "onset": 1.64,
+   "peak_db": -7.3,
+   "rms_db": -25.4,
+   "active_db": -23.5,
+   "floor_db": -58.9,
+   "centroid_hz": 997,
+   "flatness": 0.001,
+   "gain_rms": 1.49,
+   "game_peak46_db": -19.2,
+   "snr_db": 28.0
+  },
+  "source": {
+   "freesound_id": 349913,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "porcelain_3",
+  "category": "objects",
+  "kind": "porcelain",
+  "file": "objects/porcelain_3.ogg",
+  "start": 1.55,
+  "end": 2.34,
+  "gain": 0.46,
+  "slices": null,
+  "license": "CC0",
+  "author": "bilginaslankospak",
+  "url": "https://freesound.org/s/867581/",
+  "title": "CERMFric_Ceramic Saucer Dragged On Wood Surface 01_Kospak",
+  "tags": [
+   "Ceramic",
+   "Drag",
+   "clay",
+   "friction",
+   "saucer"
+  ],
+  "notes": "ceramic saucer dragged on wood: grainy drag with a faint porcelain ring (tonal lines 2.6-4.5 kHz).",
+  "duration": 4.283,
+  "hp": null,
+  "analysis": {
+   "onset": 1.6,
+   "peak_db": -3.2,
+   "rms_db": -24.3,
+   "active_db": -22.9,
+   "floor_db": -180.0,
+   "centroid_hz": 962,
+   "flatness": 0.0,
+   "gain_rms": 1.4,
+   "game_peak46_db": -19.0,
+   "snr_db": 36.29999923706055
+  },
+  "source": {
+   "freesound_id": 867581,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "step_street_1",
+  "category": "steps",
+  "kind": "step_street",
+  "file": "steps/step_street_1.ogg",
+  "start": 0.05,
+  "end": 3.32,
+  "gain": 0.41,
+  "slices": [
+   [
+    0.08,
+    0.29
+   ],
+   [
+    0.68,
+    0.935
+   ],
+   [
+    1.245,
+    1.54
+   ],
+   [
+    1.8,
+    2.14
+   ],
+   [
+    2.39,
+    2.725
+   ],
+   [
+    3.01,
+    3.3
+   ]
+  ],
+  "license": "CC0",
+  "author": "Fission9",
+  "url": "https://freesound.org/s/521590/",
+  "title": "Hiking Boot Footsteps on Stone",
+  "tags": [
+   "field-recording",
+   "footsteps",
+   "step",
+   "stone",
+   "walk"
+  ],
+  "notes": "six hiking-boot steps on stone (heel-toe), each followed by silence: use slices for single steps and space them slowly.",
+  "duration": 3.549,
+  "hp": null,
+  "analysis": {
+   "onset": 0.08,
+   "peak_db": -4.3,
+   "rms_db": -31.2,
+   "active_db": -26.9,
+   "floor_db": -180.0,
+   "centroid_hz": 525,
+   "flatness": 0.002,
+   "gain_rms": 2.22,
+   "game_peak46_db": -19.3,
+   "snr_db": 157.8000030517578
+  },
+  "source": {
+   "freesound_id": 521590,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gunshot_1",
+  "category": "weapons",
+  "kind": "gunshot",
+  "file": "weapons/gunshot_1.ogg",
+  "start": 0.08,
+  "end": 1.12,
+  "gain": 0.93,
+  "slices": null,
+  "license": "CC0",
+  "author": "Kobrakon47",
+  "url": "https://freesound.org/s/569309/",
+  "title": "Saiga 12k Gunshot(12ga).mp3",
+  "tags": [
+   "12-Gauge",
+   "Gunshot",
+   "Shooting",
+   "Shotgun"
+  ],
+  "notes": "real 12-gauge shotgun blast (Saiga 12, 00 buckshot), close and punchy, raw; natural transient, ~0.4 s decay, outdoors (no room).",
+  "duration": 1.835,
+  "hp": null,
+  "analysis": {
+   "onset": 0.11,
+   "peak_db": -2.4,
+   "rms_db": -20.0,
+   "active_db": -14.3,
+   "floor_db": -48.2,
+   "centroid_hz": 1678,
+   "flatness": 0.002,
+   "gain_rms": 0.52,
+   "game_peak46_db": -11.0,
+   "snr_db": 26.5
+  },
+  "source": {
+   "freesound_id": 569309,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gunshot_2",
+  "category": "weapons",
+  "kind": "gunshot",
+  "file": "weapons/gunshot_2.mp3",
+  "start": 0.103,
+  "end": 1.423,
+  "gain": 0.95,
+  "slices": null,
+  "license": "CC0",
+  "author": "chris_81",
+  "url": "https://freesound.org/s/388051/",
+  "title": "gunshot indoors.wav",
+  "tags": [
+   "firing",
+   "gun",
+   "indoors",
+   "military",
+   "shooting"
+  ],
+  "notes": "genuine gunshot fired in a medium-sized room: big, dense blast (the recorder clipped, it sounds crushed and huge) with a short room tail; the best \"indoor\" one. Needs hp 40 Hz (set): low rumble/handling below it; analysis measured after that filter. Cut by MP3 frames from 0.00-2.11 s of the original (used: 0.08-1.40 s).",
+  "duration": 2.112,
+  "hp": 40,
+  "analysis": {
+   "onset": 0.153,
+   "peak_db": -2.6,
+   "rms_db": -23.3,
+   "active_db": -19.9,
+   "floor_db": -71.5,
+   "centroid_hz": 2154,
+   "flatness": 0.003,
+   "gain_rms": 0.98,
+   "game_peak46_db": -13.4,
+   "snr_db": 36.70000076293945
+  },
+  "source": {
+   "freesound_id": 388051,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    2.11
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "gunshot_3",
+  "category": "weapons",
+  "kind": "gunshot",
+  "file": "weapons/gunshot_3.ogg",
+  "start": 0.1,
+  "end": 0.98,
+  "gain": 0.53,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "dobroide",
+  "url": "https://freesound.org/s/108043/",
+  "title": "20101031.shots.close.wav",
+  "tags": [
+   "field-recording",
+   "hunting",
+   "shotgun"
+  ],
+  "notes": "real hunting shotgun, close, recorded near Osuna (Spain); sharp crack, dry, light outdoor background.",
+  "duration": 1.594,
+  "hp": null,
+  "analysis": {
+   "onset": 0.12,
+   "peak_db": 2.5,
+   "rms_db": -23.8,
+   "active_db": -17.2,
+   "floor_db": -46.3,
+   "centroid_hz": 2624,
+   "flatness": 0.024,
+   "gain_rms": 0.72,
+   "game_peak46_db": -10.2,
+   "snr_db": 28.399999618530273
+  },
+  "source": {
+   "freesound_id": 108043,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gun_cock_1",
+  "category": "weapons",
+  "kind": "gun_cock",
+  "file": "weapons/shotgun_break_1.ogg",
+  "start": 3.62,
+  "end": 3.92,
+  "gain": 0.8,
+  "slices": null,
+  "license": "CC0",
+  "author": "sentryx86",
+  "url": "https://freesound.org/s/52202/",
+  "title": "Single Barreled Shotgun Loading.wav",
+  "tags": [
+   "barreled",
+   "loaded",
+   "shotgun",
+   "single"
+  ],
+  "notes": "external hammer of a single-barrel break-action shotgun being cocked: two-stage metal click (\"cli-clack\").",
+  "duration": 15.406,
+  "hp": null,
+  "analysis": {
+   "onset": 3.65,
+   "peak_db": -4.1,
+   "rms_db": -31.3,
+   "active_db": -27.3,
+   "floor_db": -67.4,
+   "centroid_hz": 4942,
+   "flatness": 0.001,
+   "gain_rms": 2.32,
+   "game_peak46_db": -26.2,
+   "snr_db": 36.0
+  },
+  "source": {
+   "freesound_id": 52202,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gun_cock_2",
+  "category": "weapons",
+  "kind": "gun_cock",
+  "file": "weapons/shotgun_break_1.ogg",
+  "start": 2.64,
+  "end": 2.86,
+  "gain": 0.51,
+  "slices": null,
+  "license": "CC0",
+  "author": "sentryx86",
+  "url": "https://freesound.org/s/52202/",
+  "title": "Single Barreled Shotgun Loading.wav",
+  "tags": [
+   "barreled",
+   "loaded",
+   "shotgun",
+   "single"
+  ],
+  "notes": "same shotgun: barrel closing / action locking, short solid metal clack.",
+  "duration": 15.406,
+  "hp": null,
+  "analysis": {
+   "onset": 2.67,
+   "peak_db": -0.1,
+   "rms_db": -29.5,
+   "active_db": -24.5,
+   "floor_db": -67.4,
+   "centroid_hz": 5020,
+   "flatness": 0.014,
+   "gain_rms": 1.69,
+   "game_peak46_db": -22.9,
+   "snr_db": 35.0
+  },
+  "source": {
+   "freesound_id": 52202,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gun_dry_1",
+  "category": "weapons",
+  "kind": "gun_dry",
+  "file": "weapons/shotgun_break_1.ogg",
+  "start": 5.37,
+  "end": 5.56,
+  "gain": 0.48,
+  "slices": null,
+  "license": "CC0",
+  "author": "sentryx86",
+  "url": "https://freesound.org/s/52202/",
+  "title": "Single Barreled Shotgun Loading.wav",
+  "tags": [
+   "barreled",
+   "loaded",
+   "shotgun",
+   "single"
+  ],
+  "notes": "same shotgun: hammer falling on an empty chamber, loud dry clack.",
+  "duration": 15.406,
+  "hp": null,
+  "analysis": {
+   "onset": 5.37,
+   "peak_db": 0.3,
+   "rms_db": -18.9,
+   "active_db": -15.1,
+   "floor_db": -67.4,
+   "centroid_hz": 5208,
+   "flatness": 0.014,
+   "gain_rms": 0.57,
+   "game_peak46_db": -12.8,
+   "snr_db": 39.79999923706055
+  },
+  "source": {
+   "freesound_id": 52202,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "gun_dry_2",
+  "category": "weapons",
+  "kind": "gun_dry",
+  "file": "weapons/gun_dry_2.ogg",
+  "start": 0.0,
+  "end": 0.123,
+  "gain": 0.46,
+  "slices": null,
+  "license": "CC0",
+  "author": "Nanashi",
+  "url": "https://freesound.org/s/104412/",
+  "title": "Trigger with hammer fall.wav",
+  "tags": [
+   "colt-1911",
+   "empty",
+   "gun",
+   "hammer",
+   "hand"
+  ],
+  "notes": "small trigger click with the hammer falling (Colt 1911), lighter and thinner than gun_dry_1.",
+  "duration": 0.123,
+  "hp": null,
+  "analysis": {
+   "onset": 0.0,
+   "peak_db": 0.8,
+   "rms_db": -21.1,
+   "active_db": -20.1,
+   "floor_db": -50.2,
+   "centroid_hz": 7196,
+   "flatness": 0.046,
+   "gain_rms": 1.01,
+   "game_peak46_db": -11.7,
+   "snr_db": 33.099998474121094
+  },
+  "source": {
+   "freesound_id": 104412,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "shell_in_1",
+  "category": "weapons",
+  "kind": "shell_in",
+  "file": "weapons/shotgun_break_1.ogg",
+  "start": 11.68,
+  "end": 11.98,
+  "gain": 0.75,
+  "slices": null,
+  "license": "CC0",
+  "author": "sentryx86",
+  "url": "https://freesound.org/s/52202/",
+  "title": "Single Barreled Shotgun Loading.wav",
+  "tags": [
+   "barreled",
+   "loaded",
+   "shotgun",
+   "single"
+  ],
+  "notes": "same shotgun: a shell slid into the open chamber: short soft rub, then the rim seats with a small clack.",
+  "duration": 15.406,
+  "hp": null,
+  "analysis": {
+   "onset": 11.72,
+   "peak_db": -5.5,
+   "rms_db": -32.7,
+   "active_db": -27.5,
+   "floor_db": -67.4,
+   "centroid_hz": 3123,
+   "flatness": 0.001,
+   "gain_rms": 2.38,
+   "game_peak46_db": -24.8,
+   "snr_db": 34.70000076293945
+  },
+  "source": {
+   "freesound_id": 52202,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "cartridge_roll_1",
+  "category": "weapons",
+  "kind": "cartridge_roll",
+  "file": "weapons/cartridge_roll_1.mp3",
+  "start": 0.308,
+  "end": 4.458,
+  "gain": 5.56,
+  "slices": null,
+  "license": "CC0",
+  "author": "thecityrings",
+  "url": "https://freesound.org/s/128604/",
+  "title": "rolling batteries",
+  "tags": [
+   "batteries",
+   "rolling",
+   "wood"
+  ],
+  "notes": "a small cylinder (AA battery) rolling on a wooden desk, slowing down and stopping; low ticks and rumble. Stand-in for a cartridge rolling on a shelf. Cut by MP3 frames from 15.52-20.22 s of the original (used: 15.80-19.95 s).",
+  "duration": 4.702,
+  "hp": null,
+  "analysis": {
+   "onset": 0.458,
+   "peak_db": -26.9,
+   "rms_db": -56.3,
+   "active_db": -52.3,
+   "floor_db": -74.9,
+   "centroid_hz": 1159,
+   "flatness": 0.0,
+   "gain_rms": 41.26,
+   "game_peak46_db": -41.2,
+   "snr_db": 22.299999237060547
+  },
+  "source": {
+   "freesound_id": 128604,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    15.52,
+    20.22
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "cartridge_roll_2",
+  "category": "weapons",
+  "kind": "cartridge_roll",
+  "file": "weapons/cartridge_roll_2.mp3",
+  "start": 0.303,
+  "end": 2.153,
+  "gain": 5.5,
+  "slices": null,
+  "license": "CC0",
+  "author": "thecityrings",
+  "url": "https://freesound.org/s/128604/",
+  "title": "rolling batteries",
+  "tags": [
+   "batteries",
+   "rolling",
+   "wood"
+  ],
+  "notes": "same desk: a shorter, quicker roll. Cut by MP3 frames from 6.92-9.33 s of the original (used: 7.20-9.05 s).",
+  "duration": 2.403,
+  "hp": null,
+  "analysis": {
+   "onset": 0.413,
+   "peak_db": -26.8,
+   "rms_db": -51.8,
+   "active_db": -46.2,
+   "floor_db": -66.4,
+   "centroid_hz": 1272,
+   "flatness": 0.0,
+   "gain_rms": 20.49,
+   "game_peak46_db": -43.0,
+   "snr_db": 15.0
+  },
+  "source": {
+   "freesound_id": 128604,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    6.92,
+    9.33
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "brick_crack_1",
+  "category": "house",
+  "kind": "brick_crack",
+  "file": "house/brick_crack_1.ogg",
+  "start": 6.45,
+  "end": 8.6,
+  "gain": 1.5,
+  "slices": null,
+  "license": "CC0",
+  "author": "MulisaNdou",
+  "url": "https://freesound.org/s/711734/",
+  "title": "SFXTile_EXT_TileBreak_Group15_OWSFX",
+  "tags": [
+   "barefoot",
+   "breaking",
+   "tile"
+  ],
+  "notes": "four dry cracks spreading through a ceramic tile under pressure (sharp snaps with a short ring), clean.",
+  "duration": 9.133,
+  "hp": null,
+  "analysis": {
+   "onset": 6.49,
+   "peak_db": -9.5,
+   "rms_db": -37.3,
+   "active_db": -35.3,
+   "floor_db": -75.6,
+   "centroid_hz": 4961,
+   "flatness": 0.042,
+   "gain_rms": 5.82,
+   "game_peak46_db": -26.3,
+   "snr_db": 43.29999923706055
+  },
+  "source": {
+   "freesound_id": 711734,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "brick_crack_2",
+  "category": "house",
+  "kind": "brick_crack",
+  "file": "house/brick_crack_2.mp3",
+  "start": 0.391,
+  "end": 1.121,
+  "gain": 2.21,
+  "slices": null,
+  "license": "CC0",
+  "author": "mono832",
+  "url": "https://freesound.org/s/735273/",
+  "title": "bricks",
+  "tags": [
+   "brick",
+   "grind",
+   "hit"
+  ],
+  "notes": "two bricks ground against each other: gritty stone grind, close. Cut by MP3 frames from 2.35-3.77 s of the original (used: 2.72-3.45 s).",
+  "duration": 1.416,
+  "hp": null,
+  "analysis": {
+   "onset": 0.751,
+   "peak_db": -12.9,
+   "rms_db": -26.7,
+   "active_db": -23.5,
+   "floor_db": -73.8,
+   "centroid_hz": 284,
+   "flatness": 0.0,
+   "gain_rms": 1.49,
+   "game_peak46_db": -22.2,
+   "snr_db": 15.0
+  },
+  "source": {
+   "freesound_id": 735273,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    2.35,
+    3.77
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "brick_crack_3",
+  "category": "house",
+  "kind": "brick_crack",
+  "file": "house/brick_crack_1.ogg",
+  "start": 4.25,
+  "end": 5.8,
+  "gain": 0.9,
+  "slices": null,
+  "license": "CC0",
+  "author": "MulisaNdou",
+  "url": "https://freesound.org/s/711734/",
+  "title": "SFXTile_EXT_TileBreak_Group15_OWSFX",
+  "tags": [
+   "barefoot",
+   "breaking",
+   "tile"
+  ],
+  "notes": "same tile: one loud crack, then a second smaller one ~1.1 s later.",
+  "duration": 9.133,
+  "hp": null,
+  "analysis": {
+   "onset": 4.29,
+   "peak_db": -5.1,
+   "rms_db": -32.7,
+   "active_db": -28.8,
+   "floor_db": -75.6,
+   "centroid_hz": 3498,
+   "flatness": 0.005,
+   "gain_rms": 2.74,
+   "game_peak46_db": -19.6,
+   "snr_db": 51.29999923706055
+  },
+  "source": {
+   "freesound_id": 711734,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "brick_fall_1",
+  "category": "house",
+  "kind": "brick_fall",
+  "file": "house/brick_fall_1.ogg",
+  "start": 0.0,
+  "end": 2.75,
+  "gain": 0.93,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "Benboncan",
+  "url": "https://freesound.org/s/77086/",
+  "title": "Bricks Falling 2.wav",
+  "tags": [
+   "brick",
+   "bricks",
+   "collapse",
+   "dropping",
+   "falling"
+  ],
+  "notes": "a load of fired clay bricks falling / a brick wall collapsing: dense clatter that thins out, close.",
+  "duration": 2.891,
+  "hp": null,
+  "analysis": {
+   "onset": 0.02,
+   "peak_db": -2.4,
+   "rms_db": -19.7,
+   "active_db": -18.5,
+   "floor_db": -50.9,
+   "centroid_hz": 1577,
+   "flatness": 0.0,
+   "gain_rms": 0.84,
+   "game_peak46_db": -13.6,
+   "snr_db": 28.100000381469727
+  },
+  "source": {
+   "freesound_id": 77086,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "brick_fall_2",
+  "category": "house",
+  "kind": "brick_fall",
+  "file": "house/brick_fall_2.ogg",
+  "start": 0.0,
+  "end": 3.6,
+  "gain": 0.79,
+  "slices": null,
+  "license": "CC0",
+  "author": "iwanPlays",
+  "url": "https://freesound.org/s/567249/",
+  "title": "Bricks/Stones/Rocks/Gravel Falling",
+  "tags": [
+   "break",
+   "breaking",
+   "brick",
+   "bricks",
+   "crush"
+  ],
+  "notes": "bricks, stones and rubble tumbling and rolling (a mix of three CC0 recordings by the author).",
+  "duration": 4.202,
+  "hp": null,
+  "analysis": {
+   "onset": 0.0,
+   "peak_db": -0.9,
+   "rms_db": -19.6,
+   "active_db": -17.7,
+   "floor_db": -46.2,
+   "centroid_hz": 668,
+   "flatness": 0.004,
+   "gain_rms": 0.77,
+   "game_peak46_db": -12.5,
+   "snr_db": 22.700000762939453
+  },
+  "source": {
+   "freesound_id": 567249,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "brick_fall_3",
+  "category": "house",
+  "kind": "brick_fall",
+  "file": "house/brick_fall_3.mp3",
+  "start": 0.203,
+  "end": 1.673,
+  "gain": 1.88,
+  "slices": null,
+  "license": "CC0",
+  "author": "bruno.auzet",
+  "url": "https://freesound.org/s/640198/",
+  "title": "wall destruction",
+  "tags": [
+   "blows",
+   "debris",
+   "hammer",
+   "hammering",
+   "wall"
+  ],
+  "notes": "inside a room: a dull blow on a brick wall and the rubble crumbling down after it (Schoeps ORTF). Cut by MP3 frames from 0.00-2.02 s of the original (used: 0.18-1.65 s).",
+  "duration": 2.016,
+  "hp": null,
+  "analysis": {
+   "onset": 0.203,
+   "peak_db": -8.5,
+   "rms_db": -30.4,
+   "active_db": -27.8,
+   "floor_db": -54.8,
+   "centroid_hz": 962,
+   "flatness": 0.001,
+   "gain_rms": 2.45,
+   "game_peak46_db": -20.5,
+   "snr_db": 23.299999237060547
+  },
+  "source": {
+   "freesound_id": 640198,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    2.02
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "wood_splinter_1",
+  "category": "house",
+  "kind": "wood_splinter",
+  "file": "house/wood_splinter_1.mp3",
+  "start": 0.275,
+  "end": 2.055,
+  "gain": 0.72,
+  "slices": null,
+  "license": "CC0",
+  "author": "harrisonlace",
+  "url": "https://freesound.org/s/873248/",
+  "title": "WOODBrk_Layered Cracking Thin Plywood Board Splinters x 7",
+  "tags": [
+   "UCS",
+   "board",
+   "box",
+   "break",
+   "crack"
+  ],
+  "notes": "thin plywood board breaking: violent crack and splinters, then a second crack; dry studio take. Cut by MP3 frames from 9.77-12.02 s of the original (used: 10.02-11.80 s).",
+  "duration": 2.247,
+  "hp": null,
+  "analysis": {
+   "onset": 0.325,
+   "peak_db": -0.1,
+   "rms_db": -24.0,
+   "active_db": -20.8,
+   "floor_db": -84.6,
+   "centroid_hz": 3645,
+   "flatness": 0.008,
+   "gain_rms": 1.1,
+   "game_peak46_db": -16.3,
+   "snr_db": 21.200000762939453
+  },
+  "source": {
+   "freesound_id": 873248,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    9.77,
+    12.02
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "wood_splinter_2",
+  "category": "house",
+  "kind": "wood_splinter",
+  "file": "house/wood_splinter_2.mp3",
+  "start": 0.316,
+  "end": 2.016,
+  "gain": 0.67,
+  "slices": null,
+  "license": "CC0",
+  "author": "harrisonlace",
+  "url": "https://freesound.org/s/873248/",
+  "title": "WOODBrk_Layered Cracking Thin Plywood Board Splinters x 7",
+  "tags": [
+   "UCS",
+   "board",
+   "box",
+   "break",
+   "crack"
+  ],
+  "notes": "same board: one strong crack followed by splintering crackles. Cut by MP3 frames from 6.61-8.80 s of the original (used: 6.90-8.60 s).",
+  "duration": 2.194,
+  "hp": null,
+  "analysis": {
+   "onset": 0.346,
+   "peak_db": 0.5,
+   "rms_db": -26.5,
+   "active_db": -23.3,
+   "floor_db": -46.3,
+   "centroid_hz": 3239,
+   "flatness": 0.006,
+   "gain_rms": 1.46,
+   "game_peak46_db": -16.5,
+   "snr_db": 24.600000381469727
+  },
+  "source": {
+   "freesound_id": 873248,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    6.61,
+    8.8
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "key_lock_1",
+  "category": "house",
+  "kind": "key_lock",
+  "file": "house/key_lock_1.mp3",
+  "start": 0.3,
+  "end": 2.85,
+  "gain": 0.54,
+  "slices": null,
+  "license": "CC0",
+  "author": "SPAudiobooks",
+  "url": "https://freesound.org/s/776567/",
+  "title": "key in lock old",
+  "tags": [
+   "door",
+   "doors",
+   "key",
+   "lock",
+   "unlock"
+  ],
+  "notes": "old iron key turning in a 100-year-old oak door lock: small ratchet clicks, then the bolt's heavy clunk at ~2.1 s. Cut by MP3 frames from 16.88-19.96 s of the original (used: 17.15-19.70 s).",
+  "duration": 3.082,
+  "hp": null,
+  "analysis": {
+   "onset": 0.3,
+   "peak_db": -0.6,
+   "rms_db": -32.6,
+   "active_db": -29.7,
+   "floor_db": -71.6,
+   "centroid_hz": 2882,
+   "flatness": 0.006,
+   "gain_rms": 3.05,
+   "game_peak46_db": -14.9,
+   "snr_db": 31.299999237060547
+  },
+  "source": {
+   "freesound_id": 776567,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    16.88,
+    19.96
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "key_lock_2",
+  "category": "house",
+  "kind": "key_lock",
+  "file": "house/key_lock_2.mp3",
+  "start": 0.302,
+  "end": 2.052,
+  "gain": 0.5,
+  "slices": null,
+  "license": "CC0",
+  "author": "SPAudiobooks",
+  "url": "https://freesound.org/s/776567/",
+  "title": "key in lock old",
+  "tags": [
+   "door",
+   "doors",
+   "key",
+   "lock",
+   "unlock"
+  ],
+  "notes": "same lock, quicker turn: a few clicks and the clunk at ~1.35 s. Cut by MP3 frames from 9.27-11.57 s of the original (used: 9.55-11.30 s).",
+  "duration": 2.299,
+  "hp": null,
+  "analysis": {
+   "onset": 0.312,
+   "peak_db": -0.0,
+   "rms_db": -32.2,
+   "active_db": -28.7,
+   "floor_db": -60.6,
+   "centroid_hz": 3636,
+   "flatness": 0.007,
+   "gain_rms": 2.72,
+   "game_peak46_db": -17.4,
+   "snr_db": 34.099998474121094
+  },
+  "source": {
+   "freesound_id": 776567,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    9.27,
+    11.57
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "crawl_drag_1",
+  "category": "human",
+  "kind": "crawl_drag",
+  "file": "human/crawl_drag_1.mp3",
+  "start": 0.163,
+  "end": 3.103,
+  "gain": 1.35,
+  "slices": [
+   [
+    0.163,
+    0.743
+   ],
+   [
+    0.743,
+    1.343
+   ],
+   [
+    1.343,
+    2.003
+   ],
+   [
+    2.003,
+    2.523
+   ],
+   [
+    2.523,
+    3.103
+   ]
+  ],
+  "license": "CC0",
+  "author": "craigsmith",
+  "url": "https://freesound.org/s/481862/",
+  "title": "R18-34-Drag Body Across Floor.wav",
+  "tags": [
+   "Cloth",
+   "Foley",
+   "Optical",
+   "Vintage"
+  ],
+  "notes": "a large fabric bag or body dragged across a wooden floor (vintage optical library, light hiss): 5 drag pulls (slices). Cut by MP3 frames from 0.00-3.41 s of the original (used: 0.14-3.08 s).",
+  "duration": 3.408,
+  "hp": null,
+  "analysis": {
+   "onset": 0.403,
+   "peak_db": -12.6,
+   "rms_db": -29.5,
+   "active_db": -25.2,
+   "floor_db": -39.7,
+   "centroid_hz": 999,
+   "flatness": 0.0,
+   "gain_rms": 1.82,
+   "game_peak46_db": -25.2,
+   "snr_db": 13.5
+  },
+  "source": {
+   "freesound_id": 481862,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    3.41
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "crawl_drag_2",
+  "category": "human",
+  "kind": "crawl_drag",
+  "file": "human/crawl_drag_2.mp3",
+  "start": 0.379,
+  "end": 4.779,
+  "gain": 2.01,
+  "slices": [
+   [
+    0.379,
+    1.199
+   ],
+   [
+    1.199,
+    2.199
+   ],
+   [
+    2.559,
+    3.139
+   ],
+   [
+    3.139,
+    3.719
+   ],
+   [
+    4.019,
+    4.779
+   ]
+  ],
+  "license": "CC0",
+  "author": "craigsmith",
+  "url": "https://freesound.org/s/481862/",
+  "title": "R18-34-Drag Body Across Floor.wav",
+  "tags": [
+   "Cloth",
+   "Foley",
+   "Optical",
+   "Vintage"
+  ],
+  "notes": "same drag, later and softer, with cloth crackles: 5 pulls (slices). Cut by MP3 frames from 13.22-18.31 s of the original (used: 13.58-17.98 s).",
+  "duration": 5.088,
+  "hp": null,
+  "analysis": {
+   "onset": 0.699,
+   "peak_db": -16.1,
+   "rms_db": -33.9,
+   "active_db": -23.9,
+   "floor_db": -39.7,
+   "centroid_hz": 1520,
+   "flatness": 0.0,
+   "gain_rms": 1.57,
+   "game_peak46_db": -30.6,
+   "snr_db": 8.0
+  },
+  "source": {
+   "freesound_id": 481862,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    13.22,
+    18.31
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "bone_crack_1",
+  "category": "human",
+  "kind": "bone_crack",
+  "file": "human/bone_crack_1.ogg",
+  "start": 0.17,
+  "end": 4.76,
+  "gain": 2.54,
+  "slices": [
+   [
+    0.17,
+    0.33
+   ],
+   [
+    0.47,
+    0.6
+   ],
+   [
+    1.715,
+    1.86
+   ],
+   [
+    1.88,
+    2.02
+   ],
+   [
+    2.3,
+    2.46
+   ],
+   [
+    2.7,
+    2.86
+   ],
+   [
+    4.57,
+    4.76
+   ]
+  ],
+  "license": "CC0",
+  "author": "ThabzMalik",
+  "url": "https://freesound.org/s/767056/",
+  "title": "Knuckle cracking",
+  "tags": [
+   "Body",
+   "Finger",
+   "Joint",
+   "Knuckle",
+   "Owi"
+  ],
+  "notes": "real knuckles/finger joints cracking, very close and dry: 7 sharp pops (slices).",
+  "duration": 4.952,
+  "hp": null,
+  "analysis": {
+   "onset": 0.17,
+   "peak_db": -14.1,
+   "rms_db": -51.6,
+   "active_db": -45.8,
+   "floor_db": -87.5,
+   "centroid_hz": 2656,
+   "flatness": 0.003,
+   "gain_rms": 19.51,
+   "game_peak46_db": -43.2,
+   "snr_db": 41.900001525878906
+  },
+  "source": {
+   "freesound_id": 767056,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bone_crack_2",
+  "category": "human",
+  "kind": "bone_crack",
+  "file": "human/bone_crack_2.ogg",
+  "start": 0.16,
+  "end": 0.5,
+  "gain": 0.86,
+  "slices": null,
+  "license": "CC0",
+  "author": "bewareofkites20",
+  "url": "https://freesound.org/s/147993/",
+  "title": "Bone Cracking.wav",
+  "tags": [
+   "Bone",
+   "Bones",
+   "Crack",
+   "Cracking",
+   "Knuckle"
+  ],
+  "notes": "crunchy multi-pop knuckle crack (altered by the author), nastier and fuller.",
+  "duration": 0.697,
+  "hp": null,
+  "analysis": {
+   "onset": 0.19,
+   "peak_db": -4.7,
+   "rms_db": -23.1,
+   "active_db": -18.9,
+   "floor_db": -89.2,
+   "centroid_hz": 2264,
+   "flatness": 0.002,
+   "gain_rms": 0.89,
+   "game_peak46_db": -15.5,
+   "snr_db": 47.900001525878906
+  },
+  "source": {
+   "freesound_id": 147993,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "bone_crack_3",
+  "category": "human",
+  "kind": "bone_crack",
+  "file": "human/bone_crack_3.ogg",
+  "start": 0.2,
+  "end": 0.5,
+  "gain": 1.23,
+  "slices": null,
+  "license": "CC0",
+  "author": "HeyHeyHHere",
+  "url": "https://freesound.org/s/489071/",
+  "title": "Knuckle cracking",
+  "tags": [
+   "crack",
+   "cracking",
+   "finger",
+   "hand",
+   "knuckle"
+  ],
+  "notes": "three quick crunchy knuckle pops.",
+  "duration": 0.906,
+  "hp": null,
+  "analysis": {
+   "onset": 0.21,
+   "peak_db": -7.8,
+   "rms_db": -32.5,
+   "active_db": -30.0,
+   "floor_db": -77.2,
+   "centroid_hz": 3973,
+   "flatness": 0.035,
+   "gain_rms": 3.17,
+   "game_peak46_db": -28.3,
+   "snr_db": 33.29999923706055
+  },
+  "source": {
+   "freesound_id": 489071,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "squelch_1",
+  "category": "human",
+  "kind": "squelch",
+  "file": "human/squelch_1.ogg",
+  "start": 0.12,
+  "end": 0.66,
+  "gain": 2.95,
+  "slices": null,
+  "license": "CC0",
+  "author": "SoundDesignForYou",
+  "url": "https://freesound.org/s/649978/",
+  "title": "Squelching SFX [9]",
+  "tags": [
+   "Squelch",
+   "Squelching",
+   "blood",
+   "flesh",
+   "gore"
+  ],
+  "notes": "wet flesh squelch with a gooey burst near the end (made for gore), short and close.",
+  "duration": 0.768,
+  "hp": null,
+  "analysis": {
+   "onset": 0.25,
+   "peak_db": -15.4,
+   "rms_db": -40.7,
+   "active_db": -37.5,
+   "floor_db": -97.5,
+   "centroid_hz": 4266,
+   "flatness": 0.246,
+   "gain_rms": 7.53,
+   "game_peak46_db": -32.0,
+   "snr_db": 30.100000381469727
+  },
+  "source": {
+   "freesound_id": 649978,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "squelch_2",
+  "category": "human",
+  "kind": "squelch",
+  "file": "human/squelch_2.ogg",
+  "start": 0.1,
+  "end": 0.95,
+  "gain": 2.92,
+  "slices": null,
+  "license": "CC0",
+  "author": "SoundDesignForYou",
+  "url": "https://freesound.org/s/649971/",
+  "title": "Squelching SFX [15]",
+  "tags": [
+   "Squelch",
+   "Squelching",
+   "blood",
+   "flesh",
+   "gore"
+  ],
+  "notes": "longer squish in several wet bursts, like a hand closing on raw meat (same pack).",
+  "duration": 1.124,
+  "hp": null,
+  "analysis": {
+   "onset": 0.1,
+   "peak_db": -15.3,
+   "rms_db": -41.3,
+   "active_db": -40.0,
+   "floor_db": -122.6,
+   "centroid_hz": 7186,
+   "flatness": 0.358,
+   "gain_rms": 10.03,
+   "game_peak46_db": -33.7,
+   "snr_db": 40.099998474121094
+  },
+  "source": {
+   "freesound_id": 649971,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "squelch_3",
+  "category": "human",
+  "kind": "squelch",
+  "file": "human/squelch_3.ogg",
+  "start": 0.0,
+  "end": 0.42,
+  "gain": 0.97,
+  "slices": null,
+  "license": "CC0",
+  "author": "MrGungus",
+  "url": "https://freesound.org/s/840618/",
+  "title": "bloody_jab_squelch",
+  "tags": [
+   "Bloody",
+   "Jab",
+   "Squelch"
+  ],
+  "notes": "a sudden wet slap-squelch with body (a jab), heavier and lower; made with the mouth, muffled by a blanket; light noise in the tail.",
+  "duration": 1.644,
+  "hp": null,
+  "analysis": {
+   "onset": 0.0,
+   "peak_db": -5.7,
+   "rms_db": -23.7,
+   "active_db": -22.6,
+   "floor_db": -57.2,
+   "centroid_hz": 3249,
+   "flatness": 0.031,
+   "gain_rms": 1.35,
+   "game_peak46_db": -16.4,
+   "snr_db": 40.400001525878906
+  },
+  "source": {
+   "freesound_id": 840618,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "scream_woman_1",
+  "category": "human",
+  "kind": "scream_woman",
+  "file": "human/scream_woman_1.mp3",
+  "start": 0.393,
+  "end": 1.072,
+  "gain": 1.22,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615019/",
+  "title": "WIT6 - scream \"Nein\"",
+  "tags": [
+   "breath",
+   "breathing",
+   "crime",
+   "cry",
+   "danger"
+  ],
+  "notes": "short scream in terror, open \"aaai!\" (only the vowel of a shouted German \"nein\": the n before and after is cut), same voice as hurt_* and breath_fear_*. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\"). Cut by MP3 frames from 7.16-8.57 s of the original (used: 7.53-8.21 s).",
+  "duration": 1.411,
+  "hp": null,
+  "analysis": {
+   "onset": 0.393,
+   "peak_db": -4.7,
+   "rms_db": -17.6,
+   "active_db": -17.6,
+   "floor_db": -57.8,
+   "centroid_hz": 1224,
+   "flatness": 0.0,
+   "gain_rms": 0.76,
+   "game_peak46_db": -13.1,
+   "f0_hz": 345.0,
+   "f0_p90_hz": 568.0,
+   "syll": 0,
+   "snr_db": 11.5
+  },
+  "source": {
+   "freesound_id": 615019,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": [
+    7.16,
+    8.57
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "scream_woman_2",
+  "category": "human",
+  "kind": "scream_woman",
+  "file": "human/scream_woman_2.mp3",
+  "start": 0.338,
+  "end": 0.855,
+  "gain": 1.05,
+  "slices": null,
+  "license": "CC-BY 4.0",
+  "author": "phantastonia",
+  "url": "https://freesound.org/s/615018/",
+  "title": "WIT7 - scream \"Hilfe\"",
+  "tags": [
+   "breath",
+   "breathing",
+   "crime",
+   "cry",
+   "danger"
+  ],
+  "notes": "short high \"eeeh!\" that dies off naturally (the last vowel of a shouted German \"Hilfe\"; the hil- and the f are cut), same voice. Actress: A. Begau, recorded by phantastonia (credit \"made by Phantastonia\"). Cut by MP3 frames from 0.81-1.85 s of the original (used: 1.12-1.64 s).",
+  "duration": 1.045,
+  "hp": null,
+  "analysis": {
+   "onset": 0.348,
+   "peak_db": -3.4,
+   "rms_db": -15.6,
+   "active_db": -13.0,
+   "floor_db": -48.0,
+   "centroid_hz": 1098,
+   "flatness": 0.0,
+   "gain_rms": 0.44,
+   "game_peak46_db": -10.9,
+   "f0_hz": 580.0,
+   "f0_p90_hz": 919.0,
+   "syll": 1,
+   "snr_db": 21.100000381469727
+  },
+  "source": {
+   "freesound_id": 615018,
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "cut_from": [
+    0.81,
+    1.85
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "girl_hum_1",
+  "category": "human",
+  "kind": "girl_hum",
+  "file": "human/girl_hum_1.mp3",
+  "start": 0.311,
+  "end": 2.961,
+  "gain": 0.69,
+  "slices": null,
+  "license": "CC0",
+  "author": "Topschool",
+  "url": "https://freesound.org/s/442600/",
+  "title": "Casual Humming",
+  "tags": [
+   "casual",
+   "humming",
+   "sing",
+   "song"
+  ],
+  "notes": "a child humming a little made-up tune (7 notes), close; faint steady tone around 700 Hz underneath, ~35 dB down. Cut by MP3 frames from 5.56-8.80 s of the original (used: 5.85-8.50 s).",
+  "duration": 3.239,
+  "hp": null,
+  "analysis": {
+   "onset": 0.311,
+   "peak_db": -6.8,
+   "rms_db": -21.8,
+   "active_db": -20.2,
+   "floor_db": -51.7,
+   "centroid_hz": 298,
+   "flatness": 0.0,
+   "gain_rms": 1.03,
+   "game_peak46_db": -11.1,
+   "f0_hz": 283.0,
+   "f0_p90_hz": 384.0,
+   "syll": 7,
+   "snr_db": 35.099998474121094
+  },
+  "source": {
+   "freesound_id": 442600,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    5.56,
+    8.8
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "nails_brick_1",
+  "category": "human",
+  "kind": "nails_brick",
+  "file": "human/nails_brick_1.ogg",
+  "start": 2.5,
+  "end": 5.3,
+  "gain": 4.41,
+  "slices": [
+   [
+    2.5,
+    2.9
+   ],
+   [
+    3.15,
+    3.55
+   ],
+   [
+    3.8,
+    4.2
+   ],
+   [
+    4.9,
+    5.3
+   ]
+  ],
+  "license": "CC0",
+  "author": "Rinus_Marais",
+  "url": "https://freesound.org/s/655450/",
+  "title": "Scratching sfx.wav",
+  "tags": [
+   "OWI",
+   "nails",
+   "scratching"
+  ],
+  "notes": "fingernails scratching a concrete wall: 4 short strokes (slices), dry and clean. Needs hp 250 Hz (set): low rumble/handling below it; analysis measured after that filter.",
+  "duration": 6.5,
+  "hp": 250,
+  "analysis": {
+   "onset": 2.55,
+   "peak_db": -22.9,
+   "rms_db": -54.6,
+   "active_db": -50.0,
+   "floor_db": -180.0,
+   "centroid_hz": 3940,
+   "flatness": 0.024,
+   "gain_rms": 31.63,
+   "game_peak46_db": -43.9,
+   "snr_db": 19.700000762939453
+  },
+  "source": {
+   "freesound_id": 655450,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": null,
+   "preview": "Freesound HQ preview (lossy)"
+  }
+ },
+ {
+  "id": "statue_grind_1",
+  "category": "objects",
+  "kind": "statue_grind",
+  "file": "objects/statue_grind_1.mp3",
+  "start": 0.323,
+  "end": 2.523,
+  "gain": 1.2,
+  "slices": null,
+  "license": "CC0",
+  "author": "kyles",
+  "url": "https://freesound.org/s/453790/",
+  "title": "ceramic friction clay pot lid turn slowly grind.flac",
+  "tags": [
+   "ceramic",
+   "clay",
+   "friction",
+   "grind",
+   "lid"
+  ],
+  "notes": "clay pot lid slowly turned on its pot: ceramic-on-ceramic grinding friction that swells and fades. Cut by MP3 frames from 78.00-85.01 s of the original (used: 78.30-80.50 s).",
+  "duration": 7.008,
+  "hp": null,
+  "analysis": {
+   "onset": 0.413,
+   "peak_db": -11.6,
+   "rms_db": -30.6,
+   "active_db": -26.2,
+   "floor_db": -42.5,
+   "centroid_hz": 1224,
+   "flatness": 0.001,
+   "gain_rms": 2.04,
+   "game_peak46_db": -23.7,
+   "snr_db": 15.0
+  },
+  "source": {
+   "freesound_id": 453790,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    78.0,
+    85.01
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "statue_grind_2",
+  "category": "objects",
+  "kind": "statue_grind",
+  "file": "objects/statue_grind_1.mp3",
+  "start": 4.423,
+  "end": 6.623,
+  "gain": 1.51,
+  "slices": null,
+  "license": "CC0",
+  "author": "kyles",
+  "url": "https://freesound.org/s/453790/",
+  "title": "ceramic friction clay pot lid turn slowly grind.flac",
+  "tags": [
+   "ceramic",
+   "clay",
+   "friction",
+   "grind",
+   "lid"
+  ],
+  "notes": "same lid, a second slow turn, a bit louder at the end. Cut by MP3 frames from 78.00-85.01 s of the original (used: 82.40-84.60 s).",
+  "duration": 7.008,
+  "hp": null,
+  "analysis": {
+   "onset": 4.643,
+   "peak_db": -13.6,
+   "rms_db": -31.7,
+   "active_db": -26.9,
+   "floor_db": -42.5,
+   "centroid_hz": 1190,
+   "flatness": 0.001,
+   "gain_rms": 2.21,
+   "game_peak46_db": -25.5,
+   "snr_db": 14.699999809265137
+  },
+  "source": {
+   "freesound_id": 453790,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    78.0,
+    85.01
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "glass_rattle_1",
+  "category": "objects",
+  "kind": "glass_rattle",
+  "file": "objects/glass_rattle_1.mp3",
+  "start": 0.305,
+  "end": 2.205,
+  "gain": 0.64,
+  "slices": null,
+  "license": "CC0",
+  "author": "alexkimdoob",
+  "url": "https://freesound.org/s/699376/",
+  "title": "EARTHQUAKE GLASS RATTLE",
+  "tags": [
+   "Earthquake",
+   "Glass",
+   "Rattle"
+  ],
+  "notes": "a loose glass lamp cover shaken violently in its fitting (\"earthquake\"): fast hard glass rattle. Needs hp 120 Hz (set): low rumble/handling below it; analysis measured after that filter. Cut by MP3 frames from 50.57-53.06 s of the original (used: 50.85-52.75 s).",
+  "duration": 2.496,
+  "hp": 120,
+  "analysis": {
+   "onset": 0.305,
+   "peak_db": -2.1,
+   "rms_db": -29.6,
+   "active_db": -26.5,
+   "floor_db": -50.5,
+   "centroid_hz": 6539,
+   "flatness": 0.006,
+   "gain_rms": 2.12,
+   "game_peak46_db": -19.0,
+   "snr_db": 9.5
+  },
+  "source": {
+   "freesound_id": 699376,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    50.57,
+    53.06
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "glass_rattle_2",
+  "category": "objects",
+  "kind": "glass_rattle",
+  "file": "objects/glass_rattle_2.mp3",
+  "start": 0.311,
+  "end": 2.211,
+  "gain": 0.77,
+  "slices": null,
+  "license": "CC0",
+  "author": "alexkimdoob",
+  "url": "https://freesound.org/s/699376/",
+  "title": "EARTHQUAKE GLASS RATTLE",
+  "tags": [
+   "Earthquake",
+   "Glass",
+   "Rattle"
+  ],
+  "notes": "same glass cover, a slightly lighter shake. Needs hp 120 Hz (set): low rumble/handling below it; analysis measured after that filter. Cut by MP3 frames from 44.71-47.16 s of the original (used: 45.00-46.90 s).",
+  "duration": 2.448,
+  "hp": 120,
+  "analysis": {
+   "onset": 0.311,
+   "peak_db": -3.7,
+   "rms_db": -29.0,
+   "active_db": -26.9,
+   "floor_db": -50.5,
+   "centroid_hz": 6351,
+   "flatness": 0.007,
+   "gain_rms": 2.21,
+   "game_peak46_db": -21.7,
+   "snr_db": 14.300000190734863
+  },
+  "source": {
+   "freesound_id": 699376,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    44.71,
+    47.16
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ },
+ {
+  "id": "trowel_1",
+  "category": "objects",
+  "kind": "trowel",
+  "file": "objects/trowel_1.mp3",
+  "start": 0.175,
+  "end": 3.025,
+  "gain": 0.56,
+  "slices": null,
+  "license": "CC0",
+  "author": "be_a_hero_not_a_patriot",
+  "url": "https://freesound.org/s/460795/",
+  "title": "trowel, mixing mortar, clay and sand, in plastic bucket, gentle, soft throws.wav",
+  "tags": [
+   "basic",
+   "building",
+   "construction",
+   "traditional",
+   "work"
+  ],
+  "notes": "a trowel scraping and mixing mortar in a plastic bucket (3-4 strokes) with two light taps on the rim. Needs hp 60 Hz (set): low rumble/handling below it; analysis measured after that filter. Cut by MP3 frames from 0.00-3.32 s of the original (used: 0.15-3.00 s).",
+  "duration": 3.318,
+  "hp": 60,
+  "analysis": {
+   "onset": 0.215,
+   "peak_db": -5.0,
+   "rms_db": -34.9,
+   "active_db": -33.7,
+   "floor_db": -59.1,
+   "centroid_hz": 5924,
+   "flatness": 0.013,
+   "gain_rms": 4.87,
+   "game_peak46_db": -20.8,
+   "snr_db": 16.5
+  },
+  "source": {
+   "freesound_id": 460795,
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "cut_from": [
+    0.0,
+    3.32
+   ],
+   "preview": "Freesound HQ preview (lossy MP3, cut by frames, not re-encoded)"
+  }
+ }
+]

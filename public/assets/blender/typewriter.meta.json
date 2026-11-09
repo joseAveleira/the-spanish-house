@@ -1,0 +1,65 @@
+{
+ "file": "typewriter.glb",
+ "axes": "glTF: Y arriba, metros; el teclado mira a +Z; origen en la mesa",
+ "material": "typewriter (atlas 1024: color, ORM, normales)",
+ "brand": "HISPANIA",
+ "tris": 7698,
+ "nodes": {
+  "tw_sheet": {
+   "tris": 0,
+   "bbox": null,
+   "t": [
+    0,
+    0.16090622544288635,
+    -0.053292978554964066
+   ],
+   "r": [
+    -0.36627253890037537,
+    0,
+    0,
+    0.9305076599121094
+   ]
+  },
+  "typewriter": {
+   "tris": 7698,
+   "bbox": [
+    [
+     -0.2414,
+     -0.0001,
+     -0.15
+    ],
+    [
+     0.1935,
+     0.2161,
+     0.152
+    ]
+   ],
+   "t": [
+    0,
+    0,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "sheet": {
+  "pos": [
+   0.0,
+   0.16091,
+   -0.05329
+  ],
+  "rotX": -0.75,
+  "radius": 0.016
+ },
+ "platen": {
+  "y": 0.15,
+  "z": -0.065,
+  "r": 0.0155,
+  "half": 0.15
+ }
+}

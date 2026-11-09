@@ -1,0 +1,5 @@
+doll.glb - créditos
+
+Todo el contenido (geometría y texturas) se genera por código con los scripts de esta
+carpeta (Blender 5.2 + numpy). No se ha descargado ni usado ninguna imagen, foto ni modelo
+de terceros.

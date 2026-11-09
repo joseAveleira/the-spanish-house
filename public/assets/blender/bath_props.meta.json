@@ -1,0 +1,518 @@
+{
+ "generator": "tools/blender/bath/build_bath.py (Blender 5.2.3 LTS Release Candidate)",
+ "units": "metros, ejes glTF (Y arriba)",
+ "bath_sink": {
+  "bytes": 568588,
+  "triangles": 5534,
+  "triangles_per_node": {
+   "sink_fittings": 1714,
+   "sink_porcelain": 3340,
+   "tap_cold_handle": 240,
+   "tap_hot_handle": 240
+  },
+  "bbox_min": [
+   -0.28,
+   0.0,
+   -0.215
+  ],
+  "bbox_max": [
+   0.28,
+   0.9626,
+   0.225
+  ],
+  "nodes": [
+   [
+    "sink_fittings",
+    "bath_sink"
+   ],
+   [
+    "sink_porcelain",
+    "bath_sink"
+   ],
+   [
+    "tap_cold_handle",
+    "bath_sink"
+   ],
+   [
+    "tap_hot_handle",
+    "bath_sink"
+   ],
+   [
+    "bath_sink",
+    null
+   ]
+  ],
+  "materials": [
+   {
+    "name": "sink_fittings",
+    "textures": [
+     "baseColorTexture",
+     "metallicRoughnessTexture",
+     "normalTexture"
+    ],
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "roughnessFactor": 1.0,
+    "metallicFactor": 1.0
+   },
+   {
+    "name": "sink_porcelain",
+    "textures": [
+     "baseColorTexture",
+     "metallicRoughnessTexture",
+     "normalTexture"
+    ],
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "roughnessFactor": 1.0,
+    "metallicFactor": 1.0
+   }
+  ],
+  "images": [
+   "sink_fittings_nrm",
+   "sink_fittings_col",
+   "sink_fittings_orm",
+   "sink_porcelain_nrm",
+   "sink_porcelain_col",
+   "sink_porcelain_orm"
+  ],
+  "file": "bath_sink.glb",
+  "frame": "origen en el suelo bajo la pila; frente +Z; trasera plana en z=-0.215",
+  "basin": {
+   "center_xz": [
+    0.0,
+    0.01
+   ],
+   "bottom_y": 0.66,
+   "bottom_semi_axes_xz": [
+    0.085,
+    0.065
+   ],
+   "wall": "h in [0, 0.17] sobre el fondo: ax(h) = 0.085 + 0.47 h, az(h) = 0.065 + 0.36 h",
+   "deck_y": 0.83,
+   "fillet_radius": 0.015,
+   "rim_radius": 0.01,
+   "fillet_and_rim_construction": "en cada semiplano vertical por el eje (x=0, z=0.010) y ángulo psi: pared = recta rho = r0 + k (y - 0.660) con r0 = rho_wall(0, psi), r1 = rho_wall(0.17, psi), k = (r1 - r0) / 0.17; empalme = arco r=0.015 tangente al fondo y a esa recta; borde = arco r=0.010 tangente a la recta y al plano y=0.83. rho_wall(h, psi) = 1/sqrt((cos psi/ax)^2 + (sin psi/az)^2)",
+   "opening_at_deck_semi_axes_xz": [
+    0.1649,
+    0.1262
+   ],
+   "interior_roughness": "~0.15 (0.12-0.20) en la pila; encimera ~0.25-0.45; exterior ~0.36-0.6",
+   "measured_deviation": {
+    "samples": 31248,
+    "triangles": 1116,
+    "convention": "mm; + = el punto de la malla queda dentro de la cavidad analítica (sobra loza), - = fuera",
+    "vs_full_shape_mm": {
+     "max": 0.462,
+     "min": -0.208,
+     "mean_abs": 0.115
+    },
+    "vs_plain_formula_outside_fillet_and_rim_mm": {
+     "max": 0.401,
+     "min": -0.0
+    },
+    "fillet_band_vs_plain_formula_mm": {
+     "max": 2.983,
+     "note": "el empalme r=0.015 rellena la esquina fondo-pared: hasta ~2.7 mm más alto/adentro que la fórmula sin empalme, en una franja de ~1 cm"
+    },
+    "rim_band_vs_plain_formula_mm": {
+     "min": -6.613,
+     "note": "el labio redondeado r=0.010 se retira de la arista viva de la fórmula (solo por encima de y~0.823): la cavidad es ahí algo más ancha"
+    }
+   }
+  },
+  "drain": {
+   "center": [
+    0.0,
+    0.66,
+    0.01
+   ],
+   "hole_radius": 0.0165,
+   "strainer_outer_radius": 0.0274,
+   "strainer_top_y": 0.6614
+  },
+  "overflow_slot": {
+   "center": [
+    0.0,
+    0.79,
+    0.1218
+   ],
+   "size_xy": [
+    0.025,
+    0.012
+   ],
+   "depth": 0.009
+  },
+  "plug": {
+   "center_bottom": [
+    0.051,
+    0.6603,
+    0.01
+   ],
+   "radius_bottom": 0.016,
+   "radius_top": 0.0196,
+   "height": 0.0143,
+   "note": "tapón de goma de pie sobre el fondo, junto al desagüe (obstáculo para el ratón)"
+  },
+  "chain": {
+   "from_overflow": [
+    0.0,
+    0.79,
+    0.1258
+   ],
+   "to_plug": [
+    0.051,
+    0.6789,
+    0.01
+   ],
+   "radius": 0.0011
+  },
+  "taps": {
+   "hot_left_C": {
+    "base_center": [
+     -0.1,
+     0.842,
+     -0.165
+    ],
+    "spout_outlet": [
+     -0.1,
+     0.899,
+     -0.0845
+    ],
+    "outlet_dir": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "handle_node": "tap_hot_handle",
+    "handle_pivot": [
+     -0.1,
+     0.9532,
+     -0.165
+    ],
+    "cap_top": [
+     -0.1,
+     0.9626,
+     -0.165
+    ]
+   },
+   "cold_right_F": {
+    "base_center": [
+     0.1,
+     0.842,
+     -0.165
+    ],
+    "spout_outlet": [
+     0.1,
+     0.899,
+     -0.0845
+    ],
+    "outlet_dir": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "handle_node": "tap_cold_handle",
+    "handle_pivot": [
+     0.1,
+     0.9532,
+     -0.165
+    ],
+    "cap_top": [
+     0.1,
+     0.9626,
+     -0.165
+    ]
+   }
+  },
+  "materials_note": {
+   "sink_porcelain": "loza (Principled: color + ORM[G rugosidad, B metal] + normal); rugosidad pila ~0.15, encimera ~0.25+, exterior ~0.36+",
+   "sink_fittings": "grifos, tapitas C/F, rejilla, tapón, anilla y cadenilla (metal/no metal por ORM)"
+  }
+ },
+ "bath_toilet": {
+  "bytes": 719156,
+  "triangles": 5052,
+  "triangles_per_node": {
+   "toilet_bowl": 1732,
+   "toilet_chain": 164,
+   "toilet_cistern": 1852,
+   "toilet_lever": 48,
+   "toilet_lid": 592,
+   "toilet_seat": 664
+  },
+  "bbox_min": [
+   -0.282,
+   0.0,
+   -0.0001
+  ],
+  "bbox_max": [
+   0.3282,
+   2.077,
+   0.558
+  ],
+  "nodes": [
+   [
+    "toilet_bowl",
+    "bath_toilet"
+   ],
+   [
+    "toilet_chain",
+    "bath_toilet"
+   ],
+   [
+    "toilet_cistern",
+    "bath_toilet"
+   ],
+   [
+    "toilet_lever",
+    "bath_toilet"
+   ],
+   [
+    "toilet_lid",
+    "bath_toilet"
+   ],
+   [
+    "toilet_seat",
+    "bath_toilet"
+   ],
+   [
+    "bath_toilet",
+    null
+   ]
+  ],
+  "materials": [
+   {
+    "name": "toilet_porcelain",
+    "textures": [
+     "baseColorTexture",
+     "metallicRoughnessTexture",
+     "normalTexture"
+    ],
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "roughnessFactor": 1.0,
+    "metallicFactor": 1.0
+   },
+   {
+    "name": "toilet_chain",
+    "textures": [
+     "baseColorTexture"
+    ],
+    "doubleSided": true,
+    "alphaMode": "MASK",
+    "roughnessFactor": 0.6200000047683716,
+    "metallicFactor": 0.550000011920929
+   },
+   {
+    "name": "toilet_wood",
+    "textures": [
+     "baseColorTexture",
+     "metallicRoughnessTexture",
+     "normalTexture"
+    ],
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "roughnessFactor": 1.0,
+    "metallicFactor": 1.0
+   },
+   {
+    "name": "toilet_iron",
+    "textures": [
+     "baseColorTexture",
+     "metallicRoughnessTexture",
+     "normalTexture"
+    ],
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "roughnessFactor": 1.0,
+    "metallicFactor": 1.0
+   }
+  ],
+  "images": [
+   "toilet_porcelain_nrm",
+   "toilet_porcelain_col",
+   "toilet_porcelain_orm",
+   "toilet_chain_col",
+   "toilet_wood_nrm",
+   "toilet_wood_col",
+   "toilet_wood_orm",
+   "toilet_iron_nrm",
+   "toilet_iron_col",
+   "toilet_iron_orm"
+  ],
+  "file": "bath_toilet.glb",
+  "frame": "origen en el suelo en el centro de la trasera; pared en z=0; la taza mira a +Z",
+  "lid_top_y": 0.4385,
+  "lid_top_flat_region": {
+   "x": [
+    -0.164,
+    0.164
+   ],
+   "z": [
+    0.175,
+    0.546
+   ],
+   "note": "tapa casi plana (bombeo < 1 mm); centro aprox. x 0, z 0.36"
+  },
+  "seat_lid_hinge_axis": {
+   "y": 0.42,
+   "z": 0.152,
+   "axis": "X",
+   "nodes": [
+    "toilet_seat",
+    "toilet_lid"
+   ],
+   "open": "rotation.x ~ -95° (tapa y asiento suben hacia la pared)"
+  },
+  "bowl_rim_y": 0.39,
+  "water_y": 0.215,
+  "cistern": {
+   "box_min": [
+    -0.222,
+    1.83,
+    0.001
+   ],
+   "box_max": [
+    0.222,
+    2.054,
+    0.225
+   ],
+   "note": "incluye el vuelo de la tapa; el cuerpo mide 0.42 x 0.20 x 0.20"
+  },
+  "lever": {
+   "node": "toilet_lever",
+   "pivot": [
+    0.15,
+    2.066,
+    0.11
+   ],
+   "tip": [
+    0.312,
+    2.046,
+    0.11
+   ],
+   "pull": "rotation.z negativa (unos -12°) baja la punta"
+  },
+  "chain": {
+   "node": "toilet_chain",
+   "top": [
+    0.312,
+    2.041,
+    0.11
+   ],
+   "handle_top_y": 1.3045,
+   "handle_bottom_y": 1.25,
+   "handle_center": [
+    0.312,
+    1.2771,
+    0.11
+   ],
+   "handle_radius": 0.0162
+  },
+  "flush_pipe": {
+   "x": 0.0,
+   "z": 0.042,
+   "radius": 0.016,
+   "y_range": [
+    0.352,
+    1.83
+   ]
+  }
+ },
+ "wrench": {
+  "bytes": 228892,
+  "triangles": 1424,
+  "triangles_per_node": {
+   "wrench_body": 1424
+  },
+  "bbox_min": [
+   -0.0072,
+   -0.0403,
+   -0.2056
+  ],
+  "bbox_max": [
+   0.0072,
+   0.0403,
+   0.06
+  ],
+  "nodes": [
+   [
+    "wrench_body",
+    "wrench"
+   ],
+   [
+    "wrench",
+    null
+   ]
+  ],
+  "materials": [
+   {
+    "name": "wrench_steel",
+    "textures": [
+     "baseColorTexture",
+     "metallicRoughnessTexture",
+     "normalTexture"
+    ],
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "roughnessFactor": 1.0,
+    "metallicFactor": 1.0
+   }
+  ],
+  "images": [
+   "wrench_steel_nrm",
+   "wrench_steel_col",
+   "wrench_steel_orm"
+  ],
+  "file": "wrench.glb",
+  "frame": "origen en el centro de la zona de agarre (6 cm del final del mango); eje largo -Z hacia la cabeza; caras planas perpendiculares a X; boca hacia -Z inclinada 15° hacia +Y, mandíbula móvil en +Y",
+  "head_center": [
+   0.0,
+   0.0,
+   -0.16
+  ],
+  "head_sphere_radius": 0.0562,
+  "capsule": {
+   "a": [
+    0.0,
+    0.0,
+    -0.165
+   ],
+   "b": [
+    0.0,
+    0.0,
+    0.0194
+   ],
+   "radius": 0.0448,
+   "note": "cubre toda la llave (gorda por la cabeza)"
+  },
+  "handle_capsule": {
+   "a": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "b": [
+    0.0,
+    0.0,
+    0.0467
+   ],
+   "radius": 0.0136
+  },
+  "mouth": {
+   "opening_dir": [
+    0.0,
+    0.2588,
+    -0.9659
+   ],
+   "jaw_gap_m": 0.0223,
+   "movable_jaw_side": "+Y"
+  },
+  "grip_point": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

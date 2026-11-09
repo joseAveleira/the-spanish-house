@@ -1,0 +1,13 @@
+# se regeneran: npm install / npm run build
+node_modules/
+dist/
+# capturas de pantalla de trabajo (pesadas, no hacen falta para jugar)
+capturas/
+# ajustes locales de Claude Code
+.claude/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.blend1

@@ -1,0 +1,2419 @@
+{
+ "asset": "crawler.glb",
+ "character": "Amparo, la niña tapiada (8 años, 1,22 m de pie), vestido de primera comunión de los años 50",
+ "units": "meters",
+ "axes": "glTF: +Y up, she faces +Z (head end when prone), +X = her left",
+ "origin": "floor (y=0) under the hips; the root bone is never animated",
+ "bind_pose": "prone crawl pose: lying on the belly, chest a little raised on the forearms, head up looking ahead, hands resting on curled fingertips, legs straight with the insteps on the floor",
+ "bones": [
+  "root",
+  "hips",
+  "spine1",
+  "spine2",
+  "spine3",
+  "neck",
+  "head",
+  "jaw",
+  "hair_F",
+  "hair_B",
+  "veil",
+  "clavicle_L",
+  "upperarm_L",
+  "forearm_L",
+  "hand_L",
+  "thumb_1_L",
+  "thumb_2_L",
+  "index_1_L",
+  "index_2_L",
+  "middle_1_L",
+  "middle_2_L",
+  "ring_1_L",
+  "ring_2_L",
+  "pinky_1_L",
+  "pinky_2_L",
+  "clavicle_R",
+  "upperarm_R",
+  "forearm_R",
+  "hand_R",
+  "thumb_1_R",
+  "thumb_2_R",
+  "index_1_R",
+  "index_2_R",
+  "middle_1_R",
+  "middle_2_R",
+  "ring_1_R",
+  "ring_2_R",
+  "pinky_1_R",
+  "pinky_2_R",
+  "thigh_L",
+  "shin_L",
+  "foot_L",
+  "thigh_R",
+  "shin_R",
+  "foot_R"
+ ],
+ "bone_parents": {
+  "root": null,
+  "hips": "root",
+  "spine1": "hips",
+  "spine2": "spine1",
+  "spine3": "spine2",
+  "neck": "spine3",
+  "head": "neck",
+  "jaw": "head",
+  "hair_F": "head",
+  "hair_B": "head",
+  "veil": "head",
+  "clavicle_L": "spine3",
+  "upperarm_L": "clavicle_L",
+  "forearm_L": "upperarm_L",
+  "hand_L": "forearm_L",
+  "thumb_1_L": "hand_L",
+  "thumb_2_L": "thumb_1_L",
+  "index_1_L": "hand_L",
+  "index_2_L": "index_1_L",
+  "middle_1_L": "hand_L",
+  "middle_2_L": "middle_1_L",
+  "ring_1_L": "hand_L",
+  "ring_2_L": "ring_1_L",
+  "pinky_1_L": "hand_L",
+  "pinky_2_L": "pinky_1_L",
+  "clavicle_R": "spine3",
+  "upperarm_R": "clavicle_R",
+  "forearm_R": "upperarm_R",
+  "hand_R": "forearm_R",
+  "thumb_1_R": "hand_R",
+  "thumb_2_R": "thumb_1_R",
+  "index_1_R": "hand_R",
+  "index_2_R": "index_1_R",
+  "middle_1_R": "hand_R",
+  "middle_2_R": "middle_1_R",
+  "ring_1_R": "hand_R",
+  "ring_2_R": "ring_1_R",
+  "pinky_1_R": "hand_R",
+  "pinky_2_R": "pinky_1_R",
+  "thigh_L": "hips",
+  "shin_L": "thigh_L",
+  "foot_L": "shin_L",
+  "thigh_R": "hips",
+  "shin_R": "thigh_R",
+  "foot_R": "shin_R"
+ },
+ "bone_axes": "joints keep Blender's convention: local +Y from the bone head towards its tail; local +X ~ glTF +X (her left) where possible (clavicles: +X ~ up); local Z = X x Y. Spine/neck/head: local +Z = belly/face.",
+ "dynamic_bones": {
+  "hair_F": "front hair curtain",
+  "hair_B": "side/back hair",
+  "veil": "tulle veil",
+  "note": "baked in every clip with spring dynamics that include the root motion"
+ },
+ "clips": [
+  {
+   "name": "crawl",
+   "duration": 1.6,
+   "loop": true,
+   "frames": 97
+  },
+  {
+   "name": "crawl_fast",
+   "duration": 0.8,
+   "loop": true,
+   "frames": 49
+  },
+  {
+   "name": "emerge",
+   "duration": 2.5,
+   "loop": false,
+   "frames": 151
+  },
+  {
+   "name": "dodge_L",
+   "duration": 0.25,
+   "loop": false,
+   "frames": 16
+  },
+  {
+   "name": "dodge_R",
+   "duration": 0.25,
+   "loop": false,
+   "frames": 16
+  },
+  {
+   "name": "lunge",
+   "duration": 0.5,
+   "loop": false,
+   "frames": 31
+  },
+  {
+   "name": "hit_back",
+   "duration": 0.6,
+   "loop": false,
+   "frames": 37
+  },
+  {
+   "name": "death",
+   "duration": 1.6,
+   "loop": false,
+   "frames": 97
+  },
+  {
+   "name": "idle_prone",
+   "duration": 3.0,
+   "loop": true,
+   "frames": 181
+  }
+ ],
+ "fps_sampled": 60,
+ "in_place": true,
+ "root_motion": {
+  "crawl": {
+   "per": "cycle",
+   "x": 0.0,
+   "z": 0.42,
+   "speed_mps": 0.2625
+  },
+  "crawl_fast": {
+   "per": "cycle",
+   "x": 0.0,
+   "z": 0.36,
+   "speed_mps": 0.45
+  },
+  "emerge": {
+   "per": "clip",
+   "x": 0.0,
+   "z": 1.4,
+   "curve_t_x_z": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0333,
+     0.0,
+     0.0
+    ],
+    [
+     0.0667,
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0,
+     0.0
+    ],
+    [
+     0.1333,
+     0.0,
+     0.0
+    ],
+    [
+     0.1667,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.0,
+     0.0
+    ],
+    [
+     0.2333,
+     0.0,
+     0.0
+    ],
+    [
+     0.2667,
+     0.0,
+     0.0
+    ],
+    [
+     0.3,
+     0.0,
+     0.0
+    ],
+    [
+     0.3333,
+     0.0,
+     0.0
+    ],
+    [
+     0.3667,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0
+    ],
+    [
+     0.4333,
+     0.0,
+     0.0
+    ],
+    [
+     0.4667,
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.0,
+     0.0
+    ],
+    [
+     0.5333,
+     0.0,
+     0.0073
+    ],
+    [
+     0.5667,
+     0.0,
+     0.0169
+    ],
+    [
+     0.6,
+     0.0,
+     0.0285
+    ],
+    [
+     0.6333,
+     0.0,
+     0.0415
+    ],
+    [
+     0.6667,
+     0.0,
+     0.0553
+    ],
+    [
+     0.7,
+     0.0,
+     0.0696
+    ],
+    [
+     0.7333,
+     0.0,
+     0.0842
+    ],
+    [
+     0.7667,
+     0.0,
+     0.0994
+    ],
+    [
+     0.8,
+     0.0,
+     0.1156
+    ],
+    [
+     0.8333,
+     0.0,
+     0.1335
+    ],
+    [
+     0.8667,
+     0.0,
+     0.1539
+    ],
+    [
+     0.9,
+     0.0,
+     0.1771
+    ],
+    [
+     0.9333,
+     0.0,
+     0.2033
+    ],
+    [
+     0.9667,
+     0.0,
+     0.2323
+    ],
+    [
+     1.0,
+     0.0,
+     0.2634
+    ],
+    [
+     1.0333,
+     0.0,
+     0.2955
+    ],
+    [
+     1.0667,
+     0.0,
+     0.3275
+    ],
+    [
+     1.1,
+     0.0,
+     0.3585
+    ],
+    [
+     1.1333,
+     0.0,
+     0.3877
+    ],
+    [
+     1.1667,
+     0.0,
+     0.4148
+    ],
+    [
+     1.2,
+     0.0,
+     0.4404
+    ],
+    [
+     1.2333,
+     0.0,
+     0.465
+    ],
+    [
+     1.2667,
+     0.0,
+     0.4899
+    ],
+    [
+     1.3,
+     0.0,
+     0.5163
+    ],
+    [
+     1.3333,
+     0.0,
+     0.5451
+    ],
+    [
+     1.3667,
+     0.0,
+     0.5771
+    ],
+    [
+     1.4,
+     0.0,
+     0.6124
+    ],
+    [
+     1.4333,
+     0.0,
+     0.6503
+    ],
+    [
+     1.4667,
+     0.0,
+     0.69
+    ],
+    [
+     1.5,
+     0.0,
+     0.73
+    ],
+    [
+     1.5333,
+     0.0,
+     0.769
+    ],
+    [
+     1.5667,
+     0.0,
+     0.8056
+    ],
+    [
+     1.6,
+     0.0,
+     0.8393
+    ],
+    [
+     1.6333,
+     0.0,
+     0.8697
+    ],
+    [
+     1.6667,
+     0.0,
+     0.8972
+    ],
+    [
+     1.7,
+     0.0,
+     0.9226
+    ],
+    [
+     1.7333,
+     0.0,
+     0.9473
+    ],
+    [
+     1.7667,
+     0.0,
+     0.9722
+    ],
+    [
+     1.8,
+     0.0,
+     0.9985
+    ],
+    [
+     1.8333,
+     0.0,
+     1.0267
+    ],
+    [
+     1.8667,
+     0.0,
+     1.0568
+    ],
+    [
+     1.9,
+     0.0,
+     1.0884
+    ],
+    [
+     1.9333,
+     0.0,
+     1.1206
+    ],
+    [
+     1.9667,
+     0.0,
+     1.1523
+    ],
+    [
+     2.0,
+     0.0,
+     1.1825
+    ],
+    [
+     2.0333,
+     0.0,
+     1.2101
+    ],
+    [
+     2.0667,
+     0.0,
+     1.2349
+    ],
+    [
+     2.1,
+     0.0,
+     1.2566
+    ],
+    [
+     2.1333,
+     0.0,
+     1.2757
+    ],
+    [
+     2.1667,
+     0.0,
+     1.2927
+    ],
+    [
+     2.2,
+     0.0,
+     1.3083
+    ],
+    [
+     2.2333,
+     0.0,
+     1.3231
+    ],
+    [
+     2.2667,
+     0.0,
+     1.3376
+    ],
+    [
+     2.3,
+     0.0,
+     1.3516
+    ],
+    [
+     2.3333,
+     0.0,
+     1.3651
+    ],
+    [
+     2.3667,
+     0.0,
+     1.3775
+    ],
+    [
+     2.4,
+     0.0,
+     1.3882
+    ],
+    [
+     2.4333,
+     0.0,
+     1.3967
+    ],
+    [
+     2.4667,
+     0.0,
+     1.4
+    ],
+    [
+     2.5,
+     0.0,
+     1.4
+    ]
+   ]
+  },
+  "dodge_L": {
+   "per": "clip",
+   "x": 0.6,
+   "z": 0.0,
+   "curve_t_x_z": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0167,
+     0.1569,
+     0.0
+    ],
+    [
+     0.0333,
+     0.2585,
+     0.0
+    ],
+    [
+     0.05,
+     0.338,
+     0.0
+    ],
+    [
+     0.0667,
+     0.4017,
+     0.0
+    ],
+    [
+     0.0833,
+     0.453,
+     0.0
+    ],
+    [
+     0.1,
+     0.4939,
+     0.0
+    ],
+    [
+     0.1167,
+     0.526,
+     0.0
+    ],
+    [
+     0.1333,
+     0.5507,
+     0.0
+    ],
+    [
+     0.15,
+     0.5691,
+     0.0
+    ],
+    [
+     0.1667,
+     0.5822,
+     0.0
+    ],
+    [
+     0.1833,
+     0.5909,
+     0.0
+    ],
+    [
+     0.2,
+     0.5962,
+     0.0
+    ],
+    [
+     0.2167,
+     0.5989,
+     0.0
+    ],
+    [
+     0.2333,
+     0.5999,
+     0.0
+    ],
+    [
+     0.25,
+     0.6,
+     0.0
+    ]
+   ]
+  },
+  "dodge_R": {
+   "per": "clip",
+   "x": -0.6,
+   "z": 0.0,
+   "curve_t_x_z": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.0167,
+     -0.1569,
+     0.0
+    ],
+    [
+     0.0333,
+     -0.2585,
+     0.0
+    ],
+    [
+     0.05,
+     -0.338,
+     0.0
+    ],
+    [
+     0.0667,
+     -0.4017,
+     0.0
+    ],
+    [
+     0.0833,
+     -0.453,
+     0.0
+    ],
+    [
+     0.1,
+     -0.4939,
+     0.0
+    ],
+    [
+     0.1167,
+     -0.526,
+     0.0
+    ],
+    [
+     0.1333,
+     -0.5507,
+     0.0
+    ],
+    [
+     0.15,
+     -0.5691,
+     0.0
+    ],
+    [
+     0.1667,
+     -0.5822,
+     0.0
+    ],
+    [
+     0.1833,
+     -0.5909,
+     0.0
+    ],
+    [
+     0.2,
+     -0.5962,
+     0.0
+    ],
+    [
+     0.2167,
+     -0.5989,
+     0.0
+    ],
+    [
+     0.2333,
+     -0.5999,
+     0.0
+    ],
+    [
+     0.25,
+     -0.6,
+     0.0
+    ]
+   ]
+  },
+  "lunge": {
+   "per": "clip",
+   "x": 0.0,
+   "z": 1.0,
+   "curve_t_x_z": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0167,
+     0.0,
+     0.001
+    ],
+    [
+     0.0333,
+     0.0,
+     0.0038
+    ],
+    [
+     0.05,
+     0.0,
+     0.0078
+    ],
+    [
+     0.0667,
+     0.0,
+     0.0125
+    ],
+    [
+     0.0833,
+     0.0,
+     0.0175
+    ],
+    [
+     0.1,
+     0.0,
+     0.0222
+    ],
+    [
+     0.1167,
+     0.0,
+     0.0262
+    ],
+    [
+     0.1333,
+     0.0,
+     0.029
+    ],
+    [
+     0.15,
+     0.0,
+     0.03
+    ],
+    [
+     0.1667,
+     0.0,
+     0.0372
+    ],
+    [
+     0.1833,
+     0.0,
+     0.0577
+    ],
+    [
+     0.2,
+     0.0,
+     0.0901
+    ],
+    [
+     0.2167,
+     0.0,
+     0.1328
+    ],
+    [
+     0.2333,
+     0.0,
+     0.1843
+    ],
+    [
+     0.25,
+     0.0,
+     0.2432
+    ],
+    [
+     0.2667,
+     0.0,
+     0.308
+    ],
+    [
+     0.2833,
+     0.0,
+     0.3771
+    ],
+    [
+     0.3,
+     0.0,
+     0.449
+    ],
+    [
+     0.3167,
+     0.0,
+     0.5223
+    ],
+    [
+     0.3333,
+     0.0,
+     0.5955
+    ],
+    [
+     0.35,
+     0.0,
+     0.667
+    ],
+    [
+     0.3667,
+     0.0,
+     0.7354
+    ],
+    [
+     0.3833,
+     0.0,
+     0.7991
+    ],
+    [
+     0.4,
+     0.0,
+     0.8566
+    ],
+    [
+     0.4167,
+     0.0,
+     0.9065
+    ],
+    [
+     0.4333,
+     0.0,
+     0.9473
+    ],
+    [
+     0.45,
+     0.0,
+     0.9774
+    ],
+    [
+     0.4667,
+     0.0,
+     0.9954
+    ],
+    [
+     0.4833,
+     0.0,
+     1.0
+    ],
+    [
+     0.5,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "hit_back": {
+   "per": "clip",
+   "x": 0.0,
+   "z": -0.5,
+   "curve_t_x_z": [
+    [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0167,
+     0.0,
+     -0.0663
+    ],
+    [
+     0.0333,
+     0.0,
+     -0.1264
+    ],
+    [
+     0.05,
+     0.0,
+     -0.1807
+    ],
+    [
+     0.0667,
+     0.0,
+     -0.2295
+    ],
+    [
+     0.0833,
+     0.0,
+     -0.273
+    ],
+    [
+     0.1,
+     0.0,
+     -0.3116
+    ],
+    [
+     0.1167,
+     0.0,
+     -0.3456
+    ],
+    [
+     0.1333,
+     0.0,
+     -0.3752
+    ],
+    [
+     0.15,
+     0.0,
+     -0.4008
+    ],
+    [
+     0.1667,
+     0.0,
+     -0.4226
+    ],
+    [
+     0.1833,
+     0.0,
+     -0.4409
+    ],
+    [
+     0.2,
+     0.0,
+     -0.4561
+    ],
+    [
+     0.2167,
+     0.0,
+     -0.4684
+    ],
+    [
+     0.2333,
+     0.0,
+     -0.4782
+    ],
+    [
+     0.25,
+     0.0,
+     -0.4857
+    ],
+    [
+     0.2667,
+     0.0,
+     -0.4913
+    ],
+    [
+     0.2833,
+     0.0,
+     -0.4952
+    ],
+    [
+     0.3,
+     0.0,
+     -0.4977
+    ],
+    [
+     0.3167,
+     0.0,
+     -0.4991
+    ],
+    [
+     0.3333,
+     0.0,
+     -0.4998
+    ],
+    [
+     0.35,
+     0.0,
+     -0.5
+    ],
+    [
+     0.3667,
+     0.0,
+     -0.5
+    ],
+    [
+     0.3833,
+     0.0,
+     -0.5
+    ],
+    [
+     0.4,
+     0.0,
+     -0.5
+    ],
+    [
+     0.4167,
+     0.0,
+     -0.5
+    ],
+    [
+     0.4333,
+     0.0,
+     -0.5
+    ],
+    [
+     0.45,
+     0.0,
+     -0.5
+    ],
+    [
+     0.4667,
+     0.0,
+     -0.5
+    ],
+    [
+     0.4833,
+     0.0,
+     -0.5
+    ],
+    [
+     0.5,
+     0.0,
+     -0.5
+    ],
+    [
+     0.5167,
+     0.0,
+     -0.5
+    ],
+    [
+     0.5333,
+     0.0,
+     -0.5
+    ],
+    [
+     0.55,
+     0.0,
+     -0.5
+    ],
+    [
+     0.5667,
+     0.0,
+     -0.5
+    ],
+    [
+     0.5833,
+     0.0,
+     -0.5
+    ],
+    [
+     0.6,
+     0.0,
+     -0.5
+    ]
+   ]
+  },
+  "death": {
+   "per": "clip",
+   "x": 0.0,
+   "z": 0.0,
+   "curve_t_x_z": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0333,
+     0.0,
+     0.0
+    ],
+    [
+     0.0667,
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0,
+     0.0
+    ],
+    [
+     0.1333,
+     0.0,
+     0.0
+    ],
+    [
+     0.1667,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.0,
+     0.0
+    ],
+    [
+     0.2333,
+     0.0,
+     0.0
+    ],
+    [
+     0.2667,
+     0.0,
+     0.0
+    ],
+    [
+     0.3,
+     0.0,
+     0.0
+    ],
+    [
+     0.3333,
+     0.0,
+     0.0
+    ],
+    [
+     0.3667,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0
+    ],
+    [
+     0.4333,
+     0.0,
+     0.0
+    ],
+    [
+     0.4667,
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.0,
+     0.0
+    ],
+    [
+     0.5333,
+     0.0,
+     0.0
+    ],
+    [
+     0.5667,
+     0.0,
+     0.0
+    ],
+    [
+     0.6,
+     0.0,
+     0.0
+    ],
+    [
+     0.6333,
+     0.0,
+     0.0
+    ],
+    [
+     0.6667,
+     0.0,
+     0.0
+    ],
+    [
+     0.7,
+     0.0,
+     0.0
+    ],
+    [
+     0.7333,
+     0.0,
+     0.0
+    ],
+    [
+     0.7667,
+     0.0,
+     0.0
+    ],
+    [
+     0.8,
+     0.0,
+     0.0
+    ],
+    [
+     0.8333,
+     0.0,
+     0.0
+    ],
+    [
+     0.8667,
+     0.0,
+     0.0
+    ],
+    [
+     0.9,
+     0.0,
+     0.0
+    ],
+    [
+     0.9333,
+     0.0,
+     0.0
+    ],
+    [
+     0.9667,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0333,
+     0.0,
+     0.0
+    ],
+    [
+     1.0667,
+     0.0,
+     0.0
+    ],
+    [
+     1.1,
+     0.0,
+     0.0
+    ],
+    [
+     1.1333,
+     0.0,
+     0.0
+    ],
+    [
+     1.1667,
+     0.0,
+     0.0
+    ],
+    [
+     1.2,
+     0.0,
+     0.0
+    ],
+    [
+     1.2333,
+     0.0,
+     0.0
+    ],
+    [
+     1.2667,
+     0.0,
+     0.0
+    ],
+    [
+     1.3,
+     0.0,
+     0.0
+    ],
+    [
+     1.3333,
+     0.0,
+     0.0
+    ],
+    [
+     1.3667,
+     0.0,
+     0.0
+    ],
+    [
+     1.4,
+     0.0,
+     0.0
+    ],
+    [
+     1.4333,
+     0.0,
+     0.0
+    ],
+    [
+     1.4667,
+     0.0,
+     0.0
+    ],
+    [
+     1.5,
+     0.0,
+     0.0
+    ],
+    [
+     1.5333,
+     0.0,
+     0.0
+    ],
+    [
+     1.5667,
+     0.0,
+     0.0
+    ],
+    [
+     1.6,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "idle_prone": {
+   "per": "cycle",
+   "x": 0.0,
+   "z": 0.0
+  }
+ },
+ "root_motion_note": "Clips are in place. Move the model by root_motion: loops at speed_mps (or z per cycle); one-shots by curve_t_x_z (time, cumulative local +X, cumulative local +Z), total in x/z.",
+ "keypoints": {
+  "head_center": {
+   "bone": "head",
+   "offset": [
+    0.0,
+    0.0837,
+    -0.00714
+   ],
+   "rest": [
+    0.0,
+    0.30852,
+    0.36686
+   ]
+  },
+  "eye_L": {
+   "bone": "head",
+   "offset": [
+    0.0262,
+    0.06707,
+    0.06854
+   ],
+   "rest": [
+    0.0262,
+    0.28295,
+    0.44001
+   ]
+  },
+  "eye_R": {
+   "bone": "head",
+   "offset": [
+    -0.0262,
+    0.06707,
+    0.06854
+   ],
+   "rest": [
+    -0.0262,
+    0.28295,
+    0.44001
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "offset": [
+    -0.0,
+    0.00973,
+    0.0905
+   ],
+   "rest": [
+    0.0,
+    0.22339,
+    0.45494
+   ]
+  },
+  "chin": {
+   "bone": "jaw",
+   "offset": [
+    -0.0,
+    0.07848,
+    0.01096
+   ],
+   "rest": [
+    0.0,
+    0.19407,
+    0.43491
+   ]
+  },
+  "hips": {
+   "bone": "hips",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest": [
+    0.0,
+    0.093,
+    0.0
+   ]
+  },
+  "chest": {
+   "bone": "spine3",
+   "offset": [
+    -0.0,
+    0.00807,
+    0.08421
+   ],
+   "rest": [
+    0.0,
+    0.06548,
+    0.26671
+   ]
+  },
+  "neck": {
+   "bone": "neck",
+   "offset": [
+    0.0,
+    0.02963,
+    -0.00468
+   ],
+   "rest": [
+    0.0,
+    0.19704,
+    0.32517
+   ]
+  },
+  "palm_L": {
+   "bone": "hand_L",
+   "offset": [
+    -0.01199,
+    0.03985,
+    0.00346
+   ],
+   "rest": [
+    0.12906,
+    0.02639,
+    0.70087
+   ]
+  },
+  "fingertip_L": {
+   "bone": "middle_2_L",
+   "offset": [
+    0.0,
+    0.034,
+    -0.0
+   ],
+   "rest": [
+    0.12037,
+    0.00625,
+    0.78628
+   ]
+  },
+  "elbow_L": {
+   "bone": "forearm_L",
+   "offset": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "rest": [
+    0.16988,
+    0.02803,
+    0.48801
+   ]
+  },
+  "knee_L": {
+   "bone": "shin_L",
+   "offset": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rest": [
+    0.08838,
+    0.04513,
+    -0.31655
+   ]
+  },
+  "foot_L": {
+   "bone": "foot_L",
+   "offset": [
+    -0.0,
+    0.1347,
+    0.0
+   ],
+   "rest": [
+    0.12307,
+    0.02269,
+    -0.72667
+   ]
+  },
+  "palm_R": {
+   "bone": "hand_R",
+   "offset": [
+    0.01199,
+    0.03985,
+    0.00346
+   ],
+   "rest": [
+    -0.12906,
+    0.02639,
+    0.70087
+   ]
+  },
+  "fingertip_R": {
+   "bone": "middle_2_R",
+   "offset": [
+    -0.0,
+    0.034,
+    0.0
+   ],
+   "rest": [
+    -0.12037,
+    0.00625,
+    0.78628
+   ]
+  },
+  "elbow_R": {
+   "bone": "forearm_R",
+   "offset": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "rest": [
+    -0.16988,
+    0.02803,
+    0.48801
+   ]
+  },
+  "knee_R": {
+   "bone": "shin_R",
+   "offset": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rest": [
+    -0.08838,
+    0.04513,
+    -0.31655
+   ]
+  },
+  "foot_R": {
+   "bone": "foot_R",
+   "offset": [
+    0.0,
+    0.1347,
+    -0.0
+   ],
+   "rest": [
+    -0.12307,
+    0.02269,
+    -0.72667
+   ]
+  }
+ },
+ "keypoints_note": "rest = glTF position in the bind pose; offset = position in the bone's local frame (three.js: bone.localToWorld(new Vector3(...offset)))",
+ "keypoints_at_clip_end": {
+  "crawl": {
+   "head_center": [
+    -0.00443,
+    0.32497,
+    0.3459
+   ],
+   "mouth": [
+    -0.0068,
+    0.2482,
+    0.44132
+   ],
+   "hips": [
+    0.00234,
+    0.09569,
+    -0.00575
+   ],
+   "palm_L": [
+    0.14973,
+    0.02753,
+    0.70245
+   ],
+   "fingertip_L": [
+    0.14229,
+    0.02603,
+    0.79433
+   ],
+   "palm_R": [
+    -0.18218,
+    0.05999,
+    0.49054
+   ],
+   "fingertip_R": [
+    -0.17646,
+    0.012,
+    0.54353
+   ]
+  },
+  "crawl_fast": {
+   "head_center": [
+    -0.01102,
+    0.32533,
+    0.34482
+   ],
+   "mouth": [
+    -0.01005,
+    0.24946,
+    0.44099
+   ],
+   "hips": [
+    0.00374,
+    0.09613,
+    -0.00575
+   ],
+   "palm_L": [
+    0.15473,
+    0.02753,
+    0.70245
+   ],
+   "fingertip_L": [
+    0.14729,
+    0.02603,
+    0.79433
+   ],
+   "palm_R": [
+    -0.19372,
+    0.05999,
+    0.52054
+   ],
+   "fingertip_R": [
+    -0.18799,
+    0.012,
+    0.57353
+   ]
+  },
+  "emerge": {
+   "head_center": [
+    -0.00443,
+    0.32497,
+    0.3459
+   ],
+   "mouth": [
+    -0.0068,
+    0.2482,
+    0.44132
+   ],
+   "hips": [
+    0.00234,
+    0.09569,
+    -0.00575
+   ],
+   "palm_L": [
+    0.14973,
+    0.02753,
+    0.70245
+   ],
+   "fingertip_L": [
+    0.14229,
+    0.02603,
+    0.79433
+   ],
+   "palm_R": [
+    -0.18218,
+    0.05999,
+    0.49054
+   ],
+   "fingertip_R": [
+    -0.17646,
+    0.012,
+    0.54353
+   ]
+  },
+  "dodge_L": {
+   "head_center": [
+    0.10742,
+    0.33374,
+    0.33629
+   ],
+   "mouth": [
+    0.09764,
+    0.25714,
+    0.43138
+   ],
+   "hips": [
+    0.0,
+    0.10146,
+    -0.0
+   ],
+   "palm_L": [
+    0.37558,
+    0.053,
+    0.57404
+   ],
+   "fingertip_L": [
+    0.38989,
+    0.009,
+    0.61883
+   ],
+   "palm_R": [
+    0.03218,
+    0.05456,
+    0.53551
+   ],
+   "fingertip_R": [
+    0.0559,
+    0.012,
+    0.58694
+   ]
+  },
+  "dodge_R": {
+   "head_center": [
+    -0.10742,
+    0.33374,
+    0.33629
+   ],
+   "mouth": [
+    -0.09764,
+    0.25714,
+    0.43138
+   ],
+   "hips": [
+    0.0,
+    0.10146,
+    -0.0
+   ],
+   "palm_L": [
+    -0.03218,
+    0.05156,
+    0.53551
+   ],
+   "fingertip_L": [
+    -0.0559,
+    0.009,
+    0.58694
+   ],
+   "palm_R": [
+    -0.37558,
+    0.056,
+    0.57404
+   ],
+   "fingertip_R": [
+    -0.38989,
+    0.012,
+    0.61883
+   ]
+  },
+  "lunge": {
+   "head_center": [
+    0.01691,
+    0.9573,
+    0.0487
+   ],
+   "mouth": [
+    0.01887,
+    0.95001,
+    0.17096
+   ],
+   "hips": [
+    -0.0,
+    0.503,
+    0.1
+   ],
+   "palm_L": [
+    0.11357,
+    1.19634,
+    0.43001
+   ],
+   "fingertip_L": [
+    0.11059,
+    1.26679,
+    0.46976
+   ],
+   "palm_R": [
+    -0.11232,
+    1.21877,
+    0.41038
+   ],
+   "fingertip_R": [
+    -0.10933,
+    1.28922,
+    0.45014
+   ]
+  },
+  "hit_back": {
+   "head_center": [
+    -0.15256,
+    0.23942,
+    0.39327
+   ],
+   "mouth": [
+    -0.14348,
+    0.12409,
+    0.43354
+   ],
+   "hips": [
+    0.0,
+    0.10534,
+    -0.0001
+   ],
+   "palm_L": [
+    0.41726,
+    0.04544,
+    0.49383
+   ],
+   "fingertip_L": [
+    0.44288,
+    0.009,
+    0.55708
+   ],
+   "palm_R": [
+    -0.41726,
+    0.04844,
+    0.41383
+   ],
+   "fingertip_R": [
+    -0.44288,
+    0.012,
+    0.47708
+   ]
+  },
+  "death": {
+   "head_center": [
+    -0.00985,
+    0.15834,
+    0.47344
+   ],
+   "mouth": [
+    0.04801,
+    0.07438,
+    0.40556
+   ],
+   "hips": [
+    0.0,
+    0.09982,
+    0.0
+   ],
+   "palm_L": [
+    0.34893,
+    0.03629,
+    0.55621
+   ],
+   "fingertip_L": [
+    0.36227,
+    0.009,
+    0.6364
+   ],
+   "palm_R": [
+    -0.34893,
+    0.03929,
+    0.45621
+   ],
+   "fingertip_R": [
+    -0.36227,
+    0.012,
+    0.5364
+   ]
+  },
+  "idle_prone": {
+   "head_center": [
+    -0.00111,
+    0.31643,
+    0.36688
+   ],
+   "mouth": [
+    0.00824,
+    0.23144,
+    0.4546
+   ],
+   "hips": [
+    0.0,
+    0.10091,
+    -0.0
+   ],
+   "palm_L": [
+    0.12906,
+    0.03728,
+    0.70087
+   ],
+   "fingertip_L": [
+    0.12072,
+    0.009,
+    0.78047
+   ],
+   "palm_R": [
+    -0.12906,
+    0.03215,
+    0.70087
+   ],
+   "fingertip_R": [
+    -0.12037,
+    0.012,
+    0.78628
+   ]
+  }
+ },
+ "bbox_rest": {
+  "min": [
+   -0.42665,
+   -0.00423,
+   -0.77519
+  ],
+  "max": [
+   0.42537,
+   0.39931,
+   0.8091
+  ],
+  "size": [
+   0.85202,
+   0.40355,
+   1.58429
+  ]
+ },
+ "bbox_per_clip_local": {
+  "crawl": {
+   "min": [
+    -0.446,
+    -0.04196,
+    -0.78779
+   ],
+   "max": [
+    0.44171,
+    0.42488,
+    0.80065
+   ]
+  },
+  "crawl_fast": {
+   "min": [
+    -0.45659,
+    -0.11797,
+    -0.79083
+   ],
+   "max": [
+    0.46427,
+    0.42805,
+    0.80065
+   ]
+  },
+  "emerge": {
+   "min": [
+    -0.43138,
+    -0.25353,
+    -0.78191
+   ],
+   "max": [
+    0.4486,
+    0.41577,
+    0.7997
+   ]
+  },
+  "dodge_L": {
+   "min": [
+    -0.43096,
+    -0.17419,
+    -0.7797
+   ],
+   "max": [
+    0.42537,
+    0.79983,
+    0.88519
+   ]
+  },
+  "dodge_R": {
+   "min": [
+    -0.42665,
+    -0.17267,
+    -0.77938
+   ],
+   "max": [
+    0.42537,
+    0.80385,
+    0.89634
+   ]
+  },
+  "lunge": {
+   "min": [
+    -0.48796,
+    -0.14962,
+    -0.79472
+   ],
+   "max": [
+    0.43976,
+    1.29152,
+    0.79506
+   ]
+  },
+  "hit_back": {
+   "min": [
+    -0.59149,
+    -0.21971,
+    -0.78771
+   ],
+   "max": [
+    0.58707,
+    0.97509,
+    0.79506
+   ]
+  },
+  "death": {
+   "min": [
+    -0.42665,
+    -0.3526,
+    -0.77629
+   ],
+   "max": [
+    0.47291,
+    0.41023,
+    0.79506
+   ]
+  },
+  "idle_prone": {
+   "min": [
+    -0.44645,
+    -0.05231,
+    -0.77607
+   ],
+   "max": [
+    0.44334,
+    0.41004,
+    0.79848
+   ]
+  }
+ },
+ "sizes": {
+  "stature_standing": 1.22,
+  "prone_length_fingertips_to_toes": 1.5843,
+  "head_top_height_rest": 0.388
+ },
+ "triangles": {
+  "crawler_body": 8920,
+  "crawler_dress": 5596,
+  "crawler_cutout": 2148,
+  "total": 16664
+ },
+ "materials": {
+  "crawler_skin": "skin + white cotton glove (left hand) + hair cap + mouth: albedo, normal, ORM (R=AO, G=rough)",
+  "crawler_eye": "dull wet eyes: dark, roughness 0.06 (candle glint)",
+  "crawler_dress": "communion dress, sash, crown of orange blossom: albedo, normal, ORM; double sided",
+  "crawler_cutout": "hair cards, tulle veil, lace collar/cuff, frayed hem and torn sleeve threads: RGBA (alphaMode MASK, cutoff 0.5) + normal; double sided. Veil alpha is 0.78 where the tulle is, 0 in tears, so it also works with alphaMode BLEND (alphaToCoverage recommended for hair)"
+ },
+ "emerge_wall": {
+  "wall_face_z_at_t0": 0.62,
+  "hole_assumed": {
+   "width": 0.62,
+   "height": 0.48,
+   "bottom_y": 0.0,
+   "wall_thickness": 0.12
+  },
+  "note": "Place the root so that the wall face is at local z=+0.62 at t=0 (she is inside, hands at the hole). Move the root along +Z with curve_t_x_z (1.40 m in total): at the end the wall face is 0.78 m behind the root, the whole body is out and the pose equals crawl at t=0."
+ },
+ "lunge_note": "Ends at the apex: torso ~70 deg up, hips ~0.5 m high and ~0.1 m ahead of the root, hands reaching ~1.3 m high; mouth wide open. Hold the last frame or cut to the scare.",
+ "skirt_weights_note": "dress skinned to hips/spine/thighs; the lower skirt has up to 30% shin so calves do not poke out",
+ "keypoint_offset_check_m": 0.0,
+ "events": {
+  "crawl": {
+   "hand_contact_intervals_s": {
+    "hand_L": [
+     [
+      0.0,
+      0.992
+     ]
+    ],
+    "hand_R": [
+     [
+      0.0,
+      0.192
+     ],
+     [
+      0.8,
+      1.6
+     ]
+    ]
+   },
+   "head_twitch_s": [
+    0.35,
+    1.05
+   ]
+  },
+  "crawl_fast": {
+   "hand_contact_intervals_s": {
+    "hand_L": [
+     [
+      0.0,
+      0.464
+     ]
+    ],
+    "hand_R": [
+     [
+      0.0,
+      0.064
+     ],
+     [
+      0.4,
+      0.8
+     ]
+    ]
+   },
+   "head_twitch_s": [
+    0.1,
+    0.37,
+    0.62
+   ]
+  },
+  "emerge": {
+   "hand_plant_s": {
+    "hand_L": [
+     0.66,
+     1.552,
+     2.161
+    ],
+    "hand_R": [
+     0.42,
+     1.248,
+     1.857
+    ]
+   },
+   "matches_crawl_t0_at_end": true
+  },
+  "dodge_L": {
+   "snap_s": [
+    0.0,
+    0.12
+   ],
+   "ends_twisted": true,
+   "blend_into": "crawl"
+  },
+  "dodge_R": {
+   "snap_s": [
+    0.0,
+    0.12
+   ],
+   "ends_twisted": true,
+   "blend_into": "crawl"
+  },
+  "lunge": {
+   "crouch_s": [
+    0.0,
+    0.15
+   ],
+   "launch_s": 0.15,
+   "apex_s": 0.5,
+   "mouth_open_from_s": 0.22
+  },
+  "hit_back": {
+   "impact_s": 0.0,
+   "lands_s": 0.42
+  },
+  "death": {
+   "collapse_s": [
+    0.0,
+    0.42
+   ],
+   "twitch_s": [
+    0.52,
+    0.86
+   ],
+   "still_from_s": 1.0
+  },
+  "idle_prone": {
+   "finger_tap_R_s": [
+    0.79,
+    0.66,
+    0.53,
+    0.4,
+    2.29,
+    2.16,
+    2.03,
+    1.9
+   ]
+  }
+ },
+ "contract_version": 1,
+ "arm": {
+  "asset": "crawler_arm.glb",
+  "what": "Amparo's bare grey right forearm (from the elbow) and hand, long dark broken nails",
+  "units": "meters",
+  "axes": "glTF: the arm points along +Z (out of the hole), +Y up, the palm faces -Y in the rest pose",
+  "origin": "elbow in the rest pose (= end of 'emerge'); arm_root is never animated",
+  "bones": [
+   "arm_root",
+   "forearm",
+   "hand",
+   "thumb_1",
+   "thumb_2",
+   "index_1",
+   "index_2",
+   "middle_1",
+   "middle_2",
+   "ring_1",
+   "ring_2",
+   "pinky_1",
+   "pinky_2"
+  ],
+  "bone_parents": {
+   "arm_root": null,
+   "forearm": "arm_root",
+   "hand": "forearm",
+   "thumb_1": "hand",
+   "thumb_2": "thumb_1",
+   "index_1": "hand",
+   "index_2": "index_1",
+   "middle_1": "hand",
+   "middle_2": "middle_1",
+   "ring_1": "hand",
+   "ring_2": "ring_1",
+   "pinky_1": "hand",
+   "pinky_2": "pinky_1"
+  },
+  "clips": [
+   {
+    "name": "emerge",
+    "duration": 0.35,
+    "loop": false,
+    "frames": 22
+   },
+   {
+    "name": "grab",
+    "duration": 0.2,
+    "loop": false,
+    "frames": 13
+   },
+   {
+    "name": "squeeze",
+    "duration": 0.6,
+    "loop": true,
+    "frames": 37
+   },
+   {
+    "name": "release",
+    "duration": 0.5,
+    "loop": false,
+    "frames": 31
+   }
+  ],
+  "forearm_translation_z": {
+   "emerge": [
+    -0.35,
+    0.0
+   ],
+   "grab": [
+    0.0,
+    0.1875
+   ],
+   "squeeze": [
+    0.1835,
+    0.1875
+   ],
+   "release": [
+    0.1875,
+    -0.35
+   ]
+  },
+  "forearm_translation_note": "the 'forearm' joint slides along +Z (the whole arm shoots out); the grab adds a small lunge and the forearm tilts up ~11 deg so the palm lands on top of the wrist",
+  "grab_center": [
+   0.0,
+   0.0,
+   0.42
+  ],
+  "grab_axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "grab_radius": 0.03,
+  "grab_note": "at the end of 'grab' (and during 'squeeze') the fingers close around a 6 cm cylinder centred 0.42 m from the origin on +Z, axis along local X, palm on top (+Y side), thumb underneath. Place the asset so grab_center sits on the player's wrist and local X follows the forearm.",
+  "wall_face_z": 0.227,
+  "wall_note": "keep the hole's front face at local z >= wall_face_z so the cut at the elbow stays hidden (the elbow reaches z = 0.187 during grab/squeeze)",
+  "keypoints": {
+   "palm": {
+    "bone": "hand",
+    "offset": [
+     0.01049,
+     0.03985,
+     0.00345
+    ],
+    "rest": [
+     -0.00049,
+     -0.01165,
+     0.22033
+    ]
+   },
+   "fingertip_middle": {
+    "bone": "middle_2",
+    "offset": [
+     -0.0,
+     0.034,
+     0.0
+    ],
+    "rest": [
+     0.00446,
+     -0.02633,
+     0.30543
+    ]
+   },
+   "thumb_tip": {
+    "bone": "thumb_2",
+    "offset": [
+     0.0,
+     0.035,
+     0.0
+    ],
+    "rest": [
+     0.05136,
+     0.00243,
+     0.25588
+    ]
+   },
+   "wrist": {
+    "bone": "hand",
+    "offset": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "rest": [
+     -0.0,
+     0.0,
+     0.18066
+    ]
+   },
+   "elbow": {
+    "bone": "forearm",
+    "offset": [
+     0.0,
+     -0.0,
+     -0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "bbox_rest": {
+   "min": [
+    -0.0362,
+    -0.0347,
+    -0.016
+   ],
+   "max": [
+    0.0564,
+    0.0304,
+    0.3101
+   ]
+  },
+  "triangles": 3500,
+  "materials": {
+   "crawler_arm_skin": "albedo, normal, ORM (R=AO, G=rough)"
+  },
+  "events": {
+   "emerge_out_s": 0.35,
+   "grab_closed_s": 0.2,
+   "squeeze_pulses_s": [
+    0.14,
+    0.44
+   ],
+   "release_open_s": 0.15,
+   "release_hidden_s": 0.5
+  },
+  "grab_solution": {
+   "pitch": 11.0,
+   "ext": 0.0,
+   "dz": 0.18749125471420625,
+   "curls": {
+    "index": [
+     42.5,
+     46.75000000000001
+    ],
+    "middle": [
+     47.5,
+     47.5
+    ],
+    "ring": [
+     42.5,
+     44.625
+    ],
+    "pinky": [
+     35.0,
+     35.0
+    ]
+   },
+   "thumb": [
+    25.0,
+    20.0,
+    10.0
+   ]
+  }
+ }
+}
