@@ -6,6 +6,7 @@
 import * as THREE from 'three';
 import * as L from './layout.js';
 import { TUNING } from '../tuning.js';
+import { t as tr } from '../i18n.js';
 import { createMaterialLibrary, simpleMaterials } from './materials.js';
 import * as T from './textures.js';
 import { buildArchitecture } from './architecture.js';
@@ -72,7 +73,7 @@ export async function buildHouse({ renderer, scene, bus, audio, onProgress = () 
   const { tex, mats } = R;
 
   // --------------------------------------------------------------- arquitectura
-  onProgress(0.16, 'Levantando muros…');
+  onProgress(0.16, tr('Levantando muros…', 'Raising the walls…'));
   await tick();
   const arch = buildArchitecture({ lib, simple });
   staticRoot.add(arch.group);
@@ -106,7 +107,7 @@ export async function buildHouse({ renderer, scene, bus, audio, onProgress = () 
   if (imgs.calendar_picture) mats.calendar.map = T.calendarWithPicture(imgs.calendar_picture);
   const usedExtra = Object.keys(extra).filter((k) => extra[k]);
   if (usedExtra.length) console.info('[casa] piezas de Blender:', usedExtra.join(', '));
-  onProgress(0.86, 'Colgando los retratos…');
+  onProgress(0.86, tr('Colgando los retratos…', 'Hanging the portraits…'));
   await tick();
   Object.assign(H, { models, extra, imgs, craq });
 
@@ -133,7 +134,7 @@ export async function buildHouse({ renderer, scene, bus, audio, onProgress = () 
   // el despacho del abuelo tras la puerta C (y la alcoba tapiada): oculto hasta que se abre
 
   // ------------------------------------------------------------- fusionar lotes
-  onProgress(0.92, 'Encendiendo la vela…');
+  onProgress(0.92, tr('Encendiendo la vela…', 'Lighting the candle…'));
   await tick();
   batchGlass(staticRoot, glassMat(R)); // todos los cristales de los cuadros: una llamada
   const batcher = new StaticBatcher();

@@ -25,6 +25,7 @@
 //   banderinTexture()       el banderín de mesa: la bandera de 1945 con el águila, en satén con
 //       su fleco de oro (FLAG: las zonas del lienzo; userData: normalMap y rmMap)
 import { mulberry32, valueNoise2D, fbm } from '../../lib/noise.js';
+import { EN } from '../../i18n.js';
 import { SERIF, canvasTexture, noiseCanvas, blobP2D, drawCover, makeCanvas } from './common.js';
 import {
   loadLetterFonts, layer, inkWear, put, tracked, fitText, ringLabel, handStroke, paper,
@@ -760,9 +761,9 @@ export function telegramTexture(fonts) {
   inkOnto(f, lc, 964, { pencil: true });
   pasteTape(f, tape, 'ZAMORA', 170, 212, 965, -0.006);
   pasteTape(f, tape, 'CARBAJO VALDEPERAL', 170, 260, 966, 0.004);
-  pasteTape(f, tape, 'SIN PARTIDA NI INSCRIPCION NO PUEDE', 170, 362, 967, -0.008);
-  pasteTape(f, tape, 'ADMITIRSE STOP NO INSISTA STOP', 176, 422, 968, 0.005);
-  pasteTape(f, tape, 'REZAREMOS POR USTEDES = SOR ENCARNACION', 168, 482, 969, -0.003);
+  pasteTape(f, tape, EN ? 'WITHOUT BIRTH CERTIFICATE OR REGISTRATION' : 'SIN PARTIDA NI INSCRIPCION NO PUEDE', 170, 362, 967, -0.008);
+  pasteTape(f, tape, EN ? 'CANNOT BE ADMITTED STOP DO NOT INSIST STOP' : 'ADMITIRSE STOP NO INSISTA STOP', 176, 422, 968, 0.005);
+  pasteTape(f, tape, EN ? 'WE WILL PRAY FOR YOU = SISTER ENCARNACION' : 'REZAREMOS POR USTEDES = SOR ENCARNACION', 168, 482, 969, -0.003);
   // el matasellos de la oficina que lo entregó
   roundRubber(f, 830, 600, 970, 'TELÉGRAFOS', 'VALDEPERAL', '28 OCT 52', { r: 62, color: '#23212a', rot: 0.25, alpha: 0.75 });
   foxing(f, W, FH, 971, 5, 1);
@@ -1059,7 +1060,7 @@ export function typedSheetTexture(fonts) {
   paper(x, W, H, 1021, '#eee8d8', { fibers: 200, specks: 26, avoid: inside(TYPED.back) });
   const [tc, t] = layer(W, H);
   const tw = typewriter(t, typeFamily(fonts), { x0: 140, pitch: 19, seed: 1022 });
-  tw.type('Lo que está, está.', 0, 352);
+  tw.type(EN ? 'What is done is done.' : 'Lo que está, está.', 0, 352);
   typedOnto(x, tc, 1023, 0.25);
   // el rodillo apretó el papel: una franja algo más oscura abajo, y la cinta manchó un poco
   x.save();
@@ -1101,6 +1102,12 @@ const CAPS = {
   ':': { w: 0.22, s: [{ d: [0.11, 0.36] }, { d: [0.11, 0.92] }] },
   '.': { w: 0.22, s: [{ d: [0.11, 0.94] }] },
   '—': { w: 0.7, s: [{ l: [[0.02, 0.56], [0.68, 0.53]] }] },
+  // (para el inglés)
+  'C': { w: 0.6, s: [{ c: [[0.56, 0.15], [0.36, 0.0], [0.1, 0.12], [0.03, 0.5], [0.12, 0.88], [0.36, 1.0], [0.58, 0.86]] }] },
+  'I': { w: 0.24, s: [{ l: [[0.13, 0.0], [0.11, 1.0]] }] },
+  'B': { w: 0.58, s: [{ l: [[0.06, 1.02], [0.05, 0.0]] }, { c: BOWL }, { c: [[0.06, 0.5], [0.38, 0.5], [0.58, 0.66], [0.55, 0.88], [0.3, 1.0], [0.06, 1.0]] }] },
+  'K': { w: 0.58, s: [{ l: [[0.05, 0.0], [0.04, 1.0]] }, { l: [[0.55, 0.0], [0.06, 0.55]] }, { l: [[0.22, 0.4], [0.57, 1.0]] }] },
+  "'": { w: 0.18, s: [{ l: [[0.1, -0.02], [0.07, 0.26]] }] },
 };
 
 // Mayúsculas a lápiz, temblonas: trazos en una caja de 1 de alto (y hacia abajo; 1 = línea base)
@@ -1142,9 +1149,15 @@ export function rosarioNoteTexture() {
   const [hc, h] = layer(W, H);
   h.strokeStyle = h.fillStyle = INK.pencil;
   const rnd = mulberry32(1032);
-  shakyCaps(h, 'MADRE: NO TE', 50, 120, 66, rnd);
-  shakyCaps(h, 'VUELVO HASTA', 50, 230, 66, rnd);
-  shakyCaps(h, 'QUE SALGA.', 50, 340, 66, rnd);
+  if (EN) {
+    shakyCaps(h, 'MOTHER: NOT', 50, 120, 58, rnd);
+    shakyCaps(h, 'COMING BACK', 50, 230, 58, rnd);
+    shakyCaps(h, "TILL SHE'S OUT.", 50, 340, 54, rnd);
+  } else {
+    shakyCaps(h, 'MADRE: NO TE', 50, 120, 66, rnd);
+    shakyCaps(h, 'VUELVO HASTA', 50, 230, 66, rnd);
+    shakyCaps(h, 'QUE SALGA.', 50, 340, 66, rnd);
+  }
   shakyCaps(h, '— R.', 420, 440, 60, rnd);
   inkOnto(x, hc, 1033, { pencil: true, alpha: 0.95 });
   // doblada en cuatro, una gota de cera, un dedo

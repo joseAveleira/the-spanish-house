@@ -20,8 +20,16 @@ import { ParticleSystem } from './fx/particles.js';
 import { Reveals } from './fx/reveal.js';
 import { applyLook } from './fx/look.js';
 import * as L from './world/layout.js';
+import { t, tHint, LANG, setLang } from './i18n.js';
+import { translatePage } from './pagetext.js';
 
 const $ = (id) => document.getElementById(id);
+translatePage(); // la pantalla de inicio, en el idioma del juego
+for (const b of document.querySelectorAll('[data-lang]')) {
+  b.setAttribute('aria-pressed', String(b.dataset.lang === LANG));
+  b.onclick = () => setLang(b.dataset.lang);
+}
+const trailer = $('trailer');
 const overlay = $('overlay'), statusEl = $('status'), bar = $('bar'), btnVR = $('btn-vr'), btnPC = $('btn-pc'), note = $('xr-note'), hint = $('hint'), crosshair = $('crosshair');
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
@@ -107,7 +115,7 @@ async function init() {
     for (const k of ['virgin', 'wardrobe', 'stalker', 'study', 'underbed']) house.puzzles[k]?.connect({ interaction, player, hurt, camera, fx });
     wireMessages();
 
-    progress(0.97, 'Preparando los shaders…');
+    progress(0.97, t('Preparando los shaders…', 'Preparing the shaders…'));
     // manos de VR: se cargan ya y se compila su shader con el resto (evita un tirón)
     const handsWarm = await interaction.warmup().catch((e) => { console.warn('manos', e); return null; });
     if (handsWarm) camera.add(handsWarm);
@@ -115,9 +123,9 @@ async function init() {
     await renderer.compileAsync(scene, camera, scene);
     house.prewarm?.(false);
     if (handsWarm) camera.remove(handsWarm);
-    progress(1, 'La casa está lista.');
-    btnPC.disabled = false;
-    btnPC.onclick = () => startPC(false);
+    progress(1, t('La casa está lista.', 'The house is ready.'));
+    // (solo en VR: no hay botón de jugar en pantalla; ?autostart=pc sigue sirviendo para pruebas y grabaciones)
+    if (btnPC) { btnPC.disabled = false; btnPC.onclick = () => startPC(false); }
     btnVR.onclick = enterVR;
     checkXR();
     renderer.setAnimationLoop(loop);
@@ -125,7 +133,7 @@ async function init() {
     if (CFG.autostart === 'pc') startPC(true);
   } catch (e) {
     console.error(e);
-    statusEl.textContent = 'Error al cargar: ' + (e && e.message ? e.message : e);
+    statusEl.textContent = t('Error al cargar: ', 'Loading error: ') + (e && e.message ? e.message : e);
   }
 }
 
@@ -149,40 +157,47 @@ function wireMessages() {
     if (who !== 'player' || reason === 'player') return; // solo cuando se apaga TU vela sin querer
     // el aviso de por qué se apagó (una vez cada uno; solo pasa en VR) y, si no, el general
     const vr = renderer.xr.isPresenting;
-    const why = vr && { swing: ['candle-swing', 'Si la mueves tan deprisa, la llama se apaga'], tilt: ['candle-tilt', 'Volcada, la vela se apaga'] }[reason];
-    if (why && !once.has(why[0])) { say(why[0], `${why[1]}. Mete la mecha en otra llama un momento para encenderla`, ''); return; }
-    say('candle-out', 'Tu vela se apagó: mete la mecha en otra llama un momento, o usa las cerillas', 'Tu vela se apagó: acércate a otra llama y pulsa F');
+    const why = vr && {
+      swing: ['candle-swing', t('Si la mueves tan deprisa, la llama se apaga. Mete la mecha en otra llama un momento para encenderla', 'Move it that fast and the flame goes out. Dip the wick into another flame for a moment to relight it')],
+      tilt: ['candle-tilt', t('Volcada, la vela se apaga. Mete la mecha en otra llama un momento para encenderla', 'Tipped over, the candle goes out. Dip the wick into another flame for a moment to relight it')],
+    }[reason];
+    if (why && !once.has(why[0])) { say(why[0], why[1], ''); return; }
+    say('candle-out', t('Tu vela se apagó: mete la mecha en otra llama un momento, o usa las cerillas', 'Your candle went out: dip the wick into another flame for a moment, or use the matches'), t('Tu vela se apagó: acércate a otra llama y pulsa F', 'Your candle went out: get close to another flame and press F'));
   });
-  bus.on('candle:need-flame', () => say('need-flame', '', 'Necesitas una llama cerca (o las cerillas) para encender la vela', 4));
+  bus.on('candle:need-flame', () => say('need-flame', '', t('Necesitas una llama cerca (o las cerillas) para encender la vela', 'You need a flame nearby (or the matches) to light the candle'), 4));
   // la puerta del baño: lo único que se dice (lo demás, sonidos y detalles)
-  bus.on('bathdoor:hole', () => say('bath-hole', 'Tiene un agujero… le falta el pomo.', 'Tiene un agujero… le falta el pomo.', 4));
-  bus.on('bathdoor:slow', () => say('bath-slow', 'Despacio…', '', 2.5));
+  const hole = t('Tiene un agujero… le falta el pomo.', 'There\'s a hole… the doorknob is missing.');
+  bus.on('bathdoor:hole', () => say('bath-hole', hole, hole, 4));
+  bus.on('bathdoor:slow', () => say('bath-slow', t('Despacio…', 'Slowly…'), '', 2.5));
   bus.on('interact:grab', ({ id }) => {
-    if (id === 'matchbox') say('matchbox', 'Con la vela apagada, acerca las cerillas a la mecha', 'Con la vela apagada, pulsa F para encenderla con las cerillas');
+    if (id === 'matchbox') say('matchbox', t('Con la vela apagada, acerca las cerillas a la mecha', 'With the candle out, bring the matches to the wick'), t('Con la vela apagada, pulsa F para encenderla con las cerillas', 'With the candle out, press F to light it with the matches'));
   });
-  bus.on('study:chained', () => say('gun-chained', 'Está encadenada con un candado.', 'Está encadenada con un candado.', 4));
-  bus.on('shotgun:empty', () => say('gun-empty', 'Está vacía… le faltan los cartuchos.', 'Está vacía… le faltan los cartuchos.', 4));
-  bus.on('canana:taken', () => say('canana', 'La canana del abuelo, colgada de la palmatoria: lleva dos cartuchos.', 'La canana del abuelo, colgada de la palmatoria: lleva dos cartuchos.', 5));
-  bus.on('mouse:bite', () => say('mouse-bite', '¡Te ha mordido! Sacude la mano para quitártelo', '¡Te ha mordido! Pulsa Q varias veces para sacudirlo', 4));
+  const chained = t('Está encadenada con un candado.', 'It\'s chained up with a padlock.');
+  const empty = t('Está vacía… le faltan los cartuchos.', 'It\'s empty… no shells.');
+  const canana = t('La canana del abuelo, colgada de la palmatoria: lleva dos cartuchos.', 'Grandfather\'s cartridge belt, hung on the candlestick: two shells in it.');
+  bus.on('study:chained', () => say('gun-chained', chained, chained, 4));
+  bus.on('shotgun:empty', () => say('gun-empty', empty, empty, 4));
+  bus.on('canana:taken', () => say('canana', canana, canana, 5));
+  bus.on('mouse:bite', () => say('mouse-bite', t('¡Te ha mordido! Sacude la mano para quitártelo', 'It bit you! Shake your hand to get it off'), t('¡Te ha mordido! Pulsa Q varias veces para sacudirlo', 'It bit you! Press Q several times to shake it off'), 4));
 }
 
 function showHint(text) {
-  hint.textContent = text;
+  hint.textContent = tHint(text);
 }
 
 async function checkXR() {
   if (!('xr' in navigator)) {
     note.textContent = window.isSecureContext
-      ? 'Este navegador no tiene WebXR. Ábrelo en el navegador de las Quest.'
-      : 'WebXR necesita https (o localhost). Usa la dirección https que muestra la consola.';
+      ? t('Este navegador no tiene WebXR. Ábrelo en el navegador de las Quest.', 'This browser has no WebXR. Open it in the Quest browser.')
+      : t('WebXR necesita https (o localhost). Usa la dirección https que muestra la consola.', 'WebXR needs https (or localhost). Use the https address shown in the console.');
     return;
   }
   try {
     const ok = await navigator.xr.isSessionSupported('immersive-vr');
     btnVR.disabled = !ok;
-    if (!ok) note.textContent = 'No se detecta un visor VR. En el PC puedes jugar en pantalla.';
+    if (!ok) note.textContent = t('No se detecta un visor VR. Para jugar, ábrelo en el navegador de unas Meta Quest 3.', 'No VR headset detected. To play, open this page in the browser of a Meta Quest 3.');
   } catch (e) {
-    note.textContent = 'WebXR no disponible: ' + e.message;
+    note.textContent = t('WebXR no disponible: ', 'WebXR not available: ') + e.message;
   }
 }
 
@@ -195,6 +210,7 @@ async function enterVR() {
     session.addEventListener('end', onSessionEnd);
     await renderer.xr.setSession(session);
     overlay.classList.add('hidden');
+    trailer?.pause();
     hint.textContent = '';
     crosshair.style.display = 'none';
     player.enterVR();
@@ -203,7 +219,7 @@ async function enterVR() {
     playing = true;
   } catch (e) {
     console.error(e);
-    note.textContent = 'No se pudo entrar en VR: ' + e.message;
+    note.textContent = t('No se pudo entrar en VR: ', 'Could not enter VR: ') + e.message;
   }
 }
 
@@ -211,11 +227,13 @@ function onSessionEnd() {
   playing = false;
   player.exitVR();
   overlay.classList.remove('hidden');
+    overlay.classList.add('paused'); // (de vuelta: sin el tráiler ni la presentación)
 }
 
 function startPC(auto) {
   if (!auto) startAudio();
   overlay.classList.add('hidden');
+    trailer?.pause();
   hud.start(false);
   playing = true;
   if (!auto) {
@@ -236,7 +254,8 @@ document.addEventListener('pointerlockchange', () => {
   if (!locked && playing && !renderer.xr.isPresenting && CFG.autostart !== 'pc') {
     playing = false;
     overlay.classList.remove('hidden');
-    statusEl.textContent = 'En pausa.';
+    overlay.classList.add('paused'); // (de vuelta: sin el tráiler ni la presentación)
+    statusEl.textContent = t('En pausa.', 'Paused.');
   }
 });
 

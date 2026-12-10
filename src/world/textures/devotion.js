@@ -1,6 +1,7 @@
 // Papeles y devociones: manto y halo de la Virgen, INRI, recordatorio, calendario, placa del
 // Sagrado Corazón, el cuadro de las Ánimas (de repuesto) y la caja de cerillas.
 import { mulberry32 } from '../../lib/noise.js';
+import { EN } from '../../i18n.js';
 import { SERIF, makeCanvas, canvasTexture, noiseCanvas, blobPath, drawCrack, agePaper } from './common.js';
 
 export function mantleTexture() {
@@ -73,7 +74,19 @@ export function memorialCardTexture() {
   x.fillRect(W / 2 - 4, 70, 8, 64);
   x.fillRect(W / 2 - 24, 88, 48, 8);
   x.textAlign = 'center';
-  const lines = [
+  const lines = EN ? [
+    ['italic 24px', 'Pray to God in charity', 190],
+    ['italic 24px', 'for the soul of', 222],
+    ['bold 30px', 'MRS ROSARIO ALONSO PRIETO', 285],
+    ['22px', 'who died in Valdeperal', 345],
+    ['22px', 'on 2 November 1974,', 378],
+    ['22px', 'aged 62,', 411],
+    ['22px', 'having received', 444],
+    ['22px', 'the Holy Sacraments.', 477],
+    ['bold 34px', 'R. I. P.', 548],
+    ['italic 19px', 'Her daughter, granddaughter and family', 620],
+    ['italic 19px', 'ask for a prayer for her soul.', 648],
+  ] : [
     ['italic 24px', 'Rogad a Dios en caridad', 190],
     ['italic 24px', 'por el alma de', 222],
     ['bold 30px', 'D.ª ROSARIO ALONSO PRIETO', 285],

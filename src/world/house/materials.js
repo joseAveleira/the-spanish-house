@@ -4,10 +4,11 @@
 import * as THREE from 'three';
 import * as T from '../textures.js';
 import { setGlowTexture } from '../fx.js';
+import { t as tr } from '../../i18n.js';
 
 export async function houseMaterials({ lib, simple, onProgress, tick }) {
   // ------------------------------------------------------------------ texturas
-  onProgress(0.03, 'Encalando paredes…');
+  onProgress(0.03, tr('Encalando paredes…', 'Whitewashing the walls…'));
   await tick();
   const tex = {
     velvet: T.velvetTexture(), inri: T.inriTexture(), crochet: T.crochetTextures(), ticking: T.tickingTexture(),
@@ -31,7 +32,7 @@ export async function houseMaterials({ lib, simple, onProgress, tick }) {
   const tickRoll = tex.ticking.clone();
   tickRoll.repeat.set(6, 3);
   tex.linen.repeat.set(6, 2);
-  onProgress(0.12, 'Haciendo las camas…');
+  onProgress(0.12, tr('Haciendo las camas…', 'Making the beds…'));
   await tick();
 
   const linenN = lib.pbr('rough_linen', 0.25).normalMap;

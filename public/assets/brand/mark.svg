@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="The Spanish House">
+<title>The Spanish House</title>
+
+<rect width="512" height="512" rx="96" fill="#0b0908"/>
+<defs>
+  <radialGradient id="w6g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f3b457" stop-opacity="0.5"/><stop offset="0.5" stop-color="#f3b457" stop-opacity="0.12"/><stop offset="1" stop-color="#f3b457" stop-opacity="0"/></radialGradient>
+  <linearGradient id="w6p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8c876"/><stop offset="1" stop-color="#d4862b"/></linearGradient>
+  <clipPath id="w6c"><rect x="160" y="112" width="192" height="288"/></clipPath>
+</defs>
+<ellipse cx="256" cy="256" rx="422.4" ry="432" fill="url(#w6g)"/>
+<rect x="160" y="112" width="192" height="288" fill="url(#w6p)"/>
+<g fill="#1a110c" clip-path="url(#w6c)">
+  <circle cx="256" cy="256" r="40.32"/>
+  <path d="M221.73 272.13 q-20.16 40.32 -14.11 88.7 h24.19 q0 -40.32 8.06 -64.51 z M290.27 272.13 q20.16 40.32 14.11 88.7 h-24.19 q0 -40.32 -8.06 -64.51 z"/>
+  <path d="M160 400 q19.2 -103.68 96 -109.44 q76.8 5.76 96 109.44 z"/>
+</g>
+<rect x="173" y="125" width="166" height="262" fill="none" stroke="#e9dcc3" stroke-width="26"/>
+</svg>

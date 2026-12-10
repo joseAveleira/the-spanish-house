@@ -1,8 +1,18 @@
+<p align="center"><img src="public/assets/brand/logo.svg" alt="The Spanish House · Valdeperal, noche de Ánimas, 1974" width="560"></p>
+
 # The Spanish House — demo VR de terror atmosférico
 
 Casa de pueblo española, noche de Ánimas (2 de noviembre de 1974). Un zaguán, un pasillo, el
 baño y el dormitorio donde se veló a la abuela. (Antes se llamaba «Ánimas».) Hecho con **three.js + WebXR**: se juega desde el
 navegador de las **Meta Quest 3** sin instalar nada en las gafas.
+
+**Jugar:** https://joseaveleira.es/spanish-house/ · **Tráiler:** https://youtu.be/Qu-d1Mbe7ps
+
+En español y en inglés: elige el idioma del navegador; se cambia en la pantalla de inicio o con
+`?lang=es` / `?lang=en`.
+
+Está hecho con ayuda de IA (Claude) y el código es abierto (licencia MIT, ver [LICENSE](LICENSE)):
+si quieres trastear, hacer tu propia casa o un mod, adelante. Ponle otro nombre, eso sí.
 
 ## Arrancar
 
@@ -20,6 +30,16 @@ En las Quest 3 (mismo Wi-Fi que el PC):
 Si no carga en las gafas: el Firewall de Windows debe permitir el puerto 5173 en red privada.
 
 Para probar en el PC: `npm run dev:pc` y abre `http://localhost:5174`.
+
+## Logo
+
+En `public/assets/brand/`: `mark.svg` (emblema cuadrado: favicon e icono), `logo.svg` (apilado con lema),
+`logo-title.svg` (apilado sin lema, el de la pantalla de inicio), `logo-wide.svg` (horizontal) y los PNG
+`icon-512.png`, `icon-180.png` y `og.png` (1200×630, para redes). Es un logo tipográfico al estilo de los carteles
+de cine españoles de los 70: Bodoni MT Condensed Bold para el título y Perpetua Titling MT Light para lo pequeño,
+con la «O» de HOUSE convertida en un ventanuco iluminado con una silueta (ese ventanuco, solo, es el icono).
+El texto va como trazados, así que los SVG no dependen de ninguna fuente. Se regeneran con
+`tools/brand/gen-logo.js` (ver cabecera del archivo; `sheet` saca una hoja con las variantes descartadas).
 
 ## Controles
 
@@ -321,6 +341,8 @@ y los ruidos son sucesos sueltos (pasos arriba, una silla, rezos, una tos, ráfa
 
 ## Opciones por URL
 
+- `?lang=es` · `?lang=en` el idioma (si no, el del navegador; se recuerda lo elegido en la pantalla de inicio).
+- `?autostart=pc` entra directamente en pantalla (no hay botón para jugar en el PC: es para pruebas y grabaciones).
 - `?q=low` sin sombras ni reflejos y algo menos de resolución (si las Quest van justas).
 - `?exp=1.2` más brillo general · `?env=0.6` más o menos luz rebotada.
 - `?noevents` sin sucesos · `?debug` FPS en pantalla.
@@ -502,3 +524,20 @@ números van en `tuning.js`.
 Hay imágenes de reserva en `public/assets/images` (las `*_alt` —la de la comunión se usa en
 un susto—, el exvoto y las fotos de la ermita y del cementerio): para colgar otra, edita
 `WALL_PRINTS` en `src/world/decor.js`.
+
+## Idiomas
+
+`src/i18n.js` decide el idioma (`?lang`, lo elegido en la pantalla de inicio o el navegador) y da
+`t('español', 'English')` para los textos sueltos y `tHint()` para las pistas de interacción
+(las etiquetas `label: 'coger la muñeca'` se escriben en español y se traducen al enseñarlas).
+La pantalla de inicio se traduce en `src/pagetext.js`. Los documentos que se leen (la carta, la
+nota del rosario, el telegrama, el recordatorio…) tienen su versión en inglés en
+`src/world/textures/`; los impresos de época y las etiquetas se quedan en español a propósito.
+
+## Licencia
+
+El código y lo hecho para esta demo (scripts de Blender y lo que generan, texturas pintadas por
+código) van con licencia **MIT** ([LICENSE](LICENSE)). Lo de terceros conserva su licencia:
+sonidos en `public/assets/sounds/CREDITS.md`, imágenes en `public/assets/images/credits.json`,
+manos en `public/assets/hands/LICENSE.md`, fuentes con su `OFL.txt` y modelos de Poly Haven (CC0).
+El nombre «The Spanish House» y su logo no entran en la licencia.

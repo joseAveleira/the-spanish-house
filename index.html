@@ -4,7 +4,21 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>The Spanish House · demo VR</title>
-  <link rel="icon" href="data:," />
+  <meta name="theme-color" content="#0b0908" />
+  <meta name="description" content="The Spanish House: demo de terror atmosférico en WebXR. Casa de pueblo española, noche de Ánimas de 1974." />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/mark.svg" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/brand/icon-512.png" />
+  <link rel="apple-touch-icon" href="assets/brand/icon-180.png" />
+  <!-- Vista previa al compartir el enlace (WhatsApp, Reddit, foros…): rutas absolutas, las piden así -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Spanish House" />
+  <meta property="og:title" content="The Spanish House · demo VR de terror" />
+  <meta property="og:description" content="Casa de pueblo española, noche de Ánimas de 1974. Terror atmosférico en WebXR: se juega desde el navegador de las Meta Quest 3, sin instalar nada." />
+  <meta property="og:url" content="https://joseaveleira.es/spanish-house/" />
+  <meta property="og:image" content="https://joseaveleira.es/spanish-house/assets/brand/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <style>
     :root { --ink: #e9dcc3; --dim: #a8987d; --accent: #b23a26; --bg: #0b0908; }
     * { box-sizing: border-box; }
@@ -12,13 +26,29 @@
     body { font-family: Georgia, 'Times New Roman', serif; color: var(--ink); }
     canvas { display: block; }
     #overlay {
-      position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
-      background: radial-gradient(ellipse at 50% 40%, rgba(40, 26, 18, 0.88), rgba(0, 0, 0, 0.97) 70%);
-      z-index: 10; padding: 16px;
+      position: fixed; inset: 0; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto;
+      background: radial-gradient(ellipse at 50% 30%, rgba(40, 26, 18, 0.92), rgba(0, 0, 0, 0.98) 70%);
+      z-index: 10; padding: 28px 16px 56px;
     }
     #overlay.hidden { display: none; }
-    .panel { max-width: 560px; width: 100%; text-align: center; }
-    h1 { font-size: clamp(28px, 6.4vw, 54px); letter-spacing: 0.2em; margin: 0 0 6px 0.2em; font-weight: normal; color: #d9c7a3; text-shadow: 0 0 24px rgba(178, 58, 38, 0.35); white-space: nowrap; }
+    .panel { max-width: 720px; width: 100%; text-align: center; margin: auto; }
+    h1 { margin: 0 0 2px; }
+    h1 img { display: block; width: min(100%, 360px); height: auto; margin: 0 auto; filter: drop-shadow(0 0 28px rgba(178, 58, 38, 0.3)); }
+    /* el tráiler (se descarga solo si se le da al play: así no frena la carga de la casa) */
+    .trailer { margin: 0 0 18px; }
+    .trailer video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid rgba(233, 220, 195, 0.14); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 0 60px rgba(178, 58, 38, 0.08); }
+    /* de qué va, cómo se juega, qué tiene */
+    .landing { text-align: left; margin-top: 34px; padding-top: 22px; border-top: 1px solid rgba(233, 220, 195, 0.12); }
+    .landing h2 { font-weight: normal; font-size: 14px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--dim); text-align: center; margin: 0 0 14px; }
+    .landing p, .landing li { font-size: 16px; line-height: 1.65; margin: 0 0 10px; }
+    .landing ol, .landing ul { margin: 0 0 12px; padding-left: 1.3em; }
+    .landing li::marker { color: var(--accent); }
+    .landing b { color: #f3e6cc; font-weight: normal; }
+    .landing .help { text-align: center; margin: 14px 0 8px; }
+    .landing .quiet { color: var(--dim); font-size: 14px; text-align: center; }
+    /* en pausa (Esc en pantalla, o al salir de VR): solo lo necesario para volver */
+    #overlay.paused { align-items: center; }
+    #overlay.paused .trailer, #overlay.paused .landing, #overlay.paused .credits { display: none; }
     .sub { margin: 0 0 18px; color: var(--dim); font-style: italic; letter-spacing: 0.04em; }
     .intro { margin: 0 0 18px; line-height: 1.5; }
     #progress { height: 3px; background: rgba(255, 255, 255, 0.08); margin: 0 auto 8px; max-width: 320px; }
@@ -34,6 +64,10 @@
     .help { font-size: 14px; color: var(--dim); line-height: 1.7; }
     .help b { color: var(--ink); font-weight: normal; }
     .note { font-size: 13px; color: #c98f6a; min-height: 1em; }
+    .lang { margin: -8px 0 16px; font-size: 13px; color: var(--dim); letter-spacing: 0.06em; }
+    .lang button { font-size: 13px; padding: 2px 6px; background: none; border: none; color: var(--dim); letter-spacing: 0.08em; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(168, 152, 125, 0.4); }
+    .lang button:hover:not(:disabled) { background: none; color: var(--ink); }
+    .lang button[aria-pressed="true"] { color: var(--ink); text-decoration: none; cursor: default; }
     #hint { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 13px; color: rgba(233, 220, 195, 0.55); z-index: 5; pointer-events: none; }
     #fps { position: fixed; right: 10px; top: 8px; font: 12px monospace; color: #9f9; z-index: 5; display: none; }
     #crosshair { position: fixed; left: 50%; top: 50%; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: rgba(233,220,195,0.55); z-index: 5; display: none; pointer-events: none; }
@@ -46,22 +80,45 @@
 <body>
   <div id="overlay">
     <div class="panel">
-      <h1>THE SPANISH HOUSE</h1>
-      <p class="sub">Valdeperal · noche de Ánimas, 2 de noviembre de 1974</p>
-      <p class="intro">Demo de terror atmosférico. Usa auriculares y avanza despacio.</p>
+      <h1><img src="assets/brand/logo-title.svg" alt="The Spanish House" width="900" height="650" /></h1>
+      <p class="sub" id="sub">Valdeperal · noche de Ánimas, 2 de noviembre de 1974</p>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">Español</button> · <button type="button" data-lang="en">English</button></div>
+      <div class="trailer"><video id="trailer" controls preload="none" playsinline poster="assets/brand/trailer-poster.jpg" src="https://joseaveleira.es/spanish-house/trailer/trailer-es.mp4"></video></div>
+      <p class="intro" id="intro">Demo de terror atmosférico. Usa auriculares y avanza despacio.</p>
       <div id="progress"><div id="bar"></div></div>
       <p id="status">Abriendo la casa…</p>
       <div class="buttons">
         <button id="btn-vr" disabled>Entrar en VR</button>
-        <button id="btn-pc" disabled>Jugar en pantalla</button>
-      </div>
-      <div class="help">
-        <div><b>Quest 3</b> · stick izq.: andar · stick der.: girar · gatillo/agarre: coger, tirar, abrir · A o pulsar el stick derecho: agacharse · X: apagar la vela · mecha en una llama: encenderla</div>
-        <div><b>PC</b> · WASD: andar · ratón: mirar · E o clic: usar · C: agacharse · F: vela · Esc: menú</div>
-        <div>Si tu vela se apaga, mete la mecha en otra llama un momento (o busca cerillas).</div>
       </div>
       <p id="xr-note" class="note"></p>
-      <details class="credits">
+      <section class="landing" id="about">
+        <h2 id="about-h">De qué va</h2>
+        <p id="about-p1">Valdeperal, un pueblo de Zamora. Es el 2 de noviembre de 1974, noche de Ánimas, y en esta casa acaban de velar a la abuela.</p>
+        <p id="about-p2">Cada año, esta noche, ella rezaba por alguien detrás de la puerta del fondo del pasillo. Este año ya no reza nadie. Entras sola, con una vela en la mano… y la casa no está tan vacía como parece.</p>
+      </section>
+      <section class="landing" id="how">
+        <h2 id="how-h">Cómo se juega</h2>
+        <ol id="how-steps">
+          <li>En tus <b>Meta Quest 3</b>, abre el navegador y entra en <b>joseaveleira.es/spanish-house</b>.</li>
+          <li>Pulsa <b>Entrar en VR</b>. No hay nada que instalar.</li>
+          <li>Ponte auriculares y busca un sitio despejado: se puede jugar de pie o sentado, y se anda con el stick.</li>
+        </ol>
+      <div class="help">
+        <div id="help-quest"><b>Quest 3</b> · stick izq.: andar · stick der.: girar · gatillo/agarre: coger, tirar, abrir · A o pulsar el stick derecho: agacharse · X: apagar la vela · mecha en una llama: encenderla</div>
+        <div id="help-candle">Si tu vela se apaga, mete la mecha en otra llama un momento (o busca cerillas).</div>
+      </div>
+      </section>
+      <section class="landing" id="feat">
+        <h2 id="feat-h">Qué tiene</h2>
+        <ul id="feat-list">
+          <li><b>Tus manos, de verdad:</b> coges las cosas, abres cajones, tiras de los cordones y giras los pomos con los dedos.</li>
+          <li><b>Una vela como única luz:</b> se ladea si andas, se apaga si la sacudes y se vuelve a encender metiendo la mecha en otra llama.</li>
+          <li><b>Una casa de pueblo española de 1974:</b> la lamparilla de ánimas, el Sagrado Corazón, los retratos de los abuelos, el detente de la abuela…</li>
+          <li><b>Sustos pensados para VR</b> y rompecabezas que se resuelven con las manos, sin carteles ni flechas.</li>
+          <li><b>Gratis</b>, en el navegador, en español y en inglés.</li>
+        </ul>
+      </section>
+      <details class="credits" id="credits">
         <summary>Créditos</summary>
         <div>Modelos y texturas: Poly Haven (CC0). Muñeca, imágenes religiosas, telas, perchero con abrigo, ratón, lavabo, retrete, llave inglesa, trofeos de caza y figuras del despacho: modelados en Blender para esta demo.</div>
         <div>Sonidos: grabaciones de Freesound, casi todas CC0 (lista completa en assets/sounds/CREDITS.md). Con licencia CC BY 4.0 (recortados): «Blowing Candle (SoundAction 322)» de alexarje; «Antique Clock Ticking then Strikes Once» y «Rats Gnawing, Scratching, Squeaking and Scuttling» de iainmccurdy; «Rat Scurry» de alexyquest42; «196kHzSpanner.wav» de digifishmusic; la voz de la protagonista («WIT8 - pain», «WIT4 - distress», «WIT3 - struggle», «WIT2 - breath», «WIT1 - rapid breathing», «WIT6 - scream "Nein"» y «WIT7 - scream "Hilfe"»), made by Phantastonia (actriz: A. Begau); «Child's scream 8» de J.Zazvurek; «Ceramic scratch» de Mafon2; «Bricks Falling 2.wav» de Benboncan; «20101031.shots.close.wav» de dobroide.</div>

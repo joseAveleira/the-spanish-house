@@ -29,6 +29,7 @@
 // 'crawler:dead', 'study:caught', 'study:reset', 'study:window', 'study:end'.
 // Ajustes: TUNING.study (TUNING.shotgun, TUNING.crawler, TUNING.padlock).
 import * as THREE from 'three';
+import { t as tr } from '../../i18n.js';
 import * as L from '../layout.js';
 import { CFG } from '../../config.js';
 import { TUNING } from '../../tuning.js';
@@ -768,7 +769,7 @@ export function buildStudy(H, { arch, doorC, wardrobe, crawlerGltf = null, crawl
     x.fillStyle = 'rgba(232,220,196,0.92)';
     x.textAlign = 'center';
     x.font = 'italic 46px Georgia, serif';
-    x.fillText('Valdeperal, noche de Ánimas de 1974', 512, 110);
+    x.fillText(tr('Valdeperal, noche de Ánimas de 1974', "Valdeperal, All Souls' Night, 1974"), 512, 110);
     x.font = '34px Georgia, serif';
     x.fillText('Amparo Alonso (1945 – 1952)', 512, 175);
     const t = new THREE.CanvasTexture(c);

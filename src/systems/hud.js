@@ -1,6 +1,7 @@
 // Fundidos a negro, cartel de controles al empezar, avisos breves y FPS en la muñeca (VR).
 import * as THREE from 'three';
 import { CFG } from '../config.js';
+import { t as tr } from '../i18n.js';
 
 function textCanvas(w, h) {
   const c = document.createElement('canvas');
@@ -44,9 +45,9 @@ export class Hud {
     s.x.fillStyle = 'rgba(233,220,195,0.92)';
     s.x.textAlign = 'center';
     s.x.font = '44px Georgia, serif';
-    s.x.fillText('Stick izquierdo: andar  ·  Stick derecho: girar', 512, 80);
-    s.x.fillText('Gatillo o agarre: coger, tirar, abrir', 512, 150);
-    s.x.fillText('Botón X: apagar la vela', 512, 220);
+    s.x.fillText(tr('Stick izquierdo: andar  ·  Stick derecho: girar', 'Left stick: walk  ·  Right stick: turn'), 512, 80);
+    s.x.fillText(tr('Gatillo o agarre: coger, tirar, abrir', 'Trigger or grip: grab, pull, open'), 512, 150);
+    s.x.fillText(tr('Botón X: apagar la vela', 'X button: blow out the candle'), 512, 220);
     this.sign = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.32), new THREE.MeshBasicMaterial({ map: s.t, transparent: true, depthWrite: false, fog: false, toneMapped: false, opacity: 0 }));
     this.sign.position.set(0, 1.45, -2.05);
     this.sign.visible = false;

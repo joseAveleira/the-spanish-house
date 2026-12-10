@@ -17,6 +17,7 @@
 //   LETTER_BACK_UV = { u0, v0, u1, v1 }       ENVELOPE_UV = { front: [v0, v1], back: [v0, v1] }
 // Hay que pintar DESPUÉS de `await loadLetterFonts()`: el lienzo usa la fuente que haya cargada.
 import { mulberry32, valueNoise2D, fbm } from '../../lib/noise.js';
+import { EN } from '../../i18n.js';
 import { SERIF, makeCanvas, canvasTexture, noiseCanvas, blobP2D } from './common.js';
 
 // ---------------------------------------------------------------------------
@@ -653,7 +654,7 @@ const HEADER = [
   [539, 8, 'del día 21.'],
 ];
 const BODY_TOP = 594;
-const BODY = [
+const BODY_ES = [
   [0, 'Muy señora mía:'], null,
   [6, 'Atendiendo a su escrito del día 21, el'],
   [0, 'pasado 25 giré visita a su domicilio para'],
@@ -676,7 +677,47 @@ const BODY = [
   [0, 'noche de Ánimas: he dado aviso a su nieta.'], null,
   [6, 'Dios guarde a Vd. muchos años.'],
 ];
-const SIGN = [[1352, 23, 'EL MÉDICO DE ZONA,'], [1462, 16, 'Fdo.: Dr. Anselmo Rubio Carrasco']];
+const SIGN_ES = [[1352, 23, 'EL MÉDICO DE ZONA,'], [1462, 16, 'Fdo.: Dr. Anselmo Rubio Carrasco']];
+// En inglés: el mismo número de líneas y de aparte (la maqueta es fija: la firma va debajo).
+const HEADER_EN = [
+  [240, 20, 'Our ref.: AS-1.183/74'],
+  [273, 20, 'Outgoing register no. 2,417'],
+  [328, 15, 'Valdeperal, 28 October 1974'],
+  [386, 0, 'Mrs Rosario Alonso Prieto'],
+  [419, 0, 'C/ del Pozo, 9'],
+  [452, 0, 'VALDEPERAL'],
+  [506, 0, 'Re: Home visit. Your letter of'],
+  [539, 4, 'the 21st.'],
+];
+const BODY_EN = [
+  [0, 'Dear Madam,'], null,
+  [6, 'Further to your letter of the 21st, I'],
+  [0, 'called on the 25th to examine the child'],
+  [0, 'you call "Amparito", aged seven by your'],
+  [0, 'account, who "coughs at night".'], null,
+  [6, 'I found no child there, nor does this'],
+  [0, 'Inst{ui}tute have any beneficiary of that'],
+  [0, 'name on record. The door at the end of the'],
+  [0, 'corridor was locked, and you said you did'],
+  [0, 'not have the key.'], null,
+  [6, 'During my visit, coughing was heard from'],
+  [0, 'behind the wall of the washroom. I put it'],
+  [0, 'down to the pipes.'], null, // ← el lápiz de la abuela: «IT'S HER.»
+  [6, 'I must ask you to stop leaving milk in'],
+  [0, 'front of that door, as it attracts mice,'],
+  [0, 'and not to pray on your knees in the'],
+  [0, 'corridor, at your age.'], null,
+  [6, "I prescribe rest. On All Souls' Night"],
+  [0, 'you must not be alone: I have written to'],
+  [0, 'your granddaughter.'], null,
+  [6, 'Yours faithfully,'],
+];
+const SIGN_EN = [[1352, 23, 'THE DISTRICT DOCTOR,'], [1462, 16, 'Signed: Dr Anselmo Rubio Carrasco']];
+const HEADER_ES = HEADER;
+const BODY = EN ? BODY_EN : BODY_ES;
+const SIGN = EN ? SIGN_EN : SIGN_ES;
+// la línea de la pista (subrayada a lápiz) y las columnas de lo subrayado
+const CLUE = EN ? { line: 'down to the pipes.', c0: 8, c1: 17, note: "IT'S HER." } : { line: 'cañerías.', c0: 0, c1: 8, note: 'ES ELLA.' };
 
 export function letterTexture(fonts) {
   const type = typeFamily(fonts);
@@ -708,12 +749,12 @@ export function letterTexture(fonts) {
   // --- texto a máquina
   const [ik, k] = layer(W, H);
   const tw = typewriter(k, type, { x0: X0, pitch: PITCH, seed: 703 });
-  for (const [y, col, t] of HEADER) tw.type(t, col, y);
+  for (const [y, col, t] of (EN ? HEADER_EN : HEADER_ES)) tw.type(t, col, y);
   let y = BODY_TOP, clueY = 0;
   for (const ln of BODY) {
     if (!ln) { y += GAP; continue; }
     tw.type(ln[1], ln[0], y);
-    if (ln[1] === 'cañerías.') clueY = y;
+    if (ln[1] === CLUE.line) clueY = y;
     y += LINE;
   }
   for (const [yy, col, t] of SIGN) tw.type(t, col, yy);
@@ -750,9 +791,9 @@ function pencilNote(x, tw, baseY, seed) {
   g.strokeStyle = g.fillStyle = INK.graphite;
   const by = baseY - oy;
   // una raya temblona bajo «cañerías» y, detrás, «ES ELLA.»
-  const x0 = tw.cellX(0) - tw.pitch * 0.4 - ox, x1 = tw.cellX(8) + tw.pitch * 0.6 - ox;
+  const x0 = tw.cellX(CLUE.c0) - tw.pitch * 0.4 - ox, x1 = tw.cellX(CLUE.c1) + tw.pitch * 0.6 - ox;
   shakyLine(g, x0, by + 7, x1, by + 5, rnd, { amp: 0.9, w0: 2.3, w1: 3.1 });
-  handCaps(g, 'ES ELLA.', x1 + 34, by + 4, 34, rnd);
+  handCaps(g, CLUE.note, x1 + 34, by + 4, 34, rnd);
   inkWear(g, W, H, seed + 1, { voids: 0, speck: 0.35, speckStrength: 0.5 });
   put(x, c, ox, oy, { cx: 0, cy: 0, alpha: 0.95, blur: 0.35 });
 }
@@ -793,7 +834,7 @@ function dollSketch(x, ox, oy, seed) {
   pencilStroke(g, [P(rx + 32, ry + 24), P(rx + 37, ry + 44)], rnd, { w0: 2, w1: 2.2 });
   pencilStroke(g, [P(rx + 28, ry + 31), P(rx + 42, ry + 30)], rnd, { w0: 2, w1: 2.2 });
   // ¡SIEMPRE!, subrayado dos veces
-  handCaps(g, '¡SIEMPRE!', 30, hy + 74, 34, rnd);
+  handCaps(g, EN ? 'ALWAYS!' : '¡SIEMPRE!', 30, hy + 74, 34, rnd);
   shakyLine(g, 26, hy + 82, 232, hy + 77, rnd, { amp: 1, w0: 2.2, w1: 3 });
   shakyLine(g, 34, hy + 88, 226, hy + 84, rnd, { amp: 1.1, w0: 1.8, w1: 2.6 });
   inkWear(g, W, H, seed + 1, { voids: 0, speck: 0.35, speckStrength: 0.5 });
@@ -818,6 +859,19 @@ const HAND_CAPS = {
   'A': { w: 0.64, s: [{ l: [[0.0, 1.0], [0.32, 0.0], [0.64, 1.0]] }, { l: [[0.14, 0.62], [0.52, 0.6]] }] },
   'L': { w: 0.5, s: [{ l: [[0.07, 0.0], [0.05, 1.0], [0.5, 0.97]] }] },
   '.': { w: 0.22, s: [{ d: [0.1, 0.94] }] },
+  // (para el inglés)
+  'H': { w: 0.6, s: [{ l: [[0.05, 0.0], [0.04, 1.0]] }, { l: [[0.56, 0.0], [0.55, 1.0]] }, { l: [[0.05, 0.5], [0.55, 0.48]] }] },
+  'W': { w: 0.9, s: [{ l: [[0.0, 0.0], [0.2, 1.0], [0.45, 0.35], [0.68, 1.0], [0.88, 0.0]] }] },
+  'Y': { w: 0.6, s: [{ l: [[0.0, 0.0], [0.3, 0.5]] }, { l: [[0.6, 0.0], [0.3, 0.5], [0.29, 1.0]] }] },
+  "'": { w: 0.18, s: [{ c: [[0.1, -0.02], [0.09, 0.14], [0.06, 0.28]], w: [3, 1.4] }] },
+  'U': { w: 0.62, s: [{ c: [[0.05, 0.0], [0.04, 0.7], [0.18, 0.98], [0.42, 0.98], [0.57, 0.7], [0.58, 0.0]] }] },
+  'D': { w: 0.62, s: [{ l: [[0.06, 1.0], [0.05, 0.0]] }, { c: [[0.05, 0.02], [0.35, 0.03], [0.58, 0.25], [0.6, 0.6], [0.45, 0.9], [0.2, 1.0], [0.05, 0.99]] }] },
+  'C': { w: 0.6, s: [{ c: [[0.56, 0.15], [0.36, 0.0], [0.1, 0.12], [0.03, 0.5], [0.12, 0.88], [0.36, 1.0], [0.58, 0.86]] }] },
+  'G': { w: 0.64, s: [{ c: [[0.58, 0.15], [0.38, 0.0], [0.1, 0.12], [0.03, 0.5], [0.12, 0.88], [0.36, 1.0], [0.58, 0.86], [0.6, 0.55]] }, { l: [[0.6, 0.55], [0.36, 0.55]] }] },
+  'K': { w: 0.58, s: [{ l: [[0.05, 0.0], [0.04, 1.0]] }, { l: [[0.55, 0.0], [0.06, 0.55]] }, { l: [[0.22, 0.4], [0.57, 1.0]] }] },
+  'V': { w: 0.62, s: [{ l: [[0.0, 0.0], [0.31, 1.0], [0.62, 0.0]] }] },
+  'B': { w: 0.58, s: [{ l: [[0.06, 1.02], [0.05, 0.0]] }, { c: BOWL }, { c: [[0.06, 0.5], [0.38, 0.5], [0.58, 0.66], [0.55, 0.88], [0.3, 1.0], [0.06, 1.0]] }] },
+  'F': { w: 0.5, s: [{ l: [[0.5, 0.03], [0.06, 0.0], [0.04, 1.0]] }, { l: [[0.05, 0.5], [0.4, 0.47]] }] },
 };
 
 export function handCaps(g, text, x0, base, cap, rnd) {
@@ -956,7 +1010,7 @@ function envelopeBack() {
   // la abuela, a lápiz y temblando: no se cree lo que le dice el médico
   const [nc, ng] = layer(470, 92);
   ng.strokeStyle = ng.fillStyle = INK.graphite;
-  handCaps(ng, '¡NO ES MENTIRA!', 12, 66, 34, mulberry32(826));
+  handCaps(ng, EN ? 'IT IS NOT A LIE!' : '¡NO ES MENTIRA!', 12, 66, 34, mulberry32(826));
   inkWear(ng, 470, 92, 827, { voids: 0, speck: 0.35, speckStrength: 0.5 });
   put(x, nc, 600, 432, { rot: -0.06, alpha: 0.92, blur: 0.35 });
   thumbprint(x, 352, 182, 24, 32, 0.9, 824, 0.16);
