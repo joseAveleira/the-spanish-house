@@ -537,7 +537,7 @@ nota del rosario, el telegrama, el recordatorio…) tienen su versión en inglé
 ## Licencia
 
 El código y lo hecho para esta demo (scripts de Blender y lo que generan, texturas pintadas por
-código) van con licencia **MIT** ([LICENSE](LICENSE)). Lo de terceros conserva su licencia:
+código) van con licencia **MIT** ([LICENSE](LICENSE); detalle en [NOTICE.md](NOTICE.md)). Lo de terceros conserva su licencia:
 sonidos en `public/assets/sounds/CREDITS.md`, imágenes en `public/assets/images/credits.json`,
 manos en `public/assets/hands/LICENSE.md`, fuentes con su `OFL.txt` y modelos de Poly Haven (CC0).
 El nombre «The Spanish House» y su logo no entran en la licencia.
